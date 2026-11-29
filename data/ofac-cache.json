@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:08:19.227Z",
+  "updatedAt": "2026-11-29T15:08:24.656Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -3274,6 +3274,12 @@
   ],
   "ajNews": [
     {
+      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "The Iranian government has printed money to plug budget holes, amid economic crisis."
+    },
+    {
       "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
       "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
       "date": "November 29, 2026",
@@ -3302,12 +3308,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
       "date": "November 29, 2026",
       "description": "Myanmar nationalists protest ICJ ruling on Rohingya genocide"
-    },
-    {
-      "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-      "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports."
     }
   ],
   "occNews": [
@@ -3438,16 +3438,10 @@
   ],
   "regionsNews": [
     {
-      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 29, 2026",
-      "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government."
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 28, 2026",
-      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
     },
     {
       "title": "Spaniards vote in general election with PM Sanchez in tight race",
@@ -3456,22 +3450,52 @@
       "description": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws."
     },
     {
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 28, 2026",
+      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+    },
+    {
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 29, 2026",
       "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
     },
     {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 29, 2026",
-      "description": "The legal row comes as global backlash against data centres grows over environmental concerns."
+      "description": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+    },
+    {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 29, 2026",
+      "description": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage."
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 29, 2026",
+      "description": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
+    },
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 29, 2026",
+      "description": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December."
     },
     {
       "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
       "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 28, 2026",
       "description": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 29, 2026",
+      "description": "The legal row comes as global backlash against data centres grows over environmental concerns."
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -3594,7 +3618,7 @@
       "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
     },
     {
-      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+      "title": "Why solo dining is a rising self-care trend",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 29, 2026",
       "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?"
@@ -3876,6 +3900,42 @@
       "description": "We ask people in the UK's second biggest how much they pay for their homes."
     },
     {
+      "title": "France slips into recession: What next for ailing economy as elections loom",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent."
+    },
+    {
+      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'."
+    },
+    {
+      "title": "Arsenal vs Manchester City LIVE: Premier League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game."
+    },
+    {
+      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "The talks come a month after October 27 elections left neither political bloc with majority to form government."
+    },
+    {
+      "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
+      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "Thousands of Sudanese have gone missing in a war that has divided the country."
+    },
+    {
+      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+      "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+      "date": "November 29, 2026",
+      "description": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line."
+    },
+    {
       "title": "Flames rise from burning ship near Strait of Hormuz",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
       "date": "November 29, 2026",
@@ -3952,42 +4012,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
       "date": "November 29, 2026",
       "description": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production."
-    },
-    {
-      "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals."
-    },
-    {
-      "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "McLaren's 2025 world champion, Lando Norris, is third fastest before Sunday's race at the Lusail International Circuit."
-    },
-    {
-      "title": "Spain votes in snap election dominated by housing and immigration issues",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Polls open in high-stakes general election that could bring the far right into the national government."
-    },
-    {
-      "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Follow our live score, photos and text commentary stream from the final in Doha."
-    },
-    {
-      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-      "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack."
-    },
-    {
-      "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-      "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-      "date": "November 29, 2026",
-      "description": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona."
     }
   ]
 }
