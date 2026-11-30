@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:08:20.193Z",
+  "updatedAt": "2026-11-30T22:08:18.649Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -1363,8 +1363,7 @@
           "date": "October 15, 2026",
           "expires": "December 1, 2026",
           "url": "https://ofac.treasury.gov/media/937311/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         }
       ]
     },
@@ -3259,15 +3258,14 @@
       "description": "The Commission welcomes the Council's adoption of the 20th Russia sanctions package, that puts further pressure on Russia to engage in negotiations and do so on terms acceptable for Ukraine."
     }
   ],
-  "unNotices": [
-    {
-      "title": "Security Council Committee concerning Libya Adds Vessel to Its Sanctions List",
-      "url": "https://press.un.org/en/2026/sc16519.doc.htm",
-      "date": "November 25, 2026",
-      "description": "On 24 November 2026, the Committee approved the addition of the entry specified below to its List of individuals and entities subject to the assets freeze, travel ban and other measures relating to attempts to illicitly export petroleum, including crude oil and refined petroleum products, from Libya (the Libya Sanctions List), set out in paragraphs 15 and/or 17 of Security Council resolution 1970 (2011) and/or paragraph 19 of resolution 1973 (2011), or paragraph 10 of resolution 2146 (2014) as amended by paragraph 2 of resolutions 2441 (2018) and 2509 (2020) and extended in resolution 2819 (2026), adopted under Chapter VII of the Charter of the United Nations."
-    }
-  ],
+  "unNotices": [],
   "bbcNews": [
+    {
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+    },
     {
       "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
       "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
@@ -3347,12 +3345,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
       "date": "November 30, 2026",
       "description": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?"
-    },
-    {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks."
     }
   ],
   "occNews": [
@@ -3493,6 +3485,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
+    },
+    {
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
     },
     {
       "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
@@ -3943,6 +3941,12 @@
       "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 27, 2026",
       "description": "We ask people in the UK's second biggest how much they pay for their homes."
+    },
+    {
+      "title": "Nine nations sign charter for world’s first global defence bank",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states."
     },
     {
       "title": "Poland’s president blocks bid to ease restrictions on abortion",
