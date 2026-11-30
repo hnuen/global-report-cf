@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:08:15.131Z",
+  "updatedAt": "2026-11-30T15:08:21.685Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -3260,6 +3260,18 @@
   ],
   "bbcNews": [
     {
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC."
+    },
+    {
+      "title": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say."
+    },
+    {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
@@ -3290,12 +3302,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
       "date": "November 30, 2026",
       "description": "Bus was returning the group to Mandalay when it veered off a mountain road and plunged into a ravine."
-    },
-    {
-      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions."
     }
   ],
   "occNews": [
@@ -3426,7 +3432,13 @@
   ],
   "regionsNews": [
     {
-      "title": "New Mexico recaptures pregnant inmate who took control of police vehicle",
+      "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+    },
+    {
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
       "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment."
@@ -3484,18 +3496,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live."
-    },
-    {
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 29, 2026",
-      "description": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne."
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 29, 2026",
-      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them."
     },
     {
       "title": "Spain's far right eyeing role in power for first time in 51 years",
@@ -3558,16 +3558,16 @@
       "description": "The Nations Championship's first year was marked by a new structure and a fantastic final."
     },
     {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
-    },
-    {
       "title": "Should I fix my energy bill? Four things to consider as prices soar",
       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
     },
     {
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -3576,22 +3576,28 @@
       "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
     },
     {
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found."
-    },
-    {
       "title": "Are you paying too much tax? Here's how to check",
       "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "Millions of people will receive their tax code digitally rather than through the post from February."
     },
     {
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found."
+    },
+    {
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 27, 2026",
       "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
+    },
+    {
+      "title": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched."
     },
     {
       "title": "Some Scots in higher council tax bands to get £100 energy payment",
@@ -3864,6 +3870,60 @@
       "description": "We ask people in the UK's second biggest how much they pay for their homes."
     },
     {
+      "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club."
+    },
+    {
+      "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+      "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies."
+    },
+    {
+      "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters."
+    },
+    {
+      "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028."
+    },
+    {
+      "title": "French court rejects Sarkozy’s appeal in Libya financing case",
+      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi."
+    },
+    {
+      "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'."
+    },
+    {
+      "title": "Ex-Philippine President Duterte pleads not guilty in ICC trial",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder."
+    },
+    {
+      "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Spain’s outgoing Prime Minister Pedro Sanchez has resigned as leader of the Socialist Party after their election defeat."
+    },
+    {
+      "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
+      "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Left-wing leader hopes party 'can rise to its feet once again' as he declines to take up his Senate seat."
+    },
+    {
       "title": "New trend in climate policy: Every country for itself?",
       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
       "date": "November 30, 2026",
@@ -3946,54 +4006,6 @@
       "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
       "date": "November 30, 2026",
       "description": "To survive, the socialists should not get too comfortable with the high electoral support they received."
-    },
-    {
-      "title": "Duterte victims who run Philippine cafe hope for justice",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Duterte victims who run Philippine cafe hope for justice"
-    },
-    {
-      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Muhammad Zeeshan Ali was the first foreigner on China's space station in landmark moment for Pakistan's space ambitions."
-    },
-    {
-      "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
-      "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers."
-    },
-    {
-      "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-      "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "The president's accusations come as his government faces criticism over handling of economy and massive wildfires."
-    },
-    {
-      "title": "Bangladesh must not let political violence take over",
-      "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control."
-    },
-    {
-      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results."
-    },
-    {
-      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-      "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time."
-    },
-    {
-      "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
-      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Yemen's Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah."
     }
   ]
 }
