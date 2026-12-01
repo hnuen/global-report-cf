@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:08:19.135Z",
+  "updatedAt": "2026-12-01T15:08:22.936Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -1355,14 +1355,6 @@
           "date": "January 23, 2026",
           "expires": "February 22, 2026",
           "url": "https://ofac.treasury.gov/media/934946/download?inline",
-          "datePdf": true
-        },
-        {
-          "number": "1",
-          "title": "Iran General License FF-1",
-          "date": "October 15, 2026",
-          "expires": "December 1, 2026",
-          "url": "https://ofac.treasury.gov/media/937311/download?inline",
           "datePdf": true
         }
       ]
@@ -3328,18 +3320,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn."
-    },
-    {
-      "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The former military chief discusses Iran in first known conversation with the US president."
-    },
-    {
-      "title": "An Iran-US deal is still possible",
-      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "But it needs concerted international effort and persuasion to materialise."
     }
   ],
   "occNews": [
@@ -3464,13 +3444,25 @@
   ],
   "regionsNews": [
     {
-      "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today."
+    },
+    {
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
     },
     {
-      "title": "Duterte defence dismiss death squad accusations as 'folklore'",
+      "title": "Modi government's bills to expand parliament clear first hurdle",
+      "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The bills have been passed in the parliament's lower House and will go to the upper House for approval."
+    },
+    {
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
       "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor."
@@ -3482,22 +3474,22 @@
       "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
     },
     {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
-      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers."
+      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
     },
     {
       "title": "Anthropic says it has found potential flaws in encryption technology",
       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
+    },
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers."
     },
     {
       "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
@@ -3584,6 +3576,30 @@
       "description": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy."
     },
     {
+      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today."
+    },
+    {
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
+    },
+    {
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The discount retailer is put on the market just days after the collapse of rival Poundland"
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
+    },
+    {
       "title": "Thames Water's lenders submit last ditch rescue plan",
       "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
@@ -3596,34 +3612,22 @@
       "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
     },
     {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
-    },
-    {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
-    },
-    {
       "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
       "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system."
     },
     {
-      "title": "US issues rare warning over risks of doing business in China",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping."
-    },
-    {
       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
       "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "The Treasury has warned government departments against offering more than they can afford next year."
+    },
+    {
+      "title": "US issues rare warning over risks of doing business in China",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping."
     },
     {
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -3878,6 +3882,12 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
+      "title": "What in the World",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "And the impact clothing dupes have on their original creators"
+    },
+    {
       "title": "Christmas market 'absolutely vital' for businesses",
       "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 28, 2026",
@@ -3890,6 +3900,60 @@
       "description": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne."
     },
     {
+      "title": "Israeli settler attacks on churches in the occupied West Bank: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated."
+    },
+    {
+      "title": "Two women race for top UN job: What’s their track record on women’s rights?",
+      "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Both are trailblazers, but questions remain over whether they can speak with integrity about women’s rights."
+    },
+    {
+      "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
+      "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Gadi Eiskenkot has until December 6 to secure a parliamentary majority and form a new government."
+    },
+    {
+      "title": "Victims of Rodrigo Duterte’s drug war watch his ICC trial",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court on crimes against humanity."
+    },
+    {
+      "title": "Iraq’s oil smuggling crackdown puts federalism and Kurdish unity on trial",
+      "url": "https://www.aljazeera.com/news/2026/12/1/iraqs-oil-smuggling-crackdown-puts-federalism-and-kurdish-unity-on-trial?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Baghdad’s oil crackdown puts Iraq’s federal bargain, budget rifts and fragile Kurdish unity to a decisive test."
+    },
+    {
+      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops."
+    },
+    {
+      "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+      "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Senegalese boat en route to Spain capsizes near Mauritania."
+    },
+    {
+      "title": "Manchester United’s Jason Wilcox leaves role as football director",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/manchester-uniteds-jason-wilcox-leaves-role-as-technical-director?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Man United part company with football director Jason Wilcox as Premier League giants rebuild management structure."
+    },
+    {
+      "title": "A tent in Gaza offers children with autism a space to learn and connect",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "A tent in Deir el-Balah is offering children with autism a space to learn and connect."
+    },
+    {
       "title": "Arsenal handball VAR controversy: Man City boss Maresca says answers needed",
       "url": "https://www.aljazeera.com/sports/2026/12/1/arsenal-handball-var-controversy-man-city-boss-maresca-says-answers-needed?traffic_source=rss",
       "date": "December 1, 2026",
@@ -3899,7 +3963,7 @@
       "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
       "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
       "date": "December 1, 2026",
-      "description": "The former military chief says he is nearly ready to form a government, after sealing coalition deals with key partners"
+      "description": "The former military chief says he is nearly ready to form a government after sealing coalition deals with key partners."
     },
     {
       "title": "Greta Thunberg warns fascism rising ‘everywhere’ as Swedish far right rally",
@@ -3954,48 +4018,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank."
-    },
-    {
-      "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-      "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology."
-    },
-    {
-      "title": "UN investigation says Israel committed war crimes in Lebanon",
-      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Report details violations including intentional killings, enforced disappearances and the razing of whole villages."
-    },
-    {
-      "title": "India’s cricket coach Gambhir faces criticism for excluding Mohammed Siraj",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Pacer Siraj is India's leading wicket-taker in the current World Test Championship cycle with 43 wickets in 11 matches."
-    },
-    {
-      "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "A change in Spain's government policy on Palestine could be a challenge. But it could also present an opportunity."
-    },
-    {
-      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea."
-    },
-    {
-      "title": "UN report shows global human development progress has been derailed",
-      "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The UN says development progress is fragile and uneven, as countries struggle to recover from compounding crises"
-    },
-    {
-      "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
-      "url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines."
     }
   ]
 }
