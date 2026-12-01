@@ -267,7 +267,7 @@ test("admin threshold changes sensitivity but cannot bypass safety gates", () =>
 
 test("admin alert settings are strictly bounded", () => {
   assert.deepEqual(validateAlertSettings({ threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4 }), {
-    threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4,
+    threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4, mediaAlerts: true, mediaMinScore: 40,
   });
   assert.throws(() => validateAlertSettings({ threshold: -1, maxAgeHours: 48, maxAlertsPerRun: 4 }));
   assert.throws(() => validateAlertSettings({ threshold: 70, maxAgeHours: 999, maxAlertsPerRun: 4 }));
@@ -338,7 +338,7 @@ test("the frequent monitor refreshes direct sources without invoking Gemini", ()
 
   assert.doesNotMatch(workflow, /^\s*schedule:/m);
   const cronConfig = readFileSync(new URL("../cron-worker/wrangler.toml", import.meta.url), "utf8");
-  assert.ok(cronConfig.includes('"2,17,32,47 * * * *"'));
+  assert.ok(cronConfig.includes('"*/5 * * * *"'));
 });
 
 test("the Gemini refresh avoids duplicate Cloudflare source work and bounds final saves", () => {

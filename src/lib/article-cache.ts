@@ -12,6 +12,7 @@
  */
 
 import type { Article } from "./types";
+import { kvGet, kvSet } from "./kv.ts";
 
 const CACHE_KEY = "article_cache_v1";
 const MAX_ARTICLES = 500;
@@ -19,37 +20,16 @@ const CACHE_TTL_SECONDS = 45 * 24 * 60 * 60; // 45 days
 
 type CachePayload = { articles: Article[]; savedAt: string };
 
-// ── Minimal direct Upstash REST client ────────────────────────────────────────
-// Avoids importing UpstashAdapter (which registers usage-tracking + adapters
-// we don't need here). Two subrequests total: one GET on load, one SET on save.
+// ── Storage (Cloudflare D1 via ./kv; Upstash is read-through only) ─────────
 
 async function redisGet<T>(key: string): Promise<T | null> {
-  const url   = process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!url || !token) return null;
-  try {
-    const res = await fetch(`${url}/get/${encodeURIComponent(key)}`, {
-      headers: { Authorization: `Bearer ${token}` },
-    });
-    if (!res.ok) return null;
-    const data = await res.json() as { result: string | null };
-    if (!data.result) return null;
-    return JSON.parse(data.result) as T;
-  } catch {
-    return null;
-  }
+  const raw = await kvGet(key);
+  if (!raw) return null;
+  try { return JSON.parse(raw) as T; } catch { return null; }
 }
 
 async function redisSet(key: string, value: unknown, ttlSeconds: number): Promise<void> {
-  const url   = process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!url || !token) return;
-  // Upstash pipeline: SET key value EX ttl
-  await fetch(`${url}/pipeline`, {
-    method: "POST",
-    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-    body: JSON.stringify([["SET", key, JSON.stringify(value), "EX", ttlSeconds]]),
-  });
+  await kvSet(key, JSON.stringify(value), { ttlSeconds });
 }
 
 // ── Public API ────────────────────────────────────────────────────────────────

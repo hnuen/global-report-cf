@@ -16,10 +16,10 @@ on:
         required: false
         type: string
       batches:
-        description: Comma-separated small source batches (for example 1:1,3:1)
+        description: Comma-separated source batches - "1" (whole group) or "3:1" (quarter of a group)
         required: false
         type: string
-        default: "1:1,2:1"
+        default: "1,2:1,3:1"
       backfill_hours:
         description: Optional catch-up window (1-168 hours); delivered items remain deduplicated
         required: false
@@ -52,16 +52,21 @@ jobs:
           # external-subrequest limit. This path never calls Gemini.
           FAILED=0
           TOTAL=0
-          BATCHES="${BATCHES_INPUT:-1:1,2:1}"
+          BATCHES="${BATCHES_INPUT:-1,2:1,3:1}"
           for BATCH in ${BATCHES//,/ }; do
-            if [[ ! "$BATCH" =~ ^[1-4]:[1-4]$ ]]; then
+            # "G" = whole group G; "G:P" = quarter P of group G.
+            if [[ ! "$BATCH" =~ ^[1-4](:[1-4])?$ ]]; then
               echo "Invalid source batch: $BATCH"
               exit 1
             fi
             TOTAL=$((TOTAL + 1))
             GROUP="${BATCH%%:*}"
-            PART="${BATCH##*:}"
-            BODY="{\"group\":$GROUP,\"groupPart\":$PART}"
+            if [[ "$BATCH" == *:* ]]; then
+              PART="${BATCH##*:}"
+              BODY="{\"group\":$GROUP,\"groupPart\":$PART}"
+            else
+              BODY="{\"group\":$GROUP}"
+            fi
             HTTP=$(curl --silent --show-error --location \
               --output "/tmp/direct_group_${BATCH//:/_}.json" \
               --write-out "%{http_code}" \

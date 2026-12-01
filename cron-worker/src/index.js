@@ -1,55 +1,32 @@
 /**
  * Dispatch GitHub refresh and monitor workflows from Cloudflare Cron Triggers.
- * Monitor cadence is evaluated in America/New_York so daylight-saving changes
- * do not move the 9-11 AM and 3-5 PM priority windows.
+ * The monitor cadence is set on the admin page (/admin/alerts) and evaluated
+ * in America/New_York, so daylight-saving changes do not move the windows.
  */
+import { DEFAULT_SCHEDULE, SCHEDULE_KEY, monitorPlan, validateSchedule } from "./schedule.js";
+
+export { monitorPlan };
 const GITHUB_OWNER = "hnuen";
 const GITHUB_REPO = "global-report-cf";
 const GITHUB_REF = "main";
-const MONITOR_CRON = "2,17,32,47 * * * *";
+const MONITOR_CRON = "*/5 * * * *";
 const DEFAULT_WORKFLOW_FILE = "refresh.yml";
 
-const PEAK_ROTATION = [
-  "1:1,3:1", "1:2,2:1", "1:3,3:2", "1:4,2:2",
-  "1:1,3:3", "1:2,2:3", "1:3,3:4", "1:4,2:4",
-];
-const STANDARD_ROTATION = [
-  "1:1,2:1", "1:2,3:1", "1:3,2:2", "1:4,3:2",
-  "2:3,4:1", "3:3,4:2", "2:4,4:3", "3:4,4:4",
-];
-
-function easternClock(scheduledTime) {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(new Date(scheduledTime));
-  const value = type => Number(parts.find(part => part.type === type)?.value ?? 0);
-  return { hour: value("hour"), minute: value("minute") };
-}
-
-export function monitorPlan(scheduledTime) {
-  const { hour, minute } = easternClock(scheduledTime);
-  const quarter = Math.floor(minute / 15);
-  const peak = (hour >= 9 && hour < 11) || (hour >= 15 && hour < 17);
-  const daytime = hour >= 7 && hour < 20;
-
-  if (!peak && daytime && quarter % 2 === 0) return null;
-  if (!peak && !daytime && quarter !== 1) return null;
-
-  if (peak) {
-    const peakSlot = ((hour % 2) * 4 + quarter) % PEAK_ROTATION.length;
-    return { batches: PEAK_ROTATION[peakSlot], cadence: "priority-15m" };
+/**
+ * Load the admin-configured schedule from the shared D1 database (binding
+ * ALERT_DB, table alert_state). Any problem falls back to DEFAULT_SCHEDULE so
+ * a storage hiccup never stops monitoring.
+ */
+export async function loadSchedule(env) {
+  try {
+    const row = await env.ALERT_DB?.prepare(
+      "SELECT value FROM alert_state WHERE key = ?1 AND (expires_at IS NULL OR expires_at > ?2)",
+    ).bind(SCHEDULE_KEY, Math.floor(Date.now() / 1000)).first();
+    return row?.value ? validateSchedule(JSON.parse(row.value)) : DEFAULT_SCHEDULE;
+  } catch (error) {
+    console.warn(`[cron-trigger] schedule load failed, using defaults: ${String(error).slice(0, 120)}`);
+    return DEFAULT_SCHEDULE;
   }
-
-  const standardSlot = daytime
-    ? Math.floor((hour * 4 + quarter) / 2) % STANDARD_ROTATION.length
-    : hour % STANDARD_ROTATION.length;
-  return {
-    batches: STANDARD_ROTATION[standardSlot],
-    cadence: daytime ? "daytime-30m" : "overnight-60m",
-  };
 }
 
 async function triggerWorkflow(env, workflowFile, inputs) {
@@ -73,7 +50,7 @@ async function triggerWorkflow(env, workflowFile, inputs) {
 export default {
   async scheduled(event, env) {
     const isMonitor = event.cron === MONITOR_CRON;
-    const plan = isMonitor ? monitorPlan(event.scheduledTime) : null;
+    const plan = isMonitor ? monitorPlan(event.scheduledTime, await loadSchedule(env)) : null;
     if (isMonitor && !plan) {
       console.log(`[cron-trigger] skipped monitor tick at ${new Date(event.scheduledTime).toISOString()}`);
       return;

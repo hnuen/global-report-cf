@@ -11,11 +11,11 @@ test("Cloudflare cron is the sole monitor scheduler and exposes no public trigge
     read(".github/workflows/monitor.yml"),
   ]);
   assert.doesNotMatch(worker, /async fetch\s*\(/);
-  assert.ok(workerConfig.includes('"2,17,32,47 * * * *"'));
+  assert.ok(workerConfig.includes('"*/5 * * * *"'));
   assert.ok(worker.includes("America/New_York"));
-  assert.ok(worker.includes("priority-15m"));
-  assert.ok(worker.includes("daytime-30m"));
-  assert.ok(worker.includes("overnight-60m"));
+  assert.ok((await read("cron-worker/src/schedule.js")).includes('timeZone: "America/New_York"'));
+  assert.ok(worker.includes("loadSchedule"));
+  assert.ok(workerConfig.includes('binding = "ALERT_DB"'));
   assert.doesNotMatch(githubMonitor, /^\s*schedule:/m);
 });
 
@@ -36,7 +36,7 @@ test("monitor delivery survives source-refresh outages and supports bounded catc
   assert.match(workflow, /get\("alertedArticles", \[\]\)\[:5\]/);
   assert.match(workflow, /HTTP" != "409".*HTTP" != "500"/);
   assert.match(workflow, /BATCHES_INPUT/);
-  assert.ok(workflow.includes("^[1-4]:[1-4]$"));
+  assert.ok(workflow.includes("^[1-4](:[1-4])?$"));
   assert.match(monitor, /const archivedArticles = briefing\.articles/);
   assert.match(monitor, /selectMonitorArticles\(archivedArticles/);
   assert.doesNotMatch(monitor, /loadArticleLibrary/);

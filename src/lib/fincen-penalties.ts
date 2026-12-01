@@ -24,6 +24,15 @@ export interface FinCENPenalty {
 
 export const FINCEN_PENALTIES: FinCENPenalty[] = [
   {
+    id:"F2026-03", date:"2026-10-13", year:2026,
+    institution:"Bank of America, N.A.", institutionType:"Bank",
+    penalty:1200000000, penaltyDisplay:"$1.2B",
+    agencies:["FinCEN","OCC","OFAC"], voluntaryDisclosure:false, egregious:true,
+    violation:"Willful BSA violations (Jan 2018 – Jul 2025) — Event Processor transaction-monitoring and customer due diligence failures; over $5B in suspicious activity unreported or reported late, including Chinese money laundering networks and southwest-border risks",
+    program:"BSA / AML", sourceUrl:"https://www.fincen.gov/system/files/2026-10/BoA-Consent-Order-Execution-Final.pdf",
+    notes:"FinCEN Matter No. 2026-03. $750M credited for the concurrent OCC civil money penalty; $450M payable to Treasury. Third-largest penalty in Treasury history",
+  },
+  {
     id:"F2026-02", date:"2026-08-03", year:2026,
     institution:"UBS Financial Services Inc.", institutionType:"Securities",
     penalty:125000000, penaltyDisplay:"$125M",

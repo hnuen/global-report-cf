@@ -7,7 +7,7 @@
  * older v2 collections are retained as a read-only archive for the authenticated
  * weekly backup, but are never downloaded by page views or refresh jobs.
  *
- * Storage: Upstash Redis — per-section keys "app:article-library:v2:{section}"
+ * Storage: Cloudflare D1 (via ./kv, migrated from Upstash) — per-section keys "app:article-library:v2:{section}"
  *   (one key per section: sanctions, economics, regions, occ, penalties, bis).
  *   No TTL. Splitting across keys keeps each key well under Upstash's 1 MB
  *   per-key limit regardless of how many articles accumulate.
@@ -15,6 +15,7 @@
  */
 
 import type { Article } from "./types";
+import { kvGet, kvMGet, kvMSet, kvSet } from "./kv.ts";
 
 const LEGACY_KEY = "app:article-library:v1";
 const KEY_PREFIX = "app:article-library:v2:";
@@ -30,74 +31,20 @@ function hotSectionKey(sec: string): string {
   return `${HOT_KEY_PREFIX}${sec}`;
 }
 
-// ── Upstash REST helpers (direct — StorageManager only exposes load/save Briefing) ──
-
-function upstashUrl()   { return process.env.UPSTASH_REDIS_REST_URL  ?? ""; }
-function upstashToken() { return process.env.UPSTASH_REDIS_REST_TOKEN ?? ""; }
+// ── Storage helpers (Cloudflare D1 via ./kv; Upstash is read-through only) ──
 
 async function redisGet(key: string): Promise<string | null> {
-  const url = upstashUrl(); const token = upstashToken();
-  if (!url || !token) return null;
-  try {
-    const res = await fetch(`${url}/get/${encodeURIComponent(key)}`, {
-      headers: { Authorization: `Bearer ${token}` },
-    });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return data.result ?? null;
-  } catch { return null; }
+  return kvGet(key);
 }
 
-async function redisSet(key: string, value: string): Promise<void> {
-  const url = upstashUrl(); const token = upstashToken();
-  if (!url || !token) return;
-  try {
-    await fetch(`${url}/set/${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ value }),
-    });
-  } catch { /* non-fatal */ }
-}
-
-/**
- * Batch GET multiple keys in a single Upstash pipeline request (1 subrequest).
- * Replaces N individual GETs to stay within CF Workers' 50-subrequest limit.
- */
+/** Batch GET — one D1 batch call regardless of key count. */
 async function redisMGet(keys: string[]): Promise<(string | null)[]> {
-  const url = upstashUrl(); const token = upstashToken();
-  if (!url || !token) return keys.map(() => null);
-  try {
-    const commands = keys.map(k => ["GET", k]);
-    const res = await fetch(`${url}/pipeline`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify(commands),
-    });
-    if (!res.ok) return keys.map(() => null);
-    const data: { result: string | null }[] = await res.json();
-    const bytes = data.reduce((sum, item) => sum + (item.result ? item.result.length : 0), 0);
-    console.log(`[redis-bandwidth] article-library read keys=${keys.length} bytes~=${bytes}`);
-    return data.map(r => r.result ?? null);
-  } catch { return keys.map(() => null); }
+  return kvMGet(keys);
 }
 
-/**
- * Batch SET multiple key/value pairs in a single Upstash pipeline request (1 subrequest).
- */
+/** Batch SET — one D1 batch call regardless of key count. */
 async function redisMSet(pairs: { key: string; value: string }[]): Promise<void> {
-  const url = upstashUrl(); const token = upstashToken();
-  if (!url || !token || pairs.length === 0) return;
-  try {
-    const commands = pairs.map(({ key, value }) => ["SET", key, value]);
-    const bytes = pairs.reduce((sum, pair) => sum + pair.value.length, 0);
-    console.log(`[redis-bandwidth] article-library write keys=${pairs.length} bytes~=${bytes}`);
-    await fetch(`${url}/pipeline`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify(commands),
-    });
-  } catch { /* non-fatal */ }
+  await kvMSet(pairs);
 }
 
 async function redisGetArticles(key: string): Promise<Article[]> {
@@ -121,15 +68,7 @@ function briefHashUrl(url: string): string {
 }
 
 async function redisSetTtl(key: string, value: string, ttl: number): Promise<void> {
-  const url = upstashUrl(); const token = upstashToken();
-  if (!url || !token) return;
-  try {
-    await fetch(`${url}/set/${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ value, ex: ttl }),
-    });
-  } catch { /* non-fatal */ }
+  await kvSet(key, value, { ttlSeconds: ttl });
 }
 
 export async function getCachedBrief(url: string): Promise<string | null> {

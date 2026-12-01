@@ -27,7 +27,7 @@ import { ALERT_CATEGORIES, validateCategoryKeys, type AlertCategory } from "@/sr
 
 export const dynamic = "force-dynamic";
 
-const appUrl = process.env.APP_URL ?? "https://global-report-cf.pages.dev";
+const appUrl = process.env.APP_URL ?? "https://sanctionnews.com";
 
 function makeTestArticle(cat: AlertCategory): ScoredArticle {
   return {

@@ -9,6 +9,7 @@ export const dynamic = "force-dynamic";
  * POST /api/ofac-update         — applies a diff { programId, newGLs, newEOs, removedGLs, removedEOs, checkedAt }
  */
 import { NextRequest, NextResponse } from "next/server";
+import { kvGet, kvListPush, kvListRange, kvSet } from "@/src/lib/kv";
 import { SANCTIONS_PROGRAMS } from "@/src/lib/sanctions-programs-library";
 import { validateOfacUpdateBody } from "@/src/lib/request-validation";
 import { hasSecret } from "@/src/lib/request-auth";
@@ -21,64 +22,24 @@ function isAuthorised(req: NextRequest): boolean {
   return hasSecret(req, process.env.OFAC_UPDATE_SECRET, "x-ofac-update-secret");
 }
 
+// Storage: Cloudflare D1 via kv (legacy Upstash values migrate on first read).
 async function redisGet(key: string) {
-  const u = process.env.UPSTASH_REDIS_REST_URL;
-  const t = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!u || !t) return null;
-  try {
-    const r = await fetch(`${u}/get/${encodeURIComponent(key)}`,
-      { headers: { Authorization: `Bearer ${t}` } });
-    const d = await r.json();
-    return d.result ? JSON.parse(d.result) : null;
-  } catch { return null; }
+  const raw = await kvGet(key);
+  if (!raw) return null;
+  try { return JSON.parse(raw); } catch { return null; }
 }
 
 async function redisSet(key: string, value: any, ex?: number) {
-  const u = process.env.UPSTASH_REDIS_REST_URL;
-  const t = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!u || !t) throw new Error("Redis is not configured");
-  {
-    const body: any = { value: JSON.stringify(value) };
-    if (ex) body.ex = ex;
-    const response = await fetch(`${u}/set/${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${t}`, "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
-    if (!response.ok) throw new Error(`Redis SET failed (${response.status})`);
-  }
+  await kvSet(key, JSON.stringify(value), { ttlSeconds: ex, strict: true });
 }
 
 async function redisLpush(key: string, value: any) {
-  const u = process.env.UPSTASH_REDIS_REST_URL;
-  const t = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!u || !t) throw new Error("Redis is not configured");
-  {
-    const pushed = await fetch(`${u}/lpush/${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${t}`, "Content-Type": "application/json" },
-      body: JSON.stringify([JSON.stringify(value)]),
-    });
-    if (!pushed.ok) throw new Error(`Redis LPUSH failed (${pushed.status})`);
-    // Keep only last 50 history entries
-    const trimmed = await fetch(`${u}/ltrim/${encodeURIComponent(key)}/0/49`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${t}` },
-    });
-    if (!trimmed.ok) throw new Error(`Redis LTRIM failed (${trimmed.status})`);
-  }
+  // Keep only last 50 history entries
+  await kvListPush(key, value, 50, { strict: true });
 }
 
 async function redisLrange(key: string, start = 0, end = 19) {
-  const u = process.env.UPSTASH_REDIS_REST_URL;
-  const t = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!u || !t) return [];
-  try {
-    const r = await fetch(`${u}/lrange/${encodeURIComponent(key)}/${start}/${end}`,
-      { headers: { Authorization: `Bearer ${t}` } });
-    const d = await r.json();
-    return (d.result || []).map((s: string) => JSON.parse(s));
-  } catch { return []; }
+  return kvListRange(key, start, end);
 }
 
 // GET — fetch current override + history for a program
