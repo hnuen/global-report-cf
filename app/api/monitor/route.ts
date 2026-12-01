@@ -161,6 +161,7 @@ async function runMonitor(topic?: string, force = false, backfillHours?: number)
   const scoringSettings = {
     ...alertSettings,
     threshold: 0,
+    deliveryThreshold: alertSettings.threshold,
     maxAgeHours: effectiveMaxAgeHours,
   };
   const scored = scoreAll(monitorArticles, scoringSettings);

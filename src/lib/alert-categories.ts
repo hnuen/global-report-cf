@@ -1,3 +1,8 @@
+import { ALERT_SOURCE_GROUPS } from "./alert-sources.ts";
+
+const ALL_SOURCE_GROUPS: string[] = ALERT_SOURCE_GROUPS.map(group => group.key);
+const DEFAULT_SUBSCRIBER_SOURCE_GROUPS: string[] = ALL_SOURCE_GROUPS.filter(key => key !== "media");
+
 /**
  * Alert categories — the user-facing grouping of the app's internal article
  * sections. Subscribers pick one or more categories at registration; alerts
@@ -100,6 +105,10 @@ export function mergeRecipients(
   staticMinAlertScore = 0,
 ): SectionRecipient[] {
   const byTo = new Map<string, SectionRecipient>();
+  // null sourceGroups = the subscriber default (government groups only; media
+  // is opt-in). Expand it before a union so merging the owner's full list with
+  // a subscriber default never silently drops media.
+  const expand = (groups: string[] | null) => groups ?? DEFAULT_SUBSCRIBER_SOURCE_GROUPS;
   const add = (to: string, sections: string[] | null, sourceGroups: string[] | null = null, minAlertScore = staticMinAlertScore) => {
     if (!to) return;
     const existing = byTo.get(to);
@@ -107,11 +116,18 @@ export function mergeRecipients(
     byTo.set(to, {
       to,
       sections: existing.sections === null || sections === null ? null : Array.from(new Set([...existing.sections, ...sections])),
-      sourceGroups: existing.sourceGroups === null || sourceGroups === null ? null : Array.from(new Set([...existing.sourceGroups, ...sourceGroups])),
+      sourceGroups: existing.sourceGroups === null && sourceGroups === null
+        ? null
+        : Array.from(new Set([...expand(existing.sourceGroups), ...expand(sourceGroups)])),
       minAlertScore: Math.min(existing.minAlertScore, minAlertScore),
     });
   };
-  for (const to of staticTos) add(to, null); // env-var recipients → all categories
+  // Env-var recipients are the site owner: all categories and ALL source
+  // groups, including well-known media. (They previously fell into the
+  // subscriber default, which excludes media, so the owner never received a
+  // single public-news alert.) Whether media alerts at all is controlled
+  // centrally by the admin "Public news alerts" switch in the scorer.
+  for (const to of staticTos) add(to, null, ALL_SOURCE_GROUPS);
   for (const d of dynamic) add(d.to, d.sections?.length ? d.sections : null, d.sourceGroups?.length ? d.sourceGroups : null, Number.isFinite(d.minAlertScore) ? Number(d.minAlertScore) : 0);
   return Array.from(byTo.values());
 }

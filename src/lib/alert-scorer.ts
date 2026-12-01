@@ -154,6 +154,32 @@ const ALERT_MAX_AGE_HOURS: number | undefined =
 export interface AlertScoringSettings {
   threshold: number;
   maxAgeHours: number | null;
+  /** Public-news (non-government) alerts. Undefined = enabled with defaults. */
+  mediaAlerts?: boolean;
+  mediaMinScore?: number;
+  /**
+   * The delivery threshold (admin "minimum alert score"). /api/monitor scores
+   * with threshold 0 and applies the threshold per recipient at delivery, so
+   * the media lift needs the real value separately.
+   */
+  deliveryThreshold?: number;
+}
+
+/**
+ * Headline must be about sanctions/enforcement for a public-news story to
+ * alert. Headline only: body text mentions "sanctions" in passing far too
+ * often (e.g. war coverage), which produced false positives in testing.
+ */
+export const MEDIA_RELEVANCE_PATTERN = /\bsanction|\bOFAC\b|\bdesignat(?:ed|es|ion)\b|\bexport controls?\b|\bentity list\b|\bembargo|\bmoney[- ]laundering\b|\banti-money\b|\basset freeze|\bfrozen assets\b|\bblacklist|\bshadow fleet\b|\bsanctions[- ]evasion\b/i;
+
+/** Official government / intergovernmental host (the sources that score 100). */
+export function isOfficialAlertUrl(url?: string): boolean {
+  if (!url) return false;
+  let host: string;
+  try { host = new URL(url).hostname.replace(/^www\./, "").toLowerCase(); } catch { return false; }
+  return host.endsWith(".gov") || host === "gov.uk" || host.endsWith(".gov.uk") ||
+    host === "europa.eu" || host.endsWith(".europa.eu") ||
+    host === "un.org" || host.endsWith(".un.org") || host.endsWith(".mil");
 }
 
 const MONTH_NUM: Record<string, number> = {
@@ -451,7 +477,36 @@ export function scoreArticle(article: Article, settings?: AlertScoringSettings):
     );
   }
 
-  const shouldAlert = hasUsableText && hasArticleHeadline && sectionOk && score >= threshold && recentEnough && !isNoNewsFiller && !isRegulatoryNonEvent && !isAiGenerated && hasTrustedSource && hasDirectLink;
+  // 12. Public-news gate and lift. Government sources are force-scored to 100
+  //     above; well-known media (BBC, Reuters, Al Jazeera, ...) only reach
+  //     ~40-55 even for genuine sanctions stories, so they never cleared the
+  //     65 threshold and no media story ever alerted. A media story now:
+  //       - that already clears the delivery threshold alerts as before;
+  //       - that scores between mediaMinScore and the threshold is lifted to
+  //         the threshold ONLY if its headline is about sanctions/enforcement
+  //         (stops "hippo attack"-style keyword matches), so per-recipient
+  //         thresholds treat it like an item that just cleared the bar.
+  let mediaGateOk = true;
+  if (hasTrustedSource && !isOfficialAlertUrl(article.sourceUrl)) {
+    const mediaEnabled = settings?.mediaAlerts ?? true;
+    const mediaMin = settings?.mediaMinScore ?? 40;
+    const bar = settings?.deliveryThreshold ?? threshold;
+    if (!mediaEnabled) {
+      mediaGateOk = false;
+      reasons.push("public news alerts are turned off in admin settings — never alerts");
+    } else if (score < bar && score >= mediaMin) {
+      // Only the lift needs the relevance check; a media story that already
+      // clears the bar on its own (major world event) alerts exactly as before.
+      if (MEDIA_RELEVANCE_PATTERN.test(article.headline)) {
+        reasons.push(`sanctions-relevant public news (score ${score} ≥ media minimum ${mediaMin}) → lifted to ${bar}`);
+        score = bar;
+      } else {
+        reasons.push("public news below the alert score without a sanctions/enforcement headline — not lifted");
+      }
+    }
+  }
+
+  const shouldAlert = hasUsableText && hasArticleHeadline && sectionOk && score >= threshold && recentEnough && !isNoNewsFiller && !isRegulatoryNonEvent && !isAiGenerated && hasTrustedSource && hasDirectLink && mediaGateOk;
 
   return { article, score, reasons, shouldAlert };
 }

@@ -267,7 +267,7 @@ test("admin threshold changes sensitivity but cannot bypass safety gates", () =>
 
 test("admin alert settings are strictly bounded", () => {
   assert.deepEqual(validateAlertSettings({ threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4 }), {
-    threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4,
+    threshold: 70, maxAgeHours: null, maxAlertsPerRun: 4, mediaAlerts: true, mediaMinScore: 40,
   });
   assert.throws(() => validateAlertSettings({ threshold: -1, maxAgeHours: 48, maxAlertsPerRun: 4 }));
   assert.throws(() => validateAlertSettings({ threshold: 70, maxAgeHours: 999, maxAlertsPerRun: 4 }));
