@@ -1,58 +1,32 @@
 /**
  * Dispatch GitHub refresh and monitor workflows from Cloudflare Cron Triggers.
- * Monitor cadence is evaluated in America/New_York so daylight-saving changes
- * do not move the 9-11 AM and 3-5 PM priority windows.
+ * The monitor cadence is set on the admin page (/admin/alerts) and evaluated
+ * in America/New_York, so daylight-saving changes do not move the windows.
  */
+import { DEFAULT_SCHEDULE, SCHEDULE_KEY, monitorPlan, validateSchedule } from "./schedule.js";
+
+export { monitorPlan };
 const GITHUB_OWNER = "hnuen";
 const GITHUB_REPO = "global-report-cf";
 const GITHUB_REF = "main";
 const MONITOR_CRON = "*/5 * * * *";
 const DEFAULT_WORKFLOW_FILE = "refresh.yml";
 
-// Every monitor run fetches ALL of group 1 (OFAC recent-action news +
-// Treasury's newest press releases: 6 sources) in one batch — the
-// time-critical sanctions signal. Workers Paid lifts the old 50-subrequest
-// ceiling that forced group 1 into quarter-batches. The remaining groups
-// (2 = Federal Register/State/OFAC news, 3 = UK/EU/BIS/OCC/Fed/FinCEN,
-// 4 = regional + wire media) rotate two quarter-batches per run.
-const ROTATION = [
-  "2:1,3:1", "2:2,3:2", "2:3,3:3", "2:4,3:4",
-  "4:1,4:2", "4:3,4:4",
-];
-
-function easternClock(scheduledTime) {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    weekday: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(new Date(scheduledTime));
-  const value = type => parts.find(part => part.type === type)?.value ?? "";
-  return { weekday: value("weekday"), hour: Number(value("hour")), minute: Number(value("minute")) };
-}
-
 /**
- * Cadence (America/New_York):
- *   weekday 9-11 AM and 3-5 PM  -> every 5 minutes  ("priority-5m")
- *   weekday 7 AM - 8 PM         -> every 10 minutes ("daytime-10m")
- *   nights and weekends         -> every 30 minutes ("offpeak-30m")
- * A full rotation of groups 2-4 therefore completes every 30 min at peak,
- * every hour in the daytime, and every 3 hours off-peak.
+ * Load the admin-configured schedule from the shared D1 database (binding
+ * ALERT_DB, table alert_state). Any problem falls back to DEFAULT_SCHEDULE so
+ * a storage hiccup never stops monitoring.
  */
-export function monitorPlan(scheduledTime) {
-  const { weekday, hour, minute } = easternClock(scheduledTime);
-  const weekend = weekday === "Sat" || weekday === "Sun";
-  const peak = !weekend && ((hour >= 9 && hour < 11) || (hour >= 15 && hour < 17));
-  const daytime = !weekend && hour >= 7 && hour < 20;
-  const interval = peak ? 5 : daytime ? 10 : 30;
-  if (minute % interval !== 0) return null;
-
-  const slot = Math.floor(new Date(scheduledTime).getTime() / (interval * 60_000)) % ROTATION.length;
-  return {
-    batches: `1,${ROTATION[slot]}`,
-    cadence: peak ? "priority-5m" : daytime ? "daytime-10m" : "offpeak-30m",
-  };
+export async function loadSchedule(env) {
+  try {
+    const row = await env.ALERT_DB?.prepare(
+      "SELECT value FROM alert_state WHERE key = ?1 AND (expires_at IS NULL OR expires_at > ?2)",
+    ).bind(SCHEDULE_KEY, Math.floor(Date.now() / 1000)).first();
+    return row?.value ? validateSchedule(JSON.parse(row.value)) : DEFAULT_SCHEDULE;
+  } catch (error) {
+    console.warn(`[cron-trigger] schedule load failed, using defaults: ${String(error).slice(0, 120)}`);
+    return DEFAULT_SCHEDULE;
+  }
 }
 
 async function triggerWorkflow(env, workflowFile, inputs) {
@@ -76,7 +50,7 @@ async function triggerWorkflow(env, workflowFile, inputs) {
 export default {
   async scheduled(event, env) {
     const isMonitor = event.cron === MONITOR_CRON;
-    const plan = isMonitor ? monitorPlan(event.scheduledTime) : null;
+    const plan = isMonitor ? monitorPlan(event.scheduledTime, await loadSchedule(env)) : null;
     if (isMonitor && !plan) {
       console.log(`[cron-trigger] skipped monitor tick at ${new Date(event.scheduledTime).toISOString()}`);
       return;

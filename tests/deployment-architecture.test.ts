@@ -13,9 +13,9 @@ test("Cloudflare cron is the sole monitor scheduler and exposes no public trigge
   assert.doesNotMatch(worker, /async fetch\s*\(/);
   assert.ok(workerConfig.includes('"*/5 * * * *"'));
   assert.ok(worker.includes("America/New_York"));
-  assert.ok(worker.includes("priority-5m"));
-  assert.ok(worker.includes("daytime-10m"));
-  assert.ok(worker.includes("offpeak-30m"));
+  assert.ok((await read("cron-worker/src/schedule.js")).includes('timeZone: "America/New_York"'));
+  assert.ok(worker.includes("loadSchedule"));
+  assert.ok(workerConfig.includes('binding = "ALERT_DB"'));
   assert.doesNotMatch(githubMonitor, /^\s*schedule:/m);
 });
 

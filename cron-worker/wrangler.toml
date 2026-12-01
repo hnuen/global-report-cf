@@ -15,12 +15,19 @@ head_sampling_rate = 0.1
 # Two workflows are dispatched from here now (see src/index.js's
 # CRON_WORKFLOW_MAP, which maps each cron string below to a workflow file):
 #   - refresh.yml  : the original 4 slots, business-hours cadence.
-#   - monitor.yml  : priority-aware rotation; every 5 minutes during weekday
-#     9-11 AM and 3-5 PM Eastern, 10 minutes in weekday daytime, 30 minutes
-#     nights/weekends. Every run fetches all of group 1 (OFAC/Treasury).
+#   - monitor.yml  : cadence set on the admin page (/admin/alerts), stored in
+#     D1; default weekdays 9 AM-6 PM Eastern every 10 minutes, otherwise every
+#     4 hours. Every run fetches all of group 1 (OFAC/Treasury).
 #     If you add another workflow here, add its cron string AND a
 #     matching entry in CRON_WORKFLOW_MAP — anything not in that map falls
 #     back to dispatching refresh.yml.
+# Same D1 database as the Pages app: the Worker reads the admin-configured
+# monitor schedule (key admin:monitor-schedule in alert_state).
+[[d1_databases]]
+binding = "ALERT_DB"
+database_name = "global-report-alert-state"
+database_id = "038a1ea9-21b9-4a07-a345-40a7a55fe615"
+
 [triggers]
 crons = [
   "7 13,15,17,19,21,22 * * *", # six refreshes during U.S. business hours
