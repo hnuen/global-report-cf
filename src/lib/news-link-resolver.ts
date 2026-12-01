@@ -1,4 +1,5 @@
 import type { OfficialSource } from "./official-sources";
+import { kvGet, kvSet } from "./kv.ts";
 
 const CACHE_KEY = "news:publisher-links:v1";
 const CACHE_TTL_SECONDS = 14 * 24 * 60 * 60;
@@ -6,12 +7,6 @@ const MAX_CACHE_ENTRIES = 300;
 export const MAX_LINK_RESOLUTIONS_PER_BATCH = 5;
 
 export type PublisherLinkCache = Record<string, { url: string; resolvedAt: string }>;
-
-function configuredRedis(): { url: string; token: string } | null {
-  const url = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
-  return url && token ? { url, token } : null;
-}
 
 export function publisherDomainsForSource(sourceName: string): string[] {
   if (sourceName.startsWith("AP News ")) return ["apnews.com"];
@@ -77,15 +72,8 @@ export async function resolveGoogleNewsPublisherUrl(
 }
 
 export async function loadPublisherLinkCache(): Promise<PublisherLinkCache> {
-  const cfg = configuredRedis();
-  if (!cfg) return {};
   try {
-    const response = await fetch(`${cfg.url}/get/${encodeURIComponent(CACHE_KEY)}`, {
-      headers: { Authorization: `Bearer ${cfg.token}` },
-      signal: AbortSignal.timeout(2500),
-    });
-    if (!response.ok) return {};
-    const raw = (await response.json() as { result?: string | null }).result;
+    const raw = await kvGet(CACHE_KEY);
     return raw ? JSON.parse(raw) as PublisherLinkCache : {};
   } catch {
     return {};
@@ -93,23 +81,13 @@ export async function loadPublisherLinkCache(): Promise<PublisherLinkCache> {
 }
 
 export async function savePublisherLinkCache(cache: PublisherLinkCache): Promise<void> {
-  const cfg = configuredRedis();
-  if (!cfg) return;
   const trimmed = Object.fromEntries(
     Object.entries(cache)
       .sort((a, b) => b[1].resolvedAt.localeCompare(a[1].resolvedAt))
       .slice(0, MAX_CACHE_ENTRIES),
   );
-  try {
-    await fetch(`${cfg.url}/set/${encodeURIComponent(CACHE_KEY)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${cfg.token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ value: JSON.stringify(trimmed), ex: CACHE_TTL_SECONDS }),
-      signal: AbortSignal.timeout(2500),
-    });
-  } catch {
-    // Resolution is an optional media enhancement; cache failure is non-fatal.
-  }
+  // Resolution is an optional media enhancement; cache failure is non-fatal.
+  await kvSet(CACHE_KEY, JSON.stringify(trimmed), { ttlSeconds: CACHE_TTL_SECONDS });
 }
 
 /** Resolve at most five new links across the whole Worker invocation. */

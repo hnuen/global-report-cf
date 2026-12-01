@@ -15,6 +15,7 @@
  */
 
 import type { FinCENPenalty } from "./fincen-penalties";
+import { kvGet, kvSet } from "./kv.ts";
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
@@ -34,34 +35,14 @@ const PENALTY_PATTERNS = [
   /\bfines?\s+\S/i,
 ];
 
-// ── Upstash helpers (mirrors penalties-fetcher.ts) ────────────────────────────
-
-function upstashUrl()   { return process.env.UPSTASH_REDIS_REST_URL  ?? ""; }
-function upstashToken() { return process.env.UPSTASH_REDIS_REST_TOKEN ?? ""; }
+// ── Storage helpers (Cloudflare D1 via ./kv) ──────────────────────────────────
 
 async function redisGet(key: string): Promise<string | null> {
-  const url = upstashUrl(), token = upstashToken();
-  if (!url || !token) return null;
-  try {
-    const res = await fetch(`${url}/get/${encodeURIComponent(key)}`, {
-      headers: { Authorization: `Bearer ${token}` },
-    });
-    if (!res.ok) return null;
-    const data = await res.json() as { result: string | null };
-    return data.result ?? null;
-  } catch { return null; }
+  return kvGet(key);
 }
 
 async function redisSet(key: string, value: string, ttl: number): Promise<void> {
-  const url = upstashUrl(), token = upstashToken();
-  if (!url || !token) return;
-  try {
-    await fetch(`${url}/set/${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ value, ex: ttl }),
-    });
-  } catch { /* non-fatal */ }
+  await kvSet(key, value, { ttlSeconds: ttl });
 }
 
 // ── HTML Parser ───────────────────────────────────────────────────────────────

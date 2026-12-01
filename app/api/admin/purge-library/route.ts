@@ -10,6 +10,7 @@ export const dynamic = "force-dynamic";
  */
 
 import { NextRequest, NextResponse } from "next/server";
+import { kvDel } from "@/src/lib/kv";
 
 const SECTIONS = ["sanctions", "economics", "regions", "occ", "penalties", "bis"];
 const V2_PREFIX = "app:article-library:v2:";
@@ -23,25 +24,11 @@ function isAuthorised(req: NextRequest): boolean {
 }
 
 async function redisDel(keys: string[]): Promise<{ deleted: number; errors: string[] }> {
-  const u = process.env.UPSTASH_REDIS_REST_URL;
-  const t = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!u || !t) return { deleted: 0, errors: ["No Redis credentials"] };
-
-  let deleted = 0;
-  const errors: string[] = [];
-  for (const key of keys) {
-    try {
-      const r = await fetch(`${u}/del/${encodeURIComponent(key)}`, {
-        method: "POST",
-        headers: { Authorization: `Bearer ${t}` },
-      });
-      const d = await r.json();
-      if (d.result === 1) deleted++;
-    } catch (e) {
-      errors.push(`${key}: ${String(e).slice(0, 60)}`);
-    }
+  try {
+    return { deleted: await kvDel(keys), errors: [] };
+  } catch (e) {
+    return { deleted: 0, errors: [String(e).slice(0, 120)] };
   }
-  return { deleted, errors };
 }
 
 export async function POST(req: NextRequest) {
