@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:08:24.007Z",
+  "updatedAt": "2026-12-01T21:08:11.672Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -3292,6 +3292,18 @@
   ],
   "ajNews": [
     {
+      "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Washington removed NATO ally Turkiye from advanced jet programme in 2019, after it purchased Russian S-400 missiles."
+    },
+    {
+      "title": "Russia and Pakistan seek to expand economic cooperation",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Russian President Vladimir Putin and visiting Prime Minister of Pakistan Shehbaz Sharif discussed closer economic ties."
+    },
+    {
       "title": "Iran prepares for regional economic summit as it defies US siege",
       "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
       "date": "December 1, 2026",
@@ -3302,12 +3314,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "Iran's currency has hit a record low of 3 million against the US dollar."
-    },
-    {
-      "title": "Al Jazeera reporter takes cover from Russian drone",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_al-jazeera-reporter-takes-cover-from-russian-drone-011226?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Al Jazeera’s Audrey Macalpine had to take shelter in Kyiv as air defences are activated."
     }
   ],
   "occNews": [
@@ -3352,13 +3358,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
       "date": "October 13, 2026",
       "description": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-      "category": "Monetary Policy"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "date": "October 7, 2026",
-      "description": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
       "category": "Monetary Policy"
     }
   ],
@@ -3462,28 +3461,34 @@
       "description": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
     },
     {
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor."
-    },
-    {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
-    },
-    {
       "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
     },
     {
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor."
+    },
+    {
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there."
+    },
+    {
       "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
       "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother."
+    },
+    {
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
     },
     {
       "title": "Anthropic says it has found potential flaws in encryption technology",
@@ -3870,6 +3875,42 @@
       "description": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne."
     },
     {
+      "title": "Heavy rain pummels California in US as millions face flood risk",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Heavy rain and flash floods pound California as an El Nino-driven storm sweeps across the state."
+    },
+    {
+      "title": "Protests erupt in Beirut over Hezbollah explosives case",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Hezbollah supporters burnt tyres and blocked roads in Beirut."
+    },
+    {
+      "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "US President Donald Trump called Israeli opposition leader Gadi Eisenkot for their first conversation."
+    },
+    {
+      "title": "US Supreme Court split over Alaska’s seizure of plane for smuggled beers",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Dispute involves the Excessive Fines Clause provision in the Constitution prohibiting unduly harsh financial penalties."
+    },
+    {
+      "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "The US Supreme Court is hearing new challenges to assault weapons bans."
+    },
+    {
+      "title": "Independent team probes lead contamination after US Army Iowa detonations",
+      "url": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Investigators are searching Iowa's soil for a fuller account of what the blasts left behind, to ensure public safety."
+    },
+    {
       "title": "Chile arrests French athletes for desecrating archaeological site",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
       "date": "December 1, 2026",
@@ -3882,10 +3923,10 @@
       "description": "With football director Jason Wilcox's departure and arrival of manager Mauricio Pochettino, what's next for crisis club?"
     },
     {
-      "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
+      "title": "Lebanese soldier killed during pro-Hezbollah rally in Beirut",
       "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
       "date": "December 1, 2026",
-      "description": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives."
+      "description": "The soldier was run over during protests against a decision to refer a Hezbollah-linked case to the Judicial Council."
     },
     {
       "title": "Pastor’s defiant message after Israeli settlers attack his church",
@@ -3897,7 +3938,7 @@
       "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
       "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
       "date": "December 1, 2026",
-      "description": "Aviation agency's head says funding is needed for upgrades that are 'an urgent national security priority'."
+      "description": "Aviation agency's head also says funding is needed for upgrades that are 'an urgent national security priority'."
     },
     {
       "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
@@ -3954,52 +3995,10 @@
       "description": "Measures include making it easier for defence and dual-use companies to take out loans."
     },
     {
-      "title": "Israel coalition talks live: Eisenkot, Bennett unite to unseat Netanyahu",
+      "title": "Israel coalition talks updates: Eisenkot, Bennett unite to unseat Netanyahu",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "Yashar party leader says he intends 'to move quickly' to present a government to the Knesset for its approval."
-    },
-    {
-      "title": "Chuck Schumer to return as Senate majority leader, now what?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-to-return-as-senate-majority-leader-now-what?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Al Jazeera’s Emma Withrow explains what Schumer's win means for the US and Israel."
-    },
-    {
-      "title": "UN: Israel committed war crimes in Lebanon",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "A UN investigation has found reasonable grounds to believe Israel committed war crimes in Lebanon."
-    },
-    {
-      "title": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Nvidia CEO Jensen Huang has arrived to testify in a closed-door interview with US lawmakers."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
-      "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy."
-    },
-    {
-      "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
-      "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Schumer will continue decade-long leadership of Senate Democrats, in defeat over party's progressive flank."
-    },
-    {
-      "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Achraf Hakimi and Sadio Mane are favourites for the men's award and Cameroon’s Monique Ngock leads the women's nominations."
-    },
-    {
-      "title": "Israeli settler attacks on West Bank churches draw global outrage",
-      "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The pogroms see fires set to St George Melkite Greek Catholic Church in Taybeh and the Latin Convent ⁠Church in Aboud."
     }
   ]
 }
