@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:08:22.936Z",
+  "updatedAt": "2026-12-01T17:08:20.028Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -3272,10 +3272,10 @@
       "description": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris."
     },
     {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine."
     },
     {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
@@ -3292,6 +3292,18 @@
   ],
   "ajNews": [
     {
+      "title": "Al Jazeera reporter takes cover from Russian drone",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_al-jazeera-reporter-takes-cover-from-russian-drone-011226?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Al Jazeera’s Audrey Macalpine had to take shelter in Kyiv as air defences are activated."
+    },
+    {
+      "title": "Qatar says it’s trying to revive US-Iran talks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran."
+    },
+    {
       "title": "Kim Jong Un arrives in China for state visit",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
       "date": "December 1, 2026",
@@ -3302,24 +3314,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013."
-    },
-    {
-      "title": "Why is North Korea’s Kim Jong Un visiting China now?",
-      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help."
-    },
-    {
-      "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-      "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges."
-    },
-    {
-      "title": "Why is Estonia closing all border crossings with Russia?",
-      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn."
     }
   ],
   "occNews": [
@@ -3444,10 +3438,10 @@
   ],
   "regionsNews": [
     {
-      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
-      "description": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today."
+      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
     },
     {
       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
@@ -3462,16 +3456,16 @@
       "description": "The bills have been passed in the parliament's lower House and will go to the upper House for approval."
     },
     {
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
+    },
+    {
       "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
       "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor."
-    },
-    {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
     },
     {
       "title": "Ford to end car production in Germany after more than 100 years",
@@ -3480,46 +3474,28 @@
       "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
     },
     {
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
+    },
+    {
+      "title": "Man accused of Washington crime spree claimed to be GTA character, police say",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The suspect faces multiple charges, including car theft, unarmed car jacking and burglary."
+    },
+    {
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother."
+    },
+    {
       "title": "Anthropic says it has found potential flaws in encryption technology",
       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
       "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers."
-    },
-    {
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo."
-    },
-    {
-      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance."
-    },
-    {
-      "title": "Haiti's security forces raid notorious gang stronghold",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom."
-    },
-    {
-      "title": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "Some foreign nationals are accused of using fake passports and expired immigration papers to register vehicles."
-    },
-    {
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "A 36-year-old woman has been charged with attempted murder for the shooting in March."
     },
     {
       "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
@@ -3576,10 +3552,10 @@
       "description": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy."
     },
     {
-      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
-      "description": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today."
+      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
     },
     {
       "title": "Ford to end car production in Germany after more than 100 years",
@@ -3591,7 +3567,7 @@
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
       "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 1, 2026",
-      "description": "The discount retailer is put on the market just days after the collapse of rival Poundland"
+      "description": "The discount chain has been put on the market just days after the collapse of rival Poundland."
     },
     {
       "title": "How Nvidia became a money-making machine worth trillions",
@@ -3900,7 +3876,43 @@
       "description": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne."
     },
     {
-      "title": "Israeli settler attacks on churches in the occupied West Bank: What we know",
+      "title": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Nvidia CEO Jensen Huang has arrived to testify in a closed-door interview with US lawmakers."
+    },
+    {
+      "title": "Nvidia CEO faces congressional grilling after affair with alleged spy",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy."
+    },
+    {
+      "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
+      "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Schumer will continue decade-long leadership of Senate Democrats, in defeat over party's progressive flank."
+    },
+    {
+      "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Achraf Hakimi and Sadio Mane are favourites for the men's award and Cameroon’s Monique Ngock leads the women's nominations."
+    },
+    {
+      "title": "‘Intolerable’: Settler attacks on West Bank churches prompt condemnations",
+      "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "The pogroms see fires set to St George Melkite Greek Catholic Church in Taybeh and the Latin Convent ⁠Church in Aboud."
+    },
+    {
+      "title": "Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns",
+      "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail."
+    },
+    {
+      "title": "Israeli settler attacks on churches in the West Bank: What we know",
       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated."
@@ -3988,36 +4000,6 @@
       "url": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
       "date": "December 1, 2026",
       "description": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours."
-    },
-    {
-      "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military."
-    },
-    {
-      "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland."
-    },
-    {
-      "title": "HIV infections rise in several countries as prevention funding falls",
-      "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV."
-    },
-    {
-      "title": "Palestine solidarity on display in Turkish football",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul."
-    },
-    {
-      "title": "Israeli settlers target churches in attacks on Palestinian villages",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-      "date": "December 1, 2026",
-      "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank."
     }
   ]
 }
