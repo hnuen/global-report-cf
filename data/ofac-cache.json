@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:08:18.649Z",
+  "updatedAt": "2026-12-01T05:17:41.293Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
@@ -3258,7 +3258,14 @@
       "description": "The Commission welcomes the Council's adoption of the 20th Russia sanctions package, that puts further pressure on Russia to engage in negotiations and do so on terms acceptable for Ukraine."
     }
   ],
-  "unNotices": [],
+  "unNotices": [
+    {
+      "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
+      "url": "https://press.un.org/en/2026/sc16521.doc.htm",
+      "date": "December 1, 2026",
+      "description": "The Security Council today adopted a resolution extending maritime interdiction authorizations and specified arms-control measures under the Al-Shabaab sanctions regime concerning Somalia until 30 November 2027."
+    }
+  ],
   "bbcNews": [
     {
       "title": "Estonia's border shutdown with Russia poses dilemma for families",
@@ -3273,16 +3280,16 @@
       "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad."
     },
     {
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
+    },
+    {
       "title": "Russian tourist killed in South Africa hippo attack",
       "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC."
-    },
-    {
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say."
     },
     {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
@@ -3305,6 +3312,24 @@
   ],
   "ajNews": [
     {
+      "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested."
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians"
+    },
+    {
+      "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade."
+    },
+    {
       "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
       "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
       "date": "November 30, 2026",
@@ -3315,36 +3340,6 @@
       "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
       "date": "November 30, 2026",
       "description": "The prime minister-designate faces a December 6 deadline to form a coalition."
-    },
-    {
-      "title": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Ukraine's President Volodymyr Zelenskyy says he's ready for compromise, but Russia's Vladimir Putin is not."
-    },
-    {
-      "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
-      "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Lawmakers set to probe reinstated tech giant CEO's affair with alleged Chinese spy later this week."
-    },
-    {
-      "title": "Estonia prepares to close Russian border crossings, deepening rift",
-      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Estonia says move deemed crucial for national security after an alleged Moscow-led sabotage attempt."
-    },
-    {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request."
-    },
-    {
-      "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?"
     }
   ],
   "occNews": [
@@ -3475,6 +3470,12 @@
   ],
   "regionsNews": [
     {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others."
+    },
+    {
       "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
@@ -3499,10 +3500,22 @@
       "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
     },
     {
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
+      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman."
+    },
+    {
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+    },
+    {
+      "title": "Greens become official opposition in Australian state for first time",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections."
     },
     {
       "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
@@ -3511,9 +3524,15 @@
       "description": "A 36-year-old woman has been charged with attempted murder for the shooting in March."
     },
     {
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean."
+    },
+    {
       "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
       "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
+      "date": "December 1, 2026",
       "description": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment."
     },
     {
@@ -3529,12 +3548,6 @@
       "description": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time."
     },
     {
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
-    },
-    {
       "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
       "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
@@ -3545,24 +3558,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "The move follows days of disruption to digital payments through banks and payment platforms."
-    },
-    {
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 29, 2026",
-      "description": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title."
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 29, 2026",
-      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
-    },
-    {
-      "title": "Brazil legend Neymar passes 500 career goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos."
     },
     {
       "title": "Spain's far right eyeing role in power for first time in 51 years",
@@ -3589,6 +3584,12 @@
       "description": "Millions of Spaniards have voted in an election that could see the far-right return to power."
     },
     {
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso."
+    },
+    {
       "title": "Spain's likely new leader looks to his right as coalition looms",
       "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
@@ -3607,22 +3608,10 @@
       "description": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks."
     },
     {
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal."
-    },
-    {
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans"
-    },
-    {
-      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "The Nations Championship's first year was marked by a new structure and a fantastic final."
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
     },
     {
       "title": "Should I fix my energy bill? Four things to consider as prices soar",
@@ -3631,16 +3620,28 @@
       "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
     },
     {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 30, 2026",
-      "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+      "title": "US issues rare warning over risks of doing business in China",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 1, 2026",
+      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping."
     },
     {
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 30, 2026",
+      "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+    },
+    {
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "November 27, 2026",
+      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
     },
     {
       "title": "East Midlands Railway to enter public ownership in May",
@@ -3653,12 +3654,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&amp;at_campaign=rss",
       "date": "November 30, 2026",
       "description": "Millions of people will receive their tax code digitally rather than through the post from February."
-    },
-    {
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "November 27, 2026",
-      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
     },
     {
       "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
@@ -3943,6 +3938,78 @@
       "description": "We ask people in the UK's second biggest how much they pay for their homes."
     },
     {
+      "title": "Court rejects Sarkozy appeal in Libya financing case",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence."
+    },
+    {
+      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "AI company says its discovery poses no practical threat to the security of encrypted information."
+    },
+    {
+      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach."
+    },
+    {
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages."
+    },
+    {
+      "title": "First Palestinian to face death penalty under new law",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler."
+    },
+    {
+      "title": "French athletes face charges for trespassing on Chilean geoglyph site",
+      "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph."
+    },
+    {
+      "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+      "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse."
+    },
+    {
+      "title": "How remote surgery could transform access to healthcare in Nigeria",
+      "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
+      "date": "December 1, 2026",
+      "description": "Nigeria’s telerobotic surgery opens new possibilities for expanding access to specialist healthcare across West Africa."
+    },
+    {
+      "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution."
+    },
+    {
+      "title": "Did Palestine just lose its staunchest supporter in Europe?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority."
+    },
+    {
+      "title": "See how World Cup stadium was transformed into a new venue",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "Doha’s Al Janoub Stadium is set to make sporting history"
+    },
+    {
+      "title": "US warns of ‘significant deterioration in China’s investment climate’",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "date": "November 30, 2026",
+      "description": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing"
+    },
+    {
       "title": "Nine nations sign charter for world’s first global defence bank",
       "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
       "date": "November 30, 2026",
@@ -3989,66 +4056,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
       "date": "November 30, 2026",
       "description": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel."
-    },
-    {
-      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force."
-    },
-    {
-      "title": "Pakistan and India tussle over Netflix programming",
-      "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "The latest move in a back-and-forth brawl between the access to each other's media content."
-    },
-    {
-      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors."
-    },
-    {
-      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu."
-    },
-    {
-      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "French-Palestinian MEP Rima Hassan has received a six-month suspended sentence"
-    },
-    {
-      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-      "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality."
-    },
-    {
-      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel's approval of the ISF."
-    },
-    {
-      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate."
-    },
-    {
-      "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-      "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women."
-    },
-    {
-      "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
-      "date": "November 30, 2026",
-      "description": "Israel approves a US-backed Gaza force to disarm Hamas as attacks on Gaza continue."
     }
   ]
 }
