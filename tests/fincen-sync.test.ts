@@ -50,3 +50,22 @@ test("old table rows are never auto-added (table goes back to 1999)", () => {
   const [row] = parseEnforcementActionsPage(LIVE_ROWS);
   assert.equal(isNewRelease(row, known, Date.parse("2029-01-01T00:00:00Z")), false);
 });
+
+import { withoutCuratedDuplicates } from "../src/lib/fincen-fetcher.ts";
+
+test("stored auto-synced copies of curated actions are hidden (BoA showed twice)", () => {
+  // Exact shape of the duplicate seen live on 2026-12-01.
+  const staleExtra = [{
+    id: "F2026-03", date: "2026-10-13", year: 2026, institution: "Bank of America, N.A",
+    institutionType: "Depository Institutions", penalty: 0, penaltyDisplay: "See press release",
+    agencies: ["FinCEN"], violation: "BSA/AML violation — see press release for full details", program: "BSA / AML",
+    voluntaryDisclosure: false, egregious: false,
+    sourceUrl: "https://www.fincen.gov/system/files/2026-10/BoA-Consent-Order-Execution-Final.pdf",
+  }];
+  assert.deepEqual(withoutCuratedDuplicates(staleExtra, FINCEN_PENALTIES), []);
+  // Same institution + date under a different id/url is still a duplicate.
+  assert.deepEqual(withoutCuratedDuplicates([{ ...staleExtra[0], id: "F2026-auto-01", sourceUrl: "" }], FINCEN_PENALTIES), []);
+  // A genuinely new action survives, and copies of it collapse to one.
+  const fresh = { ...staleExtra[0], id: "F2026-04", date: "2026-12-01", institution: "Example Bank", sourceUrl: "https://www.fincen.gov/system/files/2026-12/Example.pdf" };
+  assert.equal(withoutCuratedDuplicates([fresh, { ...fresh }], FINCEN_PENALTIES).length, 1);
+});
