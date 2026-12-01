@@ -66,12 +66,15 @@ export function parseEnforcementActionsPage(html: string): ParsedRelease[] {
     const cells = [...row[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)]
       .map(match => match[1].replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/gi, " ").replace(/&amp;/gi, "&").replace(/\s+/g, " ").trim());
     if (cells.length < 3) continue;
-    const link = row[1].match(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    // FinCEN's Drupal table emits UNQUOTED attributes (href=/system/files/...),
+    // so accept double-quoted, single-quoted and bare values.
+    const link = row[1].match(/<a\b[^>]*?\bhref=(?:"([^"]+)"|'([^']+)'|([^\s"'>]+))[^>]*>([\s\S]*?)<\/a>/i);
     const dateMatch = cells.join(" | ").match(/\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/);
     const matter = cells.join(" | ").match(/\b(20\d{2}-[A-Za-z0-9-]+)\b/);
     if (!link || !dateMatch || !matter) continue;
-    const href = link[1].startsWith("http") ? link[1] : `https://www.fincen.gov${link[1]}`;
-    const headline = link[2].replace(/<[^>]+>/g, " ").replace(/&amp;/gi, "&").replace(/\s+/g, " ").trim();
+    const rawHref = (link[1] ?? link[2] ?? link[3]).replace(/&amp;/gi, "&");
+    const href = rawHref.startsWith("http") ? rawHref : `https://www.fincen.gov${rawHref.startsWith("/") ? "" : "/"}${rawHref}`;
+    const headline = link[4].replace(/<[^>]+>/g, " ").replace(/&amp;/gi, "&").replace(/\s+/g, " ").trim();
     const [, month, day, yearText] = dateMatch;
     releases.push({
       slug: matter[1].toLowerCase(),
@@ -201,7 +204,7 @@ function parseAmount(headline: string): { amount: number; display: string } {
     if (n >= 1_000)     return { amount: n, display: `$${(n/1_000).toFixed(0)}K` };
     return { amount: n, display: `$${n}` };
   }
-  return { amount: 0, display: "See press release" };
+  return { amount: 0, display: "See order" };
 }
 
 /**
@@ -282,21 +285,40 @@ function normalizeInst(name: string): string {
 interface KnownSet {
   slugs: Set<string>;
   nameYear: Set<string>;
+  urls: Set<string>;
+  matters: Set<string>;
 }
 
-function buildKnownSet(records: FinCENPenalty[]): KnownSet {
+function urlKey(url: string): string {
+  try { return new URL(url, "https://www.fincen.gov").pathname.toLowerCase(); }
+  catch { return url.toLowerCase(); }
+}
+
+export function buildKnownSet(records: FinCENPenalty[]): KnownSet {
   const slugs   = new Set<string>();
   const nameYear = new Set<string>();
+  const urls = new Set<string>();
+  const matters = new Set<string>();
   for (const r of records) {
     const s = slugFromUrl(r.sourceUrl);
     if (s) slugs.add(s);
+    if (r.sourceUrl) urls.add(urlKey(r.sourceUrl));
+    // Curated ids are "F<matter number>" (e.g. F2026-03); auto ids likewise.
+    const matter = r.id.match(/^F(\d{4}-\d{2,})$/);
+    if (matter) matters.add(matter[1]);
     nameYear.add(`${normalizeInst(r.institution)}:${r.year}`);
   }
-  return { slugs, nameYear };
+  return { slugs, nameYear, urls, matters };
 }
 
-function isNewRelease(release: ParsedRelease, known: KnownSet): boolean {
+/** The table lists every action since 1999; only auto-add recent ones. */
+const MAX_AUTO_ADD_AGE_MS = 400 * 24 * 60 * 60 * 1000;
+
+export function isNewRelease(release: ParsedRelease, known: KnownSet, now = Date.now()): boolean {
+  if (now - Date.parse(release.date) > MAX_AUTO_ADD_AGE_MS) return false;
   if (known.slugs.has(release.slug)) return false;
+  if (known.urls.has(urlKey(release.url))) return false;
+  if (release.matterNumber && known.matters.has(release.matterNumber)) return false;
   const inst = normalizeInst(parseInstitution(release.headline));
   if (known.nameYear.has(`${inst}:${release.year}`)) return false;
   return true;
