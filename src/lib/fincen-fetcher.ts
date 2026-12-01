@@ -326,6 +326,28 @@ export function isNewRelease(release: ParsedRelease, known: KnownSet, now = Date
 
 // ── Public API ────────────────────────────────────────────────────────────────
 
+/**
+ * Drop auto-synced records that duplicate a curated FINCEN_PENALTIES entry
+ * (same matter-number id, same order PDF, or same institution on the same
+ * date). Curated records carry the real penalty amount and description, so
+ * they always win. Also collapses duplicates within the extras themselves.
+ */
+export function withoutCuratedDuplicates(extra: FinCENPenalty[], curated: FinCENPenalty[]): FinCENPenalty[] {
+  const ids = new Set(curated.map(r => r.id));
+  const urls = new Set(curated.filter(r => r.sourceUrl).map(r => urlKey(r.sourceUrl)));
+  const nameDates = new Set(curated.map(r => `${normalizeInst(r.institution)}:${r.date}`));
+  const out: FinCENPenalty[] = [];
+  for (const r of extra) {
+    const nameDate = `${normalizeInst(r.institution)}:${r.date}`;
+    if (ids.has(r.id) || (r.sourceUrl && urls.has(urlKey(r.sourceUrl))) || nameDates.has(nameDate)) continue;
+    ids.add(r.id);
+    if (r.sourceUrl) urls.add(urlKey(r.sourceUrl));
+    nameDates.add(nameDate);
+    out.push(r);
+  }
+  return out;
+}
+
 /** Load auto-synced FinCEN records from Redis. */
 export async function loadExtraFinCEN(): Promise<FinCENPenalty[]> {
   const raw = await redisGet(FINCEN_EXTRA_KEY);
@@ -362,7 +384,9 @@ export async function fetchAndSyncFinCEN(
   console.log(`[fincen-fetcher] Parsed ${parsed.length} enforcement entries from table`);
 
   // Build known set from static array + current Redis extras
-  const existingExtra = await loadExtraFinCEN();
+  // Self-heal: stored extras that duplicate a curated record are dropped
+  // the next time the list is saved.
+  const existingExtra = withoutCuratedDuplicates(await loadExtraFinCEN(), existingPenalties);
   const known = buildKnownSet([...existingPenalties, ...existingExtra]);
 
   const newEntries = parsed

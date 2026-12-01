@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { FINCEN_PENALTIES, type FinCENPenalty } from "@/src/lib/fincen-penalties";
-import { loadExtraFinCEN } from "@/src/lib/fincen-fetcher";
+import { loadExtraFinCEN, withoutCuratedDuplicates } from "@/src/lib/fincen-fetcher";
 
 export const dynamic = "force-dynamic";
 
@@ -11,7 +11,7 @@ export async function GET(request: NextRequest) {
   // Merge static database with any auto-synced entries stored in Redis
   // Keep the built-in enforcement database available even when Redis is
   // unavailable or contains a malformed legacy value.
-  const extra = await loadExtraFinCEN().catch(() => []);
+  const extra = withoutCuratedDuplicates(await loadExtraFinCEN().catch(() => []), FINCEN_PENALTIES);
   const all: FinCENPenalty[] = [...FINCEN_PENALTIES, ...extra];
 
   const records = yearParam
