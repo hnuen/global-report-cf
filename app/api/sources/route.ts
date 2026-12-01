@@ -20,6 +20,13 @@ import { buildAllFromSource } from "@/src/lib/official-briefing";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: NextRequest) {
+  // Admin-only: each call fans out to ~40 upstream fetches, so an open
+  // endpoint on a public domain is an easy way to burn Worker subrequests and
+  // get the site's IPs rate-limited by the sources. FAIL CLOSED like /api/debug.
+  const adminSecret = process.env.ADMIN_SECRET;
+  if (!adminSecret || request.headers.get("x-admin-secret") !== adminSecret) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   const { searchParams } = new URL(request.url);
   const filter       = (searchParams.get("filter") ?? "").toLowerCase();
   const showContent  = searchParams.get("content") === "1";

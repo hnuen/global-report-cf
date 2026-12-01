@@ -1,9 +1,22 @@
 import type { Metadata, Viewport } from "next";
 import PresenceBadge from "./components/PresenceBadge";
 
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://sanctionnews.com").replace(/\/$/, "");
+const SITE_DESCRIPTION = "Sanctions · Economics · Regions · OCC · Penalties · BIS/Export Controls";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "The Global Report",
-  description: "Sanctions · Economics · Regions · OCC · Penalties · BIS/Export Controls",
+  description: SITE_DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: "The Global Report",
+    title: "The Global Report",
+    description: SITE_DESCRIPTION,
+  },
+  twitter: { card: "summary", title: "The Global Report", description: SITE_DESCRIPTION },
 };
 
 export const viewport: Viewport = {
