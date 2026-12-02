@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-02T13:08:17.561Z",
+  "updatedAt": "2026-12-02T15:08:18.742Z",
   "recentActions": [
+    {
+      "url": "https://ofac.treasury.gov/recent-actions/20261202",
+      "code": "20261202",
+      "title": "Iran-related Designation",
+      "date": "December 02, 2026"
+    },
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
       "code": "20261123",
@@ -54,12 +60,6 @@
       "code": "20261104",
       "title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
       "date": "November 04, 2026"
-    },
-    {
-      "url": "https://ofac.treasury.gov/recent-actions/20261029",
-      "code": "20261029",
-      "title": "Issuance of Amended Iran-related General License",
-      "date": "October 29, 2026"
     }
   ],
   "civilPenalties": [
@@ -1155,7 +1155,7 @@
     "iran-sanctions": {
       "name": "Iran Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions",
-      "lastUpdated": "Nov 23, 2026",
+      "lastUpdated": "Dec 02, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -3272,6 +3272,12 @@
       "description": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
     },
     {
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 2, 2026",
+      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran."
+    },
+    {
       "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
       "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
@@ -3285,6 +3291,12 @@
     }
   ],
   "ajNews": [
+    {
+      "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+      "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state."
+    },
     {
       "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
       "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss",
@@ -3425,6 +3437,12 @@
       "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
     },
     {
+      "title": "South Africa police investigate after 122 bodies found in Cape Town",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 2, 2026",
+      "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility."
+    },
+    {
       "title": "China tested a new space-based weapon, Pentagon says",
       "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
@@ -3437,24 +3455,6 @@
       "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to."
     },
     {
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 2, 2026",
-      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission."
-    },
-    {
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 2, 2026",
-      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
-    },
-    {
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 2, 2026",
-      "description": "No official cause of death has been announced but the singer had been battling ill health in recent years."
-    },
-    {
       "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
       "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
@@ -3465,6 +3465,18 @@
       "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
       "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made."
+    },
+    {
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 2, 2026",
+      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission."
+    },
+    {
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 2, 2026",
+      "description": "No official cause of death has been announced but the singer had been battling ill health in recent years."
     },
     {
       "title": "MLB lockout begins after failure to agree deal",
@@ -3527,6 +3539,12 @@
       "description": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen."
     },
     {
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 2, 2026",
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
+    },
+    {
       "title": "Where will Warren Buffett's billions go?",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
@@ -3549,12 +3567,6 @@
       "url": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
       "description": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system."
-    },
-    {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
     },
     {
       "title": "Open second bank account in case of cyber shutdown, Britons told",
@@ -3596,7 +3608,7 @@
       "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
-      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
     },
     {
       "title": "Ford to end car production in Germany after more than 100 years",
@@ -3893,6 +3905,42 @@
       "description": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne."
     },
     {
+      "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
+      "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies."
+    },
+    {
+      "title": "Albania uses Israeli drones to curb protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend."
+    },
+    {
+      "title": "CAF Awards 2026 live: Winners, reactions and latest news",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Follow our news and the winners' announcement from the 2026 CAF Awards ceremony in Lagos, Nigeria, at 18:00 GMT."
+    },
+    {
+      "title": "As Spain’s far right eyes power, millions of migrants fear for their future",
+      "url": "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Vox’s gains leave migrants on edge about their right to stay and their children’s future."
+    },
+    {
+      "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+      "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'."
+    },
+    {
+      "title": "Floods in Gaza leave families facing harsh tent conditions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+      "date": "December 2, 2026",
+      "description": "Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza."
+    },
+    {
       "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
       "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
       "date": "December 2, 2026",
@@ -3971,10 +4019,10 @@
       "description": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034."
     },
     {
-      "title": "UAE withdraws from Quad group set up to end war in Sudan",
+      "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
       "date": "December 2, 2026",
-      "description": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt."
+      "description": "The now three-country ⁠group consists of the US, Saudi Arabia and Egypt."
     },
     {
       "title": "Deadly floods across southern California and northern Mexico",
@@ -3987,48 +4035,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
       "date": "December 2, 2026",
       "description": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians."
-    },
-    {
-      "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "US lawmakers said Huang showed 'wilful blindness' to the risks regarding chip technology and national security."
-    },
-    {
-      "title": "Gaza storm live: 20,000 tents flooded, 2,000 buildings at risk of collapse",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts."
-    },
-    {
-      "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
-      "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "Courts find insufficient evidence to prove former leader's 2015 comments violated the country's lese-majeste laws."
-    },
-    {
-      "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
-      "url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "Residents return to a market town scarred by months of fighting in Sudan's war."
-    },
-    {
-      "title": "Everyone can break the Middle East, but who can rebuild it?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "The forces that broke the old regional order are also preventing a new one from emerging."
-    },
-    {
-      "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
-      "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues."
-    },
-    {
-      "title": "Israeli forces launch West Bank settlements operation after church attacks",
-      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-      "date": "December 2, 2026",
-      "description": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches."
     }
   ]
 }
