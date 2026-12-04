@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:08:18.912Z",
+  "updatedAt": "2026-12-04T15:08:23.952Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261202",
@@ -3256,7 +3256,7 @@
       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
-      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov."
+      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov."
     },
     {
       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
@@ -3277,6 +3277,12 @@
       "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
     },
     {
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
+    },
+    {
       "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 3, 2026",
@@ -3290,6 +3296,18 @@
     }
   ],
   "ajNews": [
+    {
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
+      "date": "December 4, 2026",
+      "description": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake."
+    },
+    {
+      "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+      "date": "December 4, 2026",
+      "description": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence."
+    },
     {
       "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
       "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
@@ -3442,10 +3460,10 @@
   ],
   "regionsNews": [
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
     },
     {
       "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
@@ -3466,6 +3484,18 @@
       "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
     },
     {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "Economists had expected the economy to add 90,000 in the month."
+    },
+    {
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
+    },
+    {
       "title": "Number of billionaires hits record high, banking giant says",
       "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
@@ -3482,6 +3512,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
       "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco."
+    },
+    {
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025."
     },
     {
       "title": "New York City to ban fast e-bikes after fatal crashes",
@@ -3520,64 +3556,10 @@
       "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
     },
     {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 3, 2026",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
-    },
-    {
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once."
-    },
-    {
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month."
-    },
-    {
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades."
-    },
-    {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence."
-    },
-    {
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Parliament also raised concern about the risk of counterfeit and substandard goods."
-    },
-    {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo."
-    },
-    {
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024."
-    },
-    {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Botswana is home to the world's largest elephant population, with more than 130,000 animals."
-    },
-    {
-      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed."
+      "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
     },
     {
       "title": "What we learned from Jensen Huang's tense Senate hearing",
@@ -3586,22 +3568,10 @@
       "description": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
     },
     {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
-    },
-    {
       "title": "How El Niño is impacting global weather",
       "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 3, 2026",
       "description": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body."
-    },
-    {
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground."
     },
     {
       "title": "The Taliban didn't ban the use of women's names - but it's complicated",
@@ -3646,22 +3616,16 @@
       "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
     },
     {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "Economists had expected the economy to add 90,000 in the month."
+    },
+    {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 3, 2026",
       "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
     },
     {
       "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
@@ -3676,10 +3640,28 @@
       "description": "Why do Facebook and Instagram show different comments to different people and does it matter?"
     },
     {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+    },
+    {
       "title": "Number of billionaires hits record high, banking giant says",
       "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+    },
+    {
+      "title": "Designer Sir Paul Smith pledges estate to foundation",
+      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 4, 2026",
+      "description": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent."
     },
     {
       "title": "Who are the winners and losers from the Scottish Budget?",
@@ -3776,18 +3758,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 2, 2026",
       "description": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich."
-    },
-    {
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 2, 2026",
-      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
-    },
-    {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 1, 2026",
-      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
     },
     {
       "title": "'It used to be against my morals': The young defence entrepreneurs",
@@ -3946,6 +3916,24 @@
       "description": "The Truro market began on 21 November."
     },
     {
+      "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+      "date": "December 4, 2026",
+      "description": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'."
+    },
+    {
+      "title": "Tech giants sound alarm over encryption tech: What you need to know",
+      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
+      "date": "December 4, 2026",
+      "description": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats."
+    },
+    {
+      "title": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
+      "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+      "date": "December 4, 2026",
+      "description": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension."
+    },
+    {
       "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
       "url": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
       "date": "December 4, 2026",
@@ -4028,36 +4016,6 @@
       "url": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
       "date": "December 4, 2026",
       "description": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club."
-    },
-    {
-      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-      "date": "December 4, 2026",
-      "description": "World's billionaires command nearly $20 trillion between them, according to annual wealth report by UBS."
-    },
-    {
-      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-      "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-      "date": "December 4, 2026",
-      "description": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her."
-    },
-    {
-      "title": "Marseille fan charged after violence at Europa League match against Levski",
-      "url": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-      "date": "December 4, 2026",
-      "description": "Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes."
-    },
-    {
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-      "date": "December 4, 2026",
-      "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces."
-    },
-    {
-      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-      "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-      "date": "December 4, 2026",
-      "description": "Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel."
     }
   ]
 }
