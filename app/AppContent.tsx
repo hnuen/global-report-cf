@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { SANCTIONS_PROGRAMS } from "@/src/lib/sanctions-programs-library";
 import { isDisplayableNewsArticle, repairMojibake } from "@/src/lib/text-quality";
+import { WORLD_REGION_TABS, matchesWorldRegion } from "@/src/lib/region-filters";
 
 
 export const css = `
@@ -376,7 +377,7 @@ const STATIC_SIDEBAR: Record<string, { watchlist: {entity:string;type:string;not
 export const LABELS: Record<string,string> = {all:"All",sanctions:"Sanctions",economics:"Economics",regions:"Regions",occ:"OCC",penalties:"Penalties",bis:"BIS / Export"};
 const REGIONS: Record<string,string[]> = {
   all:["All"], sanctions:["All","Iran","DPRK","Russia","Cuba","Venezuela","EU / Europe","UK","China / HK","MEA","India / Pakistan","SEA","Global"],
-  economics:["All","United States","Europe","Global"], regions:["All","Africa","Middle East","Southeast Asia","South Asia","Central Asia","United Kingdom","United States","Europe","Global"],
+  economics:["All","United States","Europe","Global"], regions:[...WORLD_REGION_TABS],
   occ:["All","United States"], penalties:["All"], bis:["All","United States / China","China / Global","United States"],
 };
 const tagCls = (s:string) => ({sanctions:"t-san",economics:"t-eco",regions:"t-rel",occ:"t-occ",penalties:"t-pen",bis:"t-bis"}[s]||"t-san");
@@ -544,7 +545,10 @@ const filterArticles = (articles:Article[], sec:string, reg:string) => {
   // Filter by section
   if (sec && sec !== "all") pool = pool.filter(a => a.section === sec);
   // Filter by region using explicit keyword matching
-  let result = reg === "All" ? pool : pool.filter(a => articleMatchesRegion(a, reg));
+  // Regions tab: world-region country lists (src/lib/region-filters.ts).
+  // Other tabs keep their own program/region keyword matching.
+  const matcher = sec === "regions" ? (a: Article) => matchesWorldRegion(a, reg) : (a: Article) => articleMatchesRegion(a, reg);
+  let result = reg === "All" ? pool : pool.filter(matcher);
   // Sort newest first
   result.sort((a,b) => parseDate(b.date) - parseDate(a.date));
   // Pin top OFAC/Treasury actions only where sanctions ranking is expected.
