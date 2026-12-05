@@ -97,3 +97,21 @@ export function describeSchedule(schedule = DEFAULT_SCHEDULE) {
     : s.businessDays.map(d => DAY_NAMES[d]).join(", ");
   return `${days} ${s.businessStartHour}:00–${s.businessEndHour}:00 every ${fmt(s.businessIntervalMinutes)}; other times every ${fmt(s.offHoursIntervalMinutes)} (${s.timeZone})`;
 }
+
+/**
+ * The next `count` times (epoch ms) a monitor run will be dispatched after
+ * `fromMs`, by walking the 5-minute cron ticks through monitorPlan(). Used by
+ * the admin console's schedule preview; looks at most `maxDays` ahead.
+ */
+export function nextRuns(schedule = DEFAULT_SCHEDULE, fromMs = Date.now(), count = 6, maxDays = 8) {
+  const step = TICK_MINUTES * 60_000;
+  let t = Math.floor(fromMs / step) * step + step; // next tick strictly after now
+  const end = fromMs + maxDays * 86_400_000;
+  const out = [];
+  while (t <= end && out.length < count) {
+    const plan = monitorPlan(t, schedule);
+    if (plan) out.push({ at: t, cadence: plan.cadence, batches: plan.batches });
+    t += step;
+  }
+  return out;
+}
