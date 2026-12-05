@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:08:22.020Z",
+  "updatedAt": "2026-12-05T21:08:11.800Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261202",
@@ -3267,6 +3267,12 @@
   ],
   "ajNews": [
     {
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Drive for state control of oil and arms rises tension with Tehran."
+    },
+    {
       "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
       "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
       "date": "December 5, 2026",
@@ -3283,22 +3289,9 @@
       "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
       "date": "December 5, 2026",
       "description": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region."
-    },
-    {
-      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-      "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Shortage of vaccines and medication worsens Influenza outbreak."
     }
   ],
-  "occNews": [
-    {
-      "title": "OCC Announces Enforcement Actions for November 2026",
-      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html",
-      "date": "November 24, 2026",
-      "description": "The Office of the Comptroller of the Currency (OCC) today released enforcement actions for November 2026."
-    }
-  ],
+  "occNews": [],
   "economicsNews": [
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -3406,22 +3399,16 @@
   ],
   "regionsNews": [
     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
+    {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
-    },
-    {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
-    },
-    {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
     },
     {
       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
@@ -3430,22 +3417,40 @@
       "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
-    },
-    {
       "title": "Hezbollah says it is launching political movement to defend its existence",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
       "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
@@ -3464,36 +3469,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-    },
-    {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
-    },
-    {
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
     },
     {
       "title": "Meet the face behind a viral AI chatbot",
@@ -3526,6 +3501,12 @@
       "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
     },
     {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
+    },
+    {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
       "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 4, 2026",
@@ -3548,6 +3529,12 @@
       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
+    },
+    {
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 5, 2026",
+      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
     },
     {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -3868,6 +3855,78 @@
       "description": "The impact clothing dupes have on their original creators"
     },
     {
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City."
+    },
+    {
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "US Army executes Nidal Hasan by firing squad at Fort Hood"
+    },
+    {
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Protesters marched in London against UK immigration reforms due to take effect in January."
+    },
+    {
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Hezbollah supporters block roads in protest over disarmament"
+    },
+    {
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide."
+    },
+    {
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate."
+    },
+    {
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses."
+    },
+    {
+      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'."
+    },
+    {
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions."
+    },
+    {
+      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Hasan’s execution was the US military’s first by firing squad since 1945."
+    },
+    {
+      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan."
+    },
+    {
+      "title": "Massive fire engulfs two warehouses in St Louis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood."
+    },
+    {
       "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
       "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
       "date": "December 5, 2026",
@@ -3920,78 +3979,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
       "date": "December 5, 2026",
       "description": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
-    },
-    {
-      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding"
-    },
-    {
-      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action."
-    },
-    {
-      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis."
-    },
-    {
-      "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points."
-    },
-    {
-      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts."
-    },
-    {
-      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa."
-    },
-    {
-      "title": "‘The public needs to know which voting records are AI’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "‘The public needs to know which voting records are AI’"
-    },
-    {
-      "title": "Eight killed including three foreigners: Can Pakistan protect its mines?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project."
-    },
-    {
-      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall."
-    },
-    {
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters."
-    },
-    {
-      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy."
-    },
-    {
-      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-      "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles."
     }
   ]
 }
