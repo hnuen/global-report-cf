@@ -61,3 +61,29 @@ test("the cron Worker falls back to defaults when D1 is missing or broken", asyn
   const db = { ALERT_DB: { prepare: () => ({ bind: () => ({ first: async () => ({ value: JSON.stringify(saved) }) }) }) } };
   assert.equal((await loadSchedule(db)).businessIntervalMinutes, 15);
 });
+
+// @ts-ignore — plain JS module
+import { nextRuns } from "../cron-worker/src/schedule.js";
+
+test("nextRuns previews upcoming checks with the same rules as the Worker", () => {
+  // Friday 11:20 PM ET → off-hours until Monday 9 AM (default schedule).
+  const fri = Date.parse("2026-12-04T23:20:00-05:00");
+  const runs = nextRuns(DEFAULT_SCHEDULE, fri, 3);
+  assert.deepEqual(runs.map((r: any) => new Date(r.at).toISOString()), [
+    "2026-12-05T05:00:00.000Z", // Sat 12:00 AM ET
+    "2026-12-05T09:00:00.000Z", // Sat 4:00 AM ET
+    "2026-12-05T13:00:00.000Z", // Sat 8:00 AM ET
+  ]);
+  // Monday 9:03 AM → 9:10, 9:20 (every 10 min in business hours).
+  const mon = Date.parse("2026-12-07T09:03:00-05:00");
+  const busy = nextRuns(DEFAULT_SCHEDULE, mon, 2);
+  assert.deepEqual(busy.map((r: any) => r.cadence), ["business-10m", "business-10m"]);
+  assert.equal(new Date(busy[0].at).toISOString(), "2026-12-07T14:10:00.000Z");
+});
+
+test("nextRuns is strictly after 'now' and bounded", () => {
+  const exactly = Date.parse("2026-12-07T10:00:00-05:00");
+  assert.ok(nextRuns(DEFAULT_SCHEDULE, exactly, 1)[0].at > exactly);
+  const never = { ...DEFAULT_SCHEDULE, businessDays: [], offHoursIntervalMinutes: 720 };
+  assert.ok(nextRuns(never, exactly, 50, 1).length <= 2);
+});
