@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:08:11.800Z",
+  "updatedAt": "2026-12-05T22:08:21.396Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261202",
@@ -3267,6 +3267,12 @@
   ],
   "ajNews": [
     {
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "date": "December 5, 2026",
+      "description": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war."
+    },
+    {
       "title": "Is Iran’s influence weakening in Iraq?",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
       "date": "December 5, 2026",
@@ -3291,7 +3297,14 @@
       "description": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region."
     }
   ],
-  "occNews": [],
+  "occNews": [
+    {
+      "title": "OCC Announces Enforcement Actions for November 2026",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html",
+      "date": "November 24, 2026",
+      "description": "The Office of the Comptroller of the Currency (OCC) today released enforcement actions for November 2026."
+    }
+  ],
   "economicsNews": [
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -3417,7 +3430,7 @@
       "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
@@ -3973,12 +3986,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
       "date": "December 5, 2026",
       "description": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government."
-    },
-    {
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "date": "December 5, 2026",
-      "description": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
     }
   ]
 }
