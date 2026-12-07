@@ -109,6 +109,9 @@ export default function SubscribePage() {
             Register to receive breaking sanctions, export-control, and enforcement
             alerts. Every request is reviewed before alerts start.
           </p>
+          <p style={{ color: MUTED, marginTop: -20, marginBottom: 28, fontSize: 14 }}>
+            Already subscribed? <a href="/account" style={{ color: ACCENT }}>Sign in</a> with the same email to change your alerts.
+          </p>
 
           {result ? (
             <div

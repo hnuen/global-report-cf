@@ -1103,6 +1103,7 @@ export default function GlobalMonitor() {
         <h1>THE GLOBAL REPORT</h1>
         <div className="m-util-nav">
           <a href="/contact" className="m-util-link">Contact Us</a>
+          <a href="/account" className="m-util-link">Sign in</a>
         </div>
       </div>
       {/* Section tabs */}
@@ -1331,6 +1332,7 @@ export default function GlobalMonitor() {
       <div className="sec-nav"><div className="sec-nav-inner">
         {SECTIONS.map(s=><button key={s} className={`sec-tab ${s} ${section===s?"active":""}`} onClick={()=>handleSection(s)}>{LABELS[s]}</button>)}
         <a href="/contact" className="sec-tab contact">Contact Us</a>
+        <a href="/account" className="sec-tab contact">Sign in</a>
       </div></div>
       {section !== "penalties" && searchBarOpen && (
         <div className="san-search" style={{background: section==="bis"?"#f0f9ff":section==="economics"?"#f0fdf4":section==="occ"?"#fffbeb":section==="regions"?"#faf5ff":"#fef2f2", borderBottomColor: section==="bis"?"#7dd3fc":section==="economics"?"#86efac":section==="occ"?"#fcd34d":section==="regions"?"#d8b4fe":"#fca5a5"}}><div className="san-inner">

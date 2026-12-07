@@ -349,3 +349,33 @@ export async function listAllSubscribers(): Promise<Subscriber[]> {
     return [];
   }
 }
+
+// ── Member self-service (app/account) ──────────────────────────────────────
+
+/** Subscriptions registered with this email address (case-insensitive) that are live or waiting. */
+export async function listSubscribersByEmail(email: string): Promise<Subscriber[]> {
+  const wanted = email.trim().toLowerCase();
+  const all = await listAllSubscribers();
+  return all.filter(s =>
+    (s.email ?? "").trim().toLowerCase() === wanted &&
+    (s.status === "approved" || s.status === "pending_approval" || s.status === "pending_telegram_link"),
+  );
+}
+
+/**
+ * A member's own choices for one subscription. Unlike the admin policy update,
+ * this never touches the minimum alert score, which stays an admin setting.
+ */
+export async function updateSubscriberChoices(
+  id: string,
+  choices: { sections: string[]; sourceGroups: string[]; programs: string[] },
+): Promise<Subscriber | null> {
+  const sub = await getSubscriber(id);
+  if (!sub) return null;
+  sub.sections = choices.sections;
+  sub.sourceGroups = choices.sourceGroups;
+  if (choices.programs.length) sub.programs = choices.programs;
+  else delete sub.programs;
+  await saveSubscriber(sub);
+  return sub;
+}
