@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:08:20.056Z",
+  "updatedAt": "2026-12-07T19:08:23.840Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261207",
@@ -3250,6 +3250,12 @@
   ],
   "ajNews": [
     {
+      "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Moscow hopes to make the broader European security framework part of US-brokered talks on the war in Ukraine."
+    },
+    {
       "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
       "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
       "date": "December 7, 2026",
@@ -3260,12 +3266,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment."
-    },
-    {
-      "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-      "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Of Iran's nearly 88 million people, approximately 3.5 million are university students."
     }
   ],
   "occNews": [
@@ -3395,28 +3395,22 @@
       "description": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
-    },
-    {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-    },
-    {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "The chipmaker said those weaknesses related to Huang's affair and other policy violations."
     },
     {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+    },
+    {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
-      "description": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform."
+      "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
       "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
@@ -3425,10 +3419,22 @@
       "description": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral."
     },
     {
+      "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it."
+    },
+    {
       "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
       "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+    },
+    {
+      "title": "Former South African football star found murdered in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him."
     },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -3447,6 +3453,18 @@
       "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming."
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
     },
     {
       "title": "Nigeria declared free of Ebola after 42-day monitoring period",
@@ -3495,30 +3513,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 6, 2026",
       "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
-    },
-    {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes."
-    },
-    {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "Police identified the surfer as 22-year-old Phillip Davies."
-    },
-    {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre."
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
       "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
@@ -3881,6 +3875,48 @@
       "description": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close."
     },
     {
+      "title": "What’s the endgame for Manchester City and the Premier League?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "‘Sham’ deals and ‘unreliable witnesses’ - just some of the headlines found in the latest Manchester City legal saga."
+    },
+    {
+      "title": "Accenture fires Americas CEO over undisclosed employee relationship",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Walsh becomes the latest CEO to be caught having an undisclosed personal relationship with an employee."
+    },
+    {
+      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+      "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target."
+    },
+    {
+      "title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Cleveland Guardians reliever Emmanuel Clase convicted over rigging of bets on baseball pitches."
+    },
+    {
+      "title": "Gadi Eisenkot’s poisoned chalice",
+      "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict."
+    },
+    {
+      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "In an exclusive interview with Al Jazeera, Rwanda’s foreign minister says the US has sided with the DRC"
+    },
+    {
+      "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Announcement rattles investors, sending Tesla shares plunging 12% and SpaceX dropping nearly 4% after merger talks end."
+    },
+    {
       "title": "Pochettino blames Premier League over Yoro injury",
       "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
       "date": "December 7, 2026",
@@ -3969,48 +4005,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "Details of Gadi Eisenkot's minority coalition remain under wraps as he seeks to widen support before a Knesset vote."
-    },
-    {
-      "title": "Family of Hong Kong murdered model welcomes guilty verdict",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/family-of-hong-kong-murdered-model-welcomes-guilty-verdict?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "A Hong Kong court sentenced the ex-husband and former in-laws of model Abby Choi to life in prison for her murder."
-    },
-    {
-      "title": "The Scarcer, The Better",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/7/the-scarcer-the-better?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Water scarcity is a pressing global crisis, threatening human survival, economic development and the environment."
-    },
-    {
-      "title": "China flaunts military hardware in biggest air show",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies."
-    },
-    {
-      "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
-      "url": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat."
-    },
-    {
-      "title": "Eight-year-old boy seen ‘surfing’ on train sparks concern in Egypt",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eight-year-old-boy-seen-surfing-on-train-sparks-concern-in-egypt?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "An eight-year-old child was filmed running along the roof of a moving train in Alexandria, Egypt."
-    },
-    {
-      "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
-      "url": "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Group, named ​1892 Holdings, has received formal approval to buy minority stakes in the Premier League football club."
-    },
-    {
-      "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan."
     }
   ]
 }
