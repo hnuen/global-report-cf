@@ -3,7 +3,7 @@ import test from "node:test";
 import { readFileSync, readdirSync } from "node:fs";
 
 const read = (p: string) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
-const SECTIONS = ["Overview", "Alerts", "Schedule", "Subscribers", "Members", "Visitors", "Sources", "System"];
+const SECTIONS = ["Overview", "Alerts", "Schedule", "Subscribers", "Members", "Forum", "Visitors", "Sources", "System"];
 
 test("old admin pages redirect into the console", () => {
   for (const [page, hash] of [["alerts", "alerts"], ["analytics", "visitors"], ["subscribers", "subscribers"]]) {

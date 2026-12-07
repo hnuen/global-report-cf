@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { css, SECTIONS, LABELS } from "../AppContent";
+import ForumNavLink from "../components/ForumNavLink";
 import { ALERT_CATEGORIES } from "@/src/lib/alert-categories";
 import { ALERT_PROGRAMS } from "@/src/lib/alert-programs";
 import { ALERT_SOURCE_GROUPS, ALL_SOURCE_UNITS, sourceUnitsFor, unitsOfGroup, type AlertSourceGroupInfo } from "@/src/lib/alert-sources";
@@ -88,6 +89,7 @@ export default function AccountPage() {
             <a key={s} href={s === "all" ? "/" : `/?section=${s}`} className={`sec-tab ${s}`} style={{ textDecoration: "none", display: "block" }}>{LABELS[s]}</a>
           ))}
           <a href="/contact" className="sec-tab contact">Contact Us</a>
+          <ForumNavLink className="sec-tab contact" />
         </div>
       </div>
 
@@ -101,7 +103,12 @@ export default function AccountPage() {
           ) : me ? (
             <Dashboard me={me} reload={loadMe} onSignedOut={() => setMe(null)} />
           ) : (
-            <SignIn config={config} onSignedIn={loadMe} />
+            <SignIn config={config} onSignedIn={async () => {
+              await loadMe();
+              // Back to the forum page that sent them here (forum links only).
+              const next = new URLSearchParams(window.location.search).get("next");
+              if (next && /^\/forum(\/|\?|$)/.test(next)) window.location.assign(next);
+            }} />
           )}
       </div>
     </main>
@@ -664,7 +671,7 @@ function DeleteCard({ me, onDeleted }: { me: Me; onDeleted: () => void }) {
   return (
     <section className="acct-card">
       <h2>Delete account</h2>
-      <p className="acct-muted">Deletes your account and signs you out everywhere. Alert subscriptions keep running until you stop them above.</p>
+      <p className="acct-muted">Deletes your account and signs you out everywhere. Your forum profile and private messages are removed; forum posts stay, shown as from a deleted member. Alert subscriptions keep running until you stop them above.</p>
       {sensitive.pending
         ? <FreshCode hasAuthenticator={me.member.hasAuthenticator} onDone={() => { const retry = sensitive.pending; if (retry) void retry(); }} onCancel={sensitive.cancel} />
         : <button className="acct-btn acct-btn--danger" onClick={remove}>Delete my account</button>}
