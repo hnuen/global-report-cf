@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:08:32.260Z",
+  "updatedAt": "2026-12-07T17:08:20.056Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261207",
@@ -1327,15 +1327,17 @@
           "date": "October 8, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48626/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "8A",
-          "title": "Iran General License 8A",
+          "title": "Authorizing Certain Humanitarian Trade Transactions Involving the Central Bank of Iran or the National Iranian Oil Company",
           "date": "February 27, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48841/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "Q",
@@ -1343,7 +1345,8 @@
           "date": "May 20, 2025",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/934291/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "T",
@@ -3247,6 +3250,12 @@
   ],
   "ajNews": [
     {
+      "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Russia 'hates' the UK, Ukraine's President Zelenskyy tells British Prime Minister Andy Burnham in London."
+    },
+    {
       "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
       "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
       "date": "December 7, 2026",
@@ -3257,24 +3266,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "Of Iran's nearly 88 million people, approximately 3.5 million are university students."
-    },
-    {
-      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-      "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran."
-    },
-    {
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "State TV shows citizens donating electronically to build warships as Pyongyang accelerates naval expansion."
-    },
-    {
-      "title": "Does the US have an exit strategy for the Iran war?",
-      "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?"
     }
   ],
   "occNews": [
@@ -3416,16 +3407,28 @@
       "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
     },
     {
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
-      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+      "description": "The chipmaker said those weaknesses related to Huang's affair and other policy violations."
+    },
+    {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
       "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
       "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral."
+    },
+    {
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
     },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -3438,12 +3441,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack."
-    },
-    {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him."
     },
     {
       "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
@@ -3584,6 +3581,12 @@
       "description": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December."
     },
     {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The chipmaker said those weaknesses related to Huang's affair and other policy violations."
+    },
+    {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
@@ -3608,16 +3611,16 @@
       "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-    },
-    {
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
     },
     {
       "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -3794,6 +3797,12 @@
       "description": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?"
     },
     {
+      "title": "Report calls for government spending transparency",
+      "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Report says it is more important than ever the government can demonstrate how public money is spent."
+    },
+    {
       "title": "I save £10k a year in childcare by crossing the border",
       "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
@@ -3816,12 +3825,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 6, 2026",
       "description": "Zarach founder Bex Wilson says she's gutted there's still such a need for support."
-    },
-    {
-      "title": "Do you need a back-up bank account? Why millions of people already have one",
-      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
     },
     {
       "title": "My hometown shows that high streets have to change or die",
@@ -3878,10 +3881,46 @@
       "description": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close."
     },
     {
-      "title": "How much do you spend on a Secret Santa present?",
-      "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received."
+      "title": "Pochettino blames Premier League over Yoro injury",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests."
+    },
+    {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October."
+    },
+    {
+      "title": "Qatari political analyst hits back at Doha Forum critics",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Qatari political analyst Sheikha Alanoud Hamad Saud Al Thani has hit back at online critics of the Doha Forum."
+    },
+    {
+      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’."
+    },
+    {
+      "title": "England chosen to host UEFA Nations League finals",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Manchester United and Everton to host matches, if England qualify for final four in 2027"
+    },
+    {
+      "title": "English football regulator opens suitability probe into Man City officials",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "IFR to investigate people named in independent commission's verdict ⁠finding City guilty ⁠of financial rule breaches."
+    },
+    {
+      "title": "Full verdict on Man City financial rule breaches: All you need to know",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Independent commission releases 958-page full report into Manchester City's breaches of Premier League rules."
     },
     {
       "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
@@ -3972,36 +4011,6 @@
       "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan."
-    },
-    {
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-      "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily."
-    },
-    {
-      "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
-      "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul."
-    },
-    {
-      "title": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
-      "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition."
-    },
-    {
-      "title": "Israeli air strike in Gaza kills at least two Palestinians",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement."
-    },
-    {
-      "title": "Driver loses control of bus in Turkiye and veers off road",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "A public bus in Izmir veered off a road, slamming into parked cars, trees and a streetlight as it hurtled."
     }
   ]
 }
