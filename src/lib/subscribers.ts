@@ -50,7 +50,8 @@ export interface Subscriber {
   sections?: string[];       // internal sections this subscriber wants alerts for
                              // (expanded from their chosen categories). Empty/
                              // undefined = all (legacy subs predate categories).
-  sourceGroups?: string[];   // admin-selected publisher groups; empty/undefined = all
+  sourceGroups?: string[];   // admin-selected publisher groups/sources; empty/undefined = government sources
+  programs?: string[];       // sanctions programs (sanctions/penalties alerts only); empty/undefined = all
   minAlertScore?: number;    // per-subscriber delivery threshold, 0-100
   status: SubscriberStatus;
   token: string;             // unguessable — used in the approve/deny email links
@@ -91,6 +92,7 @@ export async function createPhoneSubscriber(
   name?: string,
   email?: string,
   sections?: string[],
+  programs?: string[],
 ): Promise<Subscriber> {
   const redis = await getAlertStore();
   const sub: Subscriber = {
@@ -100,6 +102,7 @@ export async function createPhoneSubscriber(
     name,
     email,
     sections,
+    ...(programs?.length ? { programs } : {}),
     status: "pending_approval",
     token: newToken(),
     createdAt: Date.now(),
@@ -115,6 +118,7 @@ export async function createNtfySubscriber(
   name?: string,
   email?: string,
   sections?: string[],
+  programs?: string[],
 ): Promise<Subscriber> {
   const redis = await getAlertStore();
   // Generate a hard-to-guess topic — subscriber gets it emailed after approval
@@ -126,6 +130,7 @@ export async function createNtfySubscriber(
     name,
     email,
     sections,
+    ...(programs?.length ? { programs } : {}),
     status: "pending_approval",
     token: newToken(),
     createdAt: Date.now(),
@@ -144,7 +149,7 @@ export async function createNtfySubscriber(
  * approval email is NOT sent yet — see linkTelegramChat() below, which
  * fires it once the chat_id is actually known.
  */
-export async function createTelegramSubscriber(name?: string, email?: string, sections?: string[]): Promise<Subscriber> {
+export async function createTelegramSubscriber(name?: string, email?: string, sections?: string[], programs?: string[]): Promise<Subscriber> {
   const redis = await getAlertStore();
   const linkCode = newLinkCode();
   const sub: Subscriber = {
@@ -153,6 +158,7 @@ export async function createTelegramSubscriber(name?: string, email?: string, se
     name,
     email,
     sections,
+    ...(programs?.length ? { programs } : {}),
     telegramLinkCode: linkCode,
     status: "pending_telegram_link",
     token: newToken(),
@@ -276,12 +282,16 @@ export async function updateSubscriberSections(id: string, sections: string[]): 
 /** Admin-only delivery policy. Mandatory alert safety gates are evaluated before this filter. */
 export async function updateSubscriberAlertPolicy(
   id: string,
-  policy: { sections: string[]; sourceGroups: string[]; minAlertScore: number },
+  policy: { sections: string[]; sourceGroups: string[]; programs?: string[]; minAlertScore: number },
 ): Promise<Subscriber | null> {
   const sub = await getSubscriber(id);
   if (!sub) return null;
   sub.sections = policy.sections;
   sub.sourceGroups = policy.sourceGroups;
+  if (policy.programs !== undefined) {
+    if (policy.programs.length) sub.programs = policy.programs;
+    else delete sub.programs;
+  }
   sub.minAlertScore = policy.minAlertScore;
   await saveSubscriber(sub);
   return sub;

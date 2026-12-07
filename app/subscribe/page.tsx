@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { css, SECTIONS, LABELS } from "../AppContent";
 import { ALERT_CATEGORIES } from "@/src/lib/alert-categories";
+import { ALERT_PROGRAMS } from "@/src/lib/alert-programs";
 
 type Channel = "telegram" | "whatsapp" | "sms" | "ntfy";
 
@@ -18,16 +19,25 @@ export default function SubscribePage() {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
   const [categories, setCategories] = useState<string[]>([]);
+  const [allPrograms, setAllPrograms] = useState(true);
+  const [programs, setPrograms] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<{ ok: boolean; message: string; deepLink?: string } | null>(null);
 
   const toggleCategory = (key: string) =>
     setCategories(prev => (prev.includes(key) ? prev.filter(k => k !== key) : [...prev, key]));
+  const toggleProgram = (key: string) =>
+    setPrograms(prev => (prev.includes(key) ? prev.filter(k => k !== key) : [...prev, key]));
+  const wantsSanctions = categories.includes("sanctions");
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (categories.length === 0) {
       setResult({ ok: false, message: "Please choose at least one alert category." });
+      return;
+    }
+    if (wantsSanctions && !allPrograms && programs.length === 0) {
+      setResult({ ok: false, message: "Choose at least one sanctions program, or tick All programs." });
       return;
     }
     setBusy(true);
@@ -36,7 +46,7 @@ export default function SubscribePage() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ channel, phone, email, name, categories }),
+        body: JSON.stringify({ channel, phone, email, name, categories, programs: wantsSanctions && !allPrograms ? programs : [] }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -194,6 +204,29 @@ export default function SubscribePage() {
               <p style={{ fontSize: 12, color: MUTED, marginTop: 4, marginBottom: 0 }}>
                 Choose at least one — you'll only receive alerts for the categories you pick.
               </p>
+
+              {wantsSanctions && (
+                <fieldset style={{ border: `1px solid ${RULE}`, borderRadius: 4, padding: "12px 14px", margin: "14px 0 0" }}>
+                  <legend style={{ fontSize: 14, fontWeight: 500, padding: "0 6px" }}>Sanctions programs</legend>
+                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, cursor: "pointer" }}>
+                    <input type="checkbox" checked={allPrograms} onChange={e => setAllPrograms(e.target.checked)} />
+                    All programs
+                  </label>
+                  {!allPrograms && (
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(210px, 1fr))", gap: 8, marginTop: 10 }}>
+                      {ALERT_PROGRAMS.map(p => (
+                        <label key={p.key} title={p.hint} style={{ display: "flex", alignItems: "flex-start", gap: 8, fontSize: 14, cursor: "pointer" }}>
+                          <input type="checkbox" checked={programs.includes(p.key)} onChange={() => toggleProgram(p.key)} style={{ marginTop: 3 }} />
+                          <span>{p.label}<span style={{ display: "block", fontSize: 12, color: MUTED }}>{p.hint}</span></span>
+                        </label>
+                      ))}
+                    </div>
+                  )}
+                  <p style={{ fontSize: 12, color: MUTED, marginTop: 8, marginBottom: 0 }}>
+                    Applies to sanctions and penalty alerts. A notice that names several programs reaches you if you picked any of them.
+                  </p>
+                </fieldset>
+              )}
 
               <label style={{ display: "block", fontSize: 14, marginBottom: 6, marginTop: 18, fontWeight: 500 }}>
                 How should we reach you?

@@ -1,7 +1,4 @@
-import { ALERT_SOURCE_GROUPS } from "./alert-sources.ts";
-
-const ALL_SOURCE_GROUPS: string[] = ALERT_SOURCE_GROUPS.map(group => group.key);
-const DEFAULT_SUBSCRIBER_SOURCE_GROUPS: string[] = ALL_SOURCE_GROUPS.filter(key => key !== "media");
+import { ALL_SOURCE_GROUPS, DEFAULT_SUBSCRIBER_SOURCE_GROUPS } from "./alert-sources.ts";
 
 /**
  * Alert categories — the user-facing grouping of the app's internal article
@@ -90,44 +87,67 @@ export interface SectionRecipient {
   to: string;
   sections: string[] | null;
   sourceGroups: string[] | null;
+  /** Sanctions programs (null = all). Only filters sanctions and penalties alerts. */
+  programs: string[] | null;
   minAlertScore: number;
 }
 
 /**
- * Merge static (env-var, always "all") and dynamic (per-subscriber) recipient
- * lists, deduping by destination. If the same destination appears from both,
- * the broader scope wins: any "all" (null) beats a section list, otherwise the
- * section lists are unioned.
+ * The site owner's own choices for the env-var recipients (TELEGRAM_CHAT_IDS,
+ * NTFY_TOPIC, ...), set in the admin console. null/absent = everything.
+ */
+export interface OwnerAlertPolicy {
+  sourceGroups?: string[] | null;
+  programs?: string[] | null;
+}
+
+/**
+ * Merge static (env-var, the site owner) and dynamic (per-subscriber)
+ * recipient lists, deduping by destination. If the same destination appears
+ * from both, the broader scope wins: any "all" (null) beats a list, otherwise
+ * the lists are unioned.
  */
 export function mergeRecipients(
   staticTos: string[],
-  dynamic: { to: string; sections?: string[]; sourceGroups?: string[]; minAlertScore?: number }[],
+  dynamic: { to: string; sections?: string[]; sourceGroups?: string[]; programs?: string[]; minAlertScore?: number }[],
   staticMinAlertScore = 0,
+  owner: OwnerAlertPolicy = {},
 ): SectionRecipient[] {
   const byTo = new Map<string, SectionRecipient>();
   // null sourceGroups = the subscriber default (government groups only; media
   // is opt-in). Expand it before a union so merging the owner's full list with
   // a subscriber default never silently drops media.
   const expand = (groups: string[] | null) => groups ?? DEFAULT_SUBSCRIBER_SOURCE_GROUPS;
-  const add = (to: string, sections: string[] | null, sourceGroups: string[] | null = null, minAlertScore = staticMinAlertScore) => {
+  const union = (a: string[] | null, b: string[] | null) => a === null || b === null ? null : Array.from(new Set([...a, ...b]));
+  const add = (to: string, sections: string[] | null, sourceGroups: string[] | null, minAlertScore: number, programs: string[] | null) => {
     if (!to) return;
     const existing = byTo.get(to);
-    if (!existing) { byTo.set(to, { to, sections, sourceGroups, minAlertScore }); return; }
+    if (!existing) { byTo.set(to, { to, sections, sourceGroups, programs, minAlertScore }); return; }
     byTo.set(to, {
       to,
-      sections: existing.sections === null || sections === null ? null : Array.from(new Set([...existing.sections, ...sections])),
+      sections: union(existing.sections, sections),
       sourceGroups: existing.sourceGroups === null && sourceGroups === null
         ? null
         : Array.from(new Set([...expand(existing.sourceGroups), ...expand(sourceGroups)])),
+      programs: union(existing.programs, programs),
       minAlertScore: Math.min(existing.minAlertScore, minAlertScore),
     });
   };
-  // Env-var recipients are the site owner: all categories and ALL source
-  // groups, including well-known media. (They previously fell into the
-  // subscriber default, which excludes media, so the owner never received a
-  // single public-news alert.) Whether media alerts at all is controlled
-  // centrally by the admin "Public news alerts" switch in the scorer.
-  for (const to of staticTos) add(to, null, ALL_SOURCE_GROUPS);
-  for (const d of dynamic) add(d.to, d.sections?.length ? d.sections : null, d.sourceGroups?.length ? d.sourceGroups : null, Number.isFinite(d.minAlertScore) ? Number(d.minAlertScore) : 0);
+  // Env-var recipients are the site owner: all categories, and every source
+  // and program unless the owner narrowed them in the admin console. Whether
+  // public news alerts at all is controlled centrally by the admin "Public
+  // news" switch in the scorer.
+  const ownerSources = owner.sourceGroups?.length ? owner.sourceGroups : ALL_SOURCE_GROUPS;
+  const ownerPrograms = owner.programs?.length ? owner.programs : null;
+  for (const to of staticTos) add(to, null, ownerSources, staticMinAlertScore, ownerPrograms);
+  for (const d of dynamic) {
+    add(
+      d.to,
+      d.sections?.length ? d.sections : null,
+      d.sourceGroups?.length ? d.sourceGroups : null,
+      Number.isFinite(d.minAlertScore) ? Number(d.minAlertScore) : 0,
+      d.programs?.length ? d.programs : null,
+    );
+  }
   return Array.from(byTo.values());
 }

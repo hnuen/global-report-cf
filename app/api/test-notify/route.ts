@@ -34,6 +34,9 @@ function makeTestArticle(cat: AlertCategory): ScoredArticle {
     score: 100,
     shouldAlert: true,
     reasons: ["test"],
+    // Reaches every recipient of the category whatever sources or programs
+    // they chose (the link points at this site, which is no news source).
+    test: true,
     article: {
       id: 9000 + Math.max(0, ALERT_CATEGORIES.indexOf(cat)),
       section: cat.sections[0] as ScoredArticle["article"]["section"], // representative section

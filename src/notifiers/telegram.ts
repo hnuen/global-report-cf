@@ -45,10 +45,10 @@ export class TelegramNotifier implements Notifier {
     const approved = await listApprovedByChannel("telegram").catch(() => []);
     const dynamic = approved
       .filter(s => !!s.telegramChatId)
-      .map(s => ({ to: s.telegramChatId as string, sections: s.sections, sourceGroups: s.sourceGroups, minAlertScore: s.minAlertScore }));
+      .map(s => ({ to: s.telegramChatId as string, sections: s.sections, sourceGroups: s.sourceGroups, programs: s.programs, minAlertScore: s.minAlertScore }));
     // Each recipient carries the sections they subscribed to (env-var chat IDs
     // get everything). Merge + dedupe, then send each only their categories.
-    const recipients = mergeRecipients(staticChatIds, dynamic, options.defaultMinScore);
+    const recipients = mergeRecipients(staticChatIds, dynamic, options.defaultMinScore, options.ownerPolicy);
     const digest  = process.env.TELEGRAM_DIGEST_MODE === "true";
 
     const url = `https://api.telegram.org/bot${token}/sendMessage`;

@@ -3,12 +3,14 @@ import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
 import type { SectionProps } from "../page";
 import { adminFetch, Badge, Card, Empty, Metrics, Notice, PageHeader, Spinner, TabPanel, Tabs } from "../_ui";
 import { ALERT_CATEGORIES, describeSections, sectionsToCategoryKeys } from "@/src/lib/alert-categories";
-import { ALERT_SOURCE_GROUPS } from "@/src/lib/alert-sources";
+import { ALL_PROGRAM_KEYS, describePrograms, validatePrograms } from "@/src/lib/alert-programs";
+import { compactSourceSelection, describeSourceSelection, sourceUnitsFor } from "@/src/lib/alert-sources";
+import { ProgramPicker, SourcePicker } from "../_pickers";
 
 type Status = "pending_telegram_link" | "pending_approval" | "approved" | "denied" | "revoked";
 interface Subscriber {
   id: string; channel: "telegram" | "whatsapp" | "sms" | "ntfy"; name?: string; phone?: string; email?: string;
-  telegramChatId?: string; ntfyTopic?: string; sections?: string[]; sourceGroups?: string[]; minAlertScore?: number;
+  telegramChatId?: string; ntfyTopic?: string; sections?: string[]; sourceGroups?: string[]; programs?: string[]; minAlertScore?: number;
   status: Status; createdAt: number; approvedAt?: number;
 }
 
@@ -27,6 +29,11 @@ const FILTERS: { key: Filter; label: string; match: (s: Status) => boolean }[] =
   { key: "all", label: "All", match: () => true },
 ];
 
+const editProblem = (e: { cats: string[]; sources: string[]; programs: string[] }) =>
+  e.cats.length === 0 ? "Pick at least one category."
+    : e.sources.length === 0 ? "Pick at least one source."
+    : e.cats.includes("sanctions") && e.programs.length === 0 ? "Pick at least one sanctions program." : null;
+
 const contactOf = (s: Subscriber) =>
   s.channel === "ntfy" ? [s.ntfyTopic && `topic: ${s.ntfyTopic}`, s.email].filter(Boolean).join(" · ") || "—"
     : s.phone || s.telegramChatId || s.email || "—";
@@ -36,7 +43,7 @@ export default function SubscribersSection({ secret, onError, onChanged, tab, se
   const [query, setQuery] = useState("");
   const [message, setMessage] = useState<{ tone: "good" | "bad"; text: string } | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
-  const [editing, setEditing] = useState<{ id: string; cats: string[]; sources: string[]; score: number } | null>(null);
+  const [editing, setEditing] = useState<{ id: string; cats: string[]; sources: string[]; programs: string[]; score: number } | null>(null);
 
   const load = useCallback(async () => {
     try {
@@ -70,7 +77,7 @@ export default function SubscribersSection({ secret, onError, onChanged, tab, se
   return (
     <>
       <PageHeader eyebrow="Alerts" title="Subscribers"
-        description={<>People who signed up at <a href="/subscribe" target="_blank" rel="noreferrer">/subscribe</a>. Approve requests from the email link; review, adjust or revoke access here. Your own Telegram/ntfy (set in Cloudflare) isn't listed — it always gets everything.</>}
+        description={<>People who signed up at <a href="/subscribe" target="_blank" rel="noreferrer">/subscribe</a>. Approve requests from the email link; review, adjust or revoke access here. Your own Telegram/ntfy (set in Cloudflare) isn't listed; choose what it receives under Alert settings → Programs & sources.</>}
         actions={<button className="adm-btn adm-btn--secondary" onClick={load}>Reload</button>} />
       {message && <Notice tone={message.tone}>{message.text}</Notice>}
 
@@ -102,13 +109,17 @@ export default function SubscribersSection({ secret, onError, onChanged, tab, se
                         <td><Badge tone={STATUS[s.status].tone}>{STATUS[s.status].label}</Badge></td>
                         <td className="adm-muted" style={{ maxWidth: 220 }}>
                           {describeSections(s.sections)}
-                          <div style={{ fontSize: 12.5 }}>{s.sourceGroups?.length ? `${s.sourceGroups.length} source group${s.sourceGroups.length === 1 ? "" : "s"}` : "Government sources"} · min {s.minAlertScore ?? 65}</div>
+                          <div style={{ fontSize: 12.5 }}>{describeSourceSelection(s.sourceGroups)} · min {s.minAlertScore ?? 65}</div>
+                          {s.programs?.length ? <div style={{ fontSize: 12.5 }}>{describePrograms(s.programs)}</div> : null}
                         </td>
                         <td className="nowrap adm-muted">{new Date(s.createdAt).toLocaleDateString()}</td>
                         <td className="nowrap" style={{ textAlign: "right" }}>
                           <div className="adm-actions" style={{ justifyContent: "flex-end" }}>
                             <button className="adm-btn adm-btn--secondary adm-btn--small"
-                              onClick={() => setEditing(open ? null : { id: s.id, cats: sectionsToCategoryKeys(s.sections), sources: s.sourceGroups ?? [], score: s.minAlertScore ?? 65 })}>
+                              onClick={() => setEditing(open ? null : {
+                                id: s.id, cats: sectionsToCategoryKeys(s.sections), sources: sourceUnitsFor(s.sourceGroups),
+                                programs: s.programs?.length ? validatePrograms(s.programs) : ALL_PROGRAM_KEYS, score: s.minAlertScore ?? 65,
+                              })}>
                               {open ? "Close" : "Edit"}
                             </button>
                             {s.status === "approved" ? (
@@ -134,24 +145,28 @@ export default function SubscribersSection({ secret, onError, onChanged, tab, se
                                   })}
                                 </div>
                               </div>
-                              <div className="adm-field">Sources <small className="adm-muted">None selected = all government sources (media is opt-in)</small>
-                                <div className="adm-chips">
-                                  {ALERT_SOURCE_GROUPS.map(g => {
-                                    const on = editing.sources.includes(g.key);
-                                    return <button key={g.key} type="button" className="adm-chip" aria-pressed={on}
-                                      onClick={() => setEditing({ ...editing, sources: on ? editing.sources.filter(k => k !== g.key) : [...editing.sources, g.key] })}>{g.label}</button>;
-                                  })}
+                              {editing.cats.includes("sanctions") && (
+                                <div className="adm-field">Sanctions programs <small className="adm-muted">Filters Sanctions &amp; Penalties alerts only</small>
+                                  <ProgramPicker value={editing.programs} onChange={programs => setEditing({ ...editing, programs })} />
                                 </div>
+                              )}
+                              <div className="adm-field">Sources <small className="adm-muted">Government sources are on by default; public news is opt-in</small>
+                                <SourcePicker value={editing.sources} onChange={sources => setEditing({ ...editing, sources })} />
                               </div>
                               <div className="adm-actions">
                                 <label className="adm-field" style={{ gridTemplateColumns: "auto 90px", alignItems: "center" }}>Minimum score
                                   <input type="number" min={0} max={100} value={editing.score} onChange={e => setEditing({ ...editing, score: Number(e.target.value) })} />
                                 </label>
-                                <button className="adm-btn" disabled={busyId === s.id || editing.cats.length === 0}
-                                  onClick={() => act(s.id, "PATCH", { categories: editing.cats, sourceGroups: editing.sources, minAlertScore: editing.score }, "Subscriber updated.")}>
+                                <button className="adm-btn" disabled={busyId === s.id || !!editProblem(editing)}
+                                  onClick={() => act(s.id, "PATCH", {
+                                    categories: editing.cats,
+                                    sourceGroups: compactSourceSelection(editing.sources),
+                                    programs: editing.programs.length === ALL_PROGRAM_KEYS.length ? [] : editing.programs,
+                                    minAlertScore: editing.score,
+                                  }, "Subscriber updated.")}>
                                   {busyId === s.id ? <><Spinner /> Saving…</> : "Save"}
                                 </button>
-                                {editing.cats.length === 0 && <span className="adm-muted">Pick at least one category.</span>}
+                                {editProblem(editing) && <span className="adm-muted">{editProblem(editing)}</span>}
                               </div>
                             </div>
                           </td>

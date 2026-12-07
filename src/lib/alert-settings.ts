@@ -1,3 +1,6 @@
+import { compactPrograms, validatePrograms } from "./alert-programs.ts";
+import { ALL_SOURCE_UNITS, compactSourceSelection, sourceUnitsFor, validateSourceGroups } from "./alert-sources.ts";
+
 export interface AlertSettings {
   threshold: number;
   maxAgeHours: number | null;
@@ -6,6 +9,10 @@ export interface AlertSettings {
   mediaAlerts: boolean;
   /** Minimum raw score a sanctions-relevant public-news story needs (government sources use `threshold`). */
   mediaMinScore: number;
+  /** Sanctions programs the owner's own Telegram/ntfy receive. null = every program. */
+  ownerPrograms: string[] | null;
+  /** Sources the owner's own Telegram/ntfy receive (group and source keys). null = every source. */
+  ownerSources: string[] | null;
 }
 
 export const DEFAULT_ALERT_SETTINGS: AlertSettings = {
@@ -14,6 +21,8 @@ export const DEFAULT_ALERT_SETTINGS: AlertSettings = {
   maxAlertsPerRun: 5,
   mediaAlerts: true,
   mediaMinScore: 40,
+  ownerPrograms: null,
+  ownerSources: null,
 };
 
 const STORAGE_KEY = "admin:alert-settings";
@@ -43,7 +52,28 @@ export function validateAlertSettings(value: unknown): AlertSettings {
   if (!Number.isInteger(mediaMinScore) || mediaMinScore < 0 || mediaMinScore > 100) {
     throw new Error("Public news minimum score must be a whole number from 0 to 100");
   }
-  return { threshold, maxAgeHours, maxAlertsPerRun, mediaAlerts, mediaMinScore };
+  return {
+    threshold, maxAgeHours, maxAlertsPerRun, mediaAlerts, mediaMinScore,
+    ownerPrograms: validateOwnerPrograms(input.ownerPrograms),
+    ownerSources: validateOwnerSources(input.ownerSources),
+  };
+}
+
+/** null/absent = every program. An empty list is refused: it would silence all sanctions alerts. */
+function validateOwnerPrograms(value: unknown): string[] | null {
+  if (value === undefined || value === null) return null;
+  if (!Array.isArray(value)) throw new Error("Programs must be a list");
+  if (validatePrograms(value).length === 0) throw new Error("Turn on at least one sanctions program");
+  return compactPrograms(value);
+}
+
+/** null/absent = every source, public news included. */
+function validateOwnerSources(value: unknown): string[] | null {
+  if (value === undefined || value === null) return null;
+  if (!Array.isArray(value)) throw new Error("Sources must be a list");
+  const units = sourceUnitsFor(validateSourceGroups(value), []);
+  if (units.length === 0) throw new Error("Turn on at least one source");
+  return units.length === ALL_SOURCE_UNITS.length ? null : compactSourceSelection(units);
 }
 
 export async function loadAlertSettings(): Promise<AlertSettings> {
