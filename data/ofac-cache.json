@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-07T13:08:18.175Z",
+  "updatedAt": "2026-12-07T15:08:32.260Z",
   "recentActions": [
+    {
+      "url": "https://ofac.treasury.gov/recent-actions/20261207",
+      "code": "20261207",
+      "title": "Designations Updates; Designations Removals",
+      "date": "December 07, 2026"
+    },
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261202",
       "code": "20261202",
@@ -54,12 +60,6 @@
       "code": "20261105",
       "title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
       "date": "November 05, 2026"
-    },
-    {
-      "url": "https://ofac.treasury.gov/recent-actions/20261104",
-      "code": "20261104",
-      "title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-      "date": "November 04, 2026"
     }
   ],
   "civilPenalties": [
@@ -214,7 +214,11 @@
     "balkans-related-sanctions": {
       "name": "Balkans-Related Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/balkans-related-sanctions",
-      "lastUpdated": "Nov 20, 2025",
+      "lastUpdated": "Dec 07, 2026",
+      "status": "active",
+      "statusLabel": "Active",
+      "statusReason": "",
+      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "executiveOrders": [],
       "frNotices": [
         {
@@ -257,11 +261,7 @@
           "datePdf": true,
           "dateConfident": true
         }
-      ],
-      "status": "active",
-      "statusLabel": "Active",
-      "statusReason": "",
-      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+      ]
     },
     "belarus-sanctions": {
       "name": "Belarus Sanctions",
@@ -421,7 +421,7 @@
     "counter-narcotics-trafficking-sanctions": {
       "name": "Counter Narcotics Trafficking Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-narcotics-trafficking-sanctions",
-      "lastUpdated": "Nov 19, 2026",
+      "lastUpdated": "Dec 07, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -470,19 +470,18 @@
       "generalLicenses": [
         {
           "number": "1",
-          "title": "Authorizing the Wind Down of Transactions Involving Certain Persons Blocked on November 19, 2026",
+          "title": "Illicit Drugs General License 1",
           "date": "November 19, 2026",
           "expires": "December 18, 2026",
           "url": "https://ofac.treasury.gov/media/937331/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         }
       ]
     },
     "counter-terrorism-sanctions": {
       "name": "Counter Terrorism Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-terrorism-sanctions",
-      "lastUpdated": "Nov 18, 2026",
+      "lastUpdated": "Dec 07, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -589,7 +588,7 @@
         },
         {
           "number": "4",
-          "title": "Transactions with entities under the control of the Palestinian President and certain other entities",
+          "title": "Counter Terrorism General License 4",
           "date": "April 12, 2006",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/8376/download?inline"
@@ -603,7 +602,7 @@
         },
         {
           "number": "6",
-          "title": "Counter Terrorism General License 6",
+          "title": "In-kind donations of medicine, medical devices, and medical services",
           "date": "April 12, 2006",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/8391/download?inline"
@@ -1155,7 +1154,7 @@
     "iran-sanctions": {
       "name": "Iran Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions",
-      "lastUpdated": "Dec 02, 2026",
+      "lastUpdated": "Dec 07, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -1328,17 +1327,15 @@
           "date": "October 8, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48626/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "8A",
-          "title": "Authorizing Certain Humanitarian Trade Transactions Involving the Central Bank of Iran or the National Iranian Oil Company",
+          "title": "Iran General License 8A",
           "date": "February 27, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48841/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "Q",
@@ -1346,8 +1343,7 @@
           "date": "May 20, 2025",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/934291/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "T",
@@ -1507,14 +1503,19 @@
     "nicaragua-related-sanctions": {
       "name": "Nicaragua-related Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/nicaragua-related-sanctions",
-      "lastUpdated": "Apr 16, 2026",
+      "lastUpdated": "Dec 07, 2026",
+      "status": "active",
+      "statusLabel": "Active",
+      "statusReason": "",
+      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "executiveOrders": [],
       "frNotices": [
         {
-          "citation": "88 FR 75494-23",
-          "description": "Publication of Nicaragua Sanctions Regulations Web General Licenses 1, 2, and 2A 88 FR 11814-23 - Publication of Nicaragua Sanctions Regulations Web General Licenses 3 and 4 87 FR 78484-22 - Publication of Humanitarian Sanctions Regulations Amendment and General Licenses (Nongovernmental Organizatio",
-          "year": "2023",
+          "citation": "91 FR 57791-26",
+          "description": "Publication of Nicaragua Sanctions Regulations Web General License 5 88 FR 75494-23 - Publication of Nicaragua Sanctions Regulations Web General Licenses 1, 2, and 2A 88 FR 11814-23 - Publication of Nicaragua Sanctions Regulations Web General Licenses 3 and 4 87 FR 78484-22 - Publication of Humanita",
+          "year": "2026",
           "glNumbers": [
+            "5",
             "1",
             "3"
           ]
@@ -1528,16 +1529,16 @@
           ]
         }
       ],
-      "generalLicenses": [],
-      "status": "active",
-      "statusLabel": "Active",
-      "statusReason": "",
-      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+      "generalLicenses": []
     },
     "non-proliferation-sanctions": {
       "name": "Non-Proliferation Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/non-proliferation-sanctions",
-      "lastUpdated": "Oct 05, 2026",
+      "lastUpdated": "Dec 07, 2026",
+      "status": "active",
+      "statusLabel": "Active",
+      "statusReason": "",
+      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "executiveOrders": [],
       "frNotices": [
         {
@@ -1596,16 +1597,9 @@
           "url": "https://ofac.treasury.gov/media/8611/download?inline"
         },
         {
-          "number": "A",
-          "title": "Iran General License A",
-          "date": "November 17, 2011",
-          "expires": "April 6, 2012",
-          "url": "https://ofac.treasury.gov/media/30876/download?inline"
-        },
-        {
           "number": "6",
           "title": "Non-Proliferation General License 6",
-          "date": "February 06, 2012",
+          "date": "November 17, 2011",
           "expires": "January 31, 2014",
           "url": "https://ofac.treasury.gov/media/8616/download?inline"
         },
@@ -1631,18 +1625,13 @@
           "url": "https://ofac.treasury.gov/media/8626/download?inline"
         },
         {
-          "number": "134C",
-          "title": "Russia-related General License 134C",
-          "date": "May 18, 2026",
-          "expires": "June 17, 2026",
-          "url": "https://ofac.treasury.gov/media/935641/download?inline",
-          "datePdf": true
+          "number": "A",
+          "title": "Iran General License A",
+          "date": "February 03, 2014",
+          "expires": "April 6, 2012",
+          "url": "https://ofac.treasury.gov/media/30876/download?inline"
         }
-      ],
-      "status": "active",
-      "statusLabel": "Active",
-      "statusReason": "",
-      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+      ]
     },
     "north-korea-sanctions": {
       "name": "North Korea Sanctions",
@@ -2254,7 +2243,11 @@
     "somalia-sanctions": {
       "name": "Somalia Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/somalia-sanctions",
-      "lastUpdated": "May 24, 2023",
+      "lastUpdated": "Dec 07, 2026",
+      "status": "active",
+      "statusLabel": "Active",
+      "statusReason": "",
+      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "executiveOrders": [],
       "frNotices": [
         {
@@ -2270,11 +2263,7 @@
           "glNumbers": []
         }
       ],
-      "generalLicenses": [],
-      "status": "active",
-      "statusLabel": "Active",
-      "statusReason": "",
-      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+      "generalLicenses": []
     },
     "south-sudan-related-sanctions": {
       "name": "South Sudan-Related Sanctions",
@@ -2304,7 +2293,11 @@
     "sudan-and-darfur-sanctions": {
       "name": "Sudan and Darfur Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/sudan-and-darfur-sanctions",
-      "lastUpdated": "Jun 26, 2026",
+      "lastUpdated": "Dec 07, 2026",
+      "status": "active",
+      "statusLabel": "Active",
+      "statusReason": "",
+      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "executiveOrders": [],
       "frNotices": [
         {
@@ -2363,8 +2356,7 @@
           "date": "June 1, 2023",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/931821/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "2",
@@ -2372,8 +2364,7 @@
           "date": "June 1, 2023",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/931826/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "3",
@@ -2381,14 +2372,9 @@
           "date": "June 1, 2023",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/931831/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         }
-      ],
-      "status": "active",
-      "statusLabel": "Active",
-      "statusReason": "",
-      "statusSourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+      ]
     },
     "transnational-criminal-organizations": {
       "name": "Transnational Criminal Organizations",
@@ -3261,6 +3247,18 @@
   ],
   "ajNews": [
     {
+      "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
+      "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment."
+    },
+    {
+      "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
+      "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Of Iran's nearly 88 million people, approximately 3.5 million are university students."
+    },
+    {
       "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
       "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
       "date": "December 7, 2026",
@@ -3277,18 +3275,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?"
-    },
-    {
-      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’."
-    },
-    {
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Malaysia has begun a second round of repatriations to war-torn Myanmar."
     }
   ],
   "occNews": [
@@ -3412,6 +3398,12 @@
       "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
     },
     {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
+    },
+    {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
@@ -3428,6 +3420,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+    },
+    {
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral."
     },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -3796,16 +3794,22 @@
       "description": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?"
     },
     {
-      "title": "Are you already spending too much? Here's how to stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
-    },
-    {
       "title": "I save £10k a year in childcare by crossing the border",
       "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic."
+    },
+    {
+      "title": "What this remote location reveals about your energy bills",
+      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe."
+    },
+    {
+      "title": "Are you already spending too much? Here's how to stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
       "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
@@ -3818,12 +3822,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 6, 2026",
       "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
-    },
-    {
-      "title": "People going without heating due to 'diabolical' price of oil",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36."
     },
     {
       "title": "My hometown shows that high streets have to change or die",
@@ -3856,6 +3854,12 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
+      "title": "What does Bezos investment mean for Liverpool?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool."
+    },
+    {
       "title": "Business Daily",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 6, 2026",
@@ -3880,10 +3884,88 @@
       "description": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received."
     },
     {
-      "title": "The Briefing Room",
-      "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 3, 2026",
-      "description": "David Aaronovitch looks at what's wrong with the UK's rental sector."
+      "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot"
+    },
+    {
+      "title": "French billionaire Bollore slapped as he arrives at court for trial",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "French billionaire Vincent Bollore was slapped as he arrived at court in Paris to face corruption charges."
+    },
+    {
+      "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Barcelona take on Manchester City for only the seventh time in the Champions League, as Hansi Flick meets Enzo Maresca."
+    },
+    {
+      "title": "Iranians fear renewed attacks despite Israel’s leadership change",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran."
+    },
+    {
+      "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law."
+    },
+    {
+      "title": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "At the Doha Forum, Qatar Red Crescent Society says they've overcome challenges to get medical aid to people in Sudan."
+    },
+    {
+      "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+      "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide."
+    },
+    {
+      "title": "Why has Israel’s Eisenkot not named members of his government?",
+      "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Details of Gadi Eisenkot's minority coalition remain under wraps as he seeks to widen support before a Knesset vote."
+    },
+    {
+      "title": "Family of Hong Kong murdered model welcomes guilty verdict",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/family-of-hong-kong-murdered-model-welcomes-guilty-verdict?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "A Hong Kong court sentenced the ex-husband and former in-laws of model Abby Choi to life in prison for her murder."
+    },
+    {
+      "title": "The Scarcer, The Better",
+      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/7/the-scarcer-the-better?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Water scarcity is a pressing global crisis, threatening human survival, economic development and the environment."
+    },
+    {
+      "title": "China flaunts military hardware in biggest air show",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies."
+    },
+    {
+      "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
+      "url": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat."
+    },
+    {
+      "title": "Eight-year-old boy seen ‘surfing’ on train sparks concern in Egypt",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eight-year-old-boy-seen-surfing-on-train-sparks-concern-in-egypt?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "An eight-year-old child was filmed running along the roof of a moving train in Alexandria, Egypt."
+    },
+    {
+      "title": "Bezos-backed consortium approved to buy a 38 percent stake in Liverpool",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool?traffic_source=rss",
+      "date": "December 7, 2026",
+      "description": "Group, named ​1892 Holdings, has received formal approval to buy minority stakes in the Premier League football club."
     },
     {
       "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
@@ -3904,7 +3986,7 @@
       "description": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul."
     },
     {
-      "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
+      "title": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
       "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition."
@@ -3920,90 +4002,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss",
       "date": "December 7, 2026",
       "description": "A public bus in Izmir veered off a road, slamming into parked cars, trees and a streetlight as it hurtled."
-    },
-    {
-      "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-      "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach."
-    },
-    {
-      "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide."
-    },
-    {
-      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino."
-    },
-    {
-      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-      "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded."
-    },
-    {
-      "title": "Nepal flood survivors wait for aid as winter sets in",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Nearly 33,000 people were affected and about 7,500 homes were damaged or destroyed in August's devastating flood."
-    },
-    {
-      "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict."
-    },
-    {
-      "title": "‘Eisenkot’s new government will be more stable than people think’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Here’s why Dan Perry believes a new Israeli government will be far more stable than people think."
-    },
-    {
-      "title": "US military attacks LPG tanker in Gulf of Oman",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "The US says it ‘disabled’ a ship in the Gulf of Oman."
-    },
-    {
-      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-      "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians."
-    },
-    {
-      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency."
-    },
-    {
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption."
-    },
-    {
-      "title": "The Democrats have a chance to rebuild US higher education",
-      "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself."
-    },
-    {
-      "title": "A force cannot peacekeep in Gaza without a peace to keep",
-      "url": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any."
-    },
-    {
-      "title": "US admits F-16 shot down by ‘friendly fire’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
-      "date": "December 7, 2026",
-      "description": "The US military has confirmed that an American aircraft accidentally shot down a US F-16."
     }
   ]
 }
