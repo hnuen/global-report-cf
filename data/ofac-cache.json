@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:08:19.687Z",
+  "updatedAt": "2026-12-08T19:08:52.133Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261208",
@@ -1309,8 +1309,7 @@
           "date": "August 24, 2026",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/7966/download?inline",
-          "datePdf": true,
-          "dateConfident": false
+          "datePdf": true
         },
         {
           "number": "J-1",
@@ -3221,6 +3220,12 @@
   "unNotices": [],
   "bbcNews": [
     {
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
+    },
+    {
       "title": "North Koreans told to use app to donate for warships",
       "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
@@ -3234,6 +3239,18 @@
     }
   ],
   "ajNews": [
+    {
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China."
+    },
+    {
+      "title": "China and Russia pledge closer security ties at Beijing talks",
+      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations."
+    },
     {
       "title": "How much will Lebanon pay for Hezbollah’s gamble?",
       "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
@@ -3263,18 +3280,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy."
-    },
-    {
-      "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Former British diplomat Craig Murray has shared a video showing him smoking shisha at Iran’s port of Bandar Abbas."
-    },
-    {
-      "title": "Syrians celebrate anniversary of Assad’s toppling",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime."
     }
   ],
   "occNews": [
@@ -3386,16 +3391,28 @@
   ],
   "regionsNews": [
     {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+    },
+    {
       "title": "Far right takes power in German state for first time since World War Two",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
     },
     {
-      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+    },
+    {
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
     },
     {
       "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
@@ -3404,22 +3421,10 @@
       "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring."
     },
     {
-      "title": "Batman and Daredevil comic book creator Frank Miller dies at 69",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement."
-    },
-    {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
     },
     {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
@@ -3554,7 +3559,7 @@
       "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
     },
     {
-      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
@@ -3842,6 +3847,36 @@
       "description": "Help for more water customers as consumers get more powers."
     },
     {
+      "title": "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
+      "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset."
+    },
+    {
+      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state."
+    },
+    {
+      "title": "Pakistan’s desert communities face a deepening climate crisis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Nearly 90% of crops in drought-hit areas of Pakistan’s Tharparkar have failed."
+    },
+    {
+      "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter."
+    },
+    {
+      "title": "AOC announces Senate bid, forgoing campaign for president",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028."
+    },
+    {
       "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
       "date": "December 8, 2026",
@@ -3918,36 +3953,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions."
-    },
-    {
-      "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-      "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget."
-    },
-    {
-      "title": "Mpox outbreak declared in Toronto: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Toronto health officials confirm 113 new cases of the viral infection since September."
-    },
-    {
-      "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
-      "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The New York congresswoman enters the race for the seat Schumer will vacate."
-    },
-    {
-      "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
-      "url": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art."
-    },
-    {
-      "title": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
-      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Analysts say Hezbollah's protests have had little impact, but the group may be waiting for a regional agreement."
     }
   ]
 }
