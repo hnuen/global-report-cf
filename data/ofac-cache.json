@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:08:26.027Z",
+  "updatedAt": "2026-12-08T17:08:19.687Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261208",
@@ -1345,7 +1345,8 @@
           "date": "May 20, 2025",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/934291/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "T",
@@ -3220,19 +3221,37 @@
   "unNotices": [],
   "bbcNews": [
     {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
-    },
-    {
       "title": "North Koreans told to use app to donate for warships",
       "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
+    },
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
     }
   ],
   "ajNews": [
+    {
+      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can."
+    },
+    {
+      "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices."
+    },
+    {
+      "title": "Could China hold the key to ending the Russia-Ukraine war?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Could China hold the key to ending the Russia-Ukraine war?"
+    },
     {
       "title": "UN Security Council demands end to attacks on hospitals in war",
       "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
@@ -3256,12 +3275,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime."
-    },
-    {
-      "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
-      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue."
     }
   ],
   "occNews": [
@@ -3379,16 +3392,22 @@
       "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
     },
     {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
     },
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
-      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring."
+    },
+    {
+      "title": "Batman and Daredevil comic book creator Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement."
     },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -3397,10 +3416,22 @@
       "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
     },
     {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+    },
+    {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru."
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
     },
     {
       "title": "Nasa publishes first images of the Universe from new space telescope",
@@ -3443,6 +3474,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
+    },
+    {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
     },
     {
       "title": "Snubs and surprises from this year's Golden Globe nominations",
@@ -3517,10 +3554,28 @@
       "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
     },
     {
+      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+    },
+    {
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
       "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
+    },
+    {
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year."
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
     },
     {
       "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -3541,16 +3596,16 @@
       "description": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
     },
     {
-      "title": "Social media to be banned for under-16s from May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
-    },
-    {
       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
       "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
+    },
+    {
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 7, 2026",
+      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
     },
     {
       "title": "More than 10,000 homes built on flood-risk land this year",
@@ -3641,42 +3696,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 6, 2026",
       "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
-    },
-    {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
-    },
-    {
-      "title": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
-    },
-    {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 6, 2026",
-      "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 5, 2026",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "Economists had expected the economy to add 90,000 in the month."
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 4, 2026",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
     },
     {
       "title": "Why people see totally different social media comments",
@@ -3799,7 +3818,7 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
-      "title": "Donald Trump given NBA championship ring",
+      "title": "Trump given NBA championship ring",
       "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
@@ -3821,6 +3840,60 @@
       "url": "https://www.bbc.co.uk/sounds/play/m003584k?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 5, 2026",
       "description": "Help for more water customers as consumers get more powers."
+    },
+    {
+      "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Follow updates with live build-up and team news coverage from our text commentary stream as Erling Haaland headlines."
+    },
+    {
+      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers."
+    },
+    {
+      "title": "Inside one family’s fight against the US’s third-country deportations",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa."
+    },
+    {
+      "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+      "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Many recent graduates leave university with high repayments and are struggling to find sustainable work."
+    },
+    {
+      "title": "France’s Macron announces major nuclear energy expansion",
+      "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said."
+    },
+    {
+      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress."
+    },
+    {
+      "title": "37-year-old man dies after stabbing on Bronx subway",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "A 37-year-old man was fatally stabbed at a train station in New York on Friday"
+    },
+    {
+      "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state."
+    },
+    {
+      "title": "Indonesia’s military evacuates thousands from Papua after riots",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week."
     },
     {
       "title": "Dramatic rescue of giant bison trapped in Polish swamp",
@@ -3859,7 +3932,7 @@
       "description": "Toronto health officials confirm 113 new cases of the viral infection since September."
     },
     {
-      "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+      "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
       "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "The New York congresswoman enters the race for the seat Schumer will vacate."
@@ -3875,72 +3948,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Analysts say Hezbollah's protests have had little impact, but the group may be waiting for a regional agreement."
-    },
-    {
-      "title": "Belgian prison break: How did a murderer escape dressed as her daughter?",
-      "url": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Jessica Lancini, serving 30 years for killing her ex-husband, swapped places with her daughter during a prison visit."
-    },
-    {
-      "title": "Israeli government rushes through settlement changes to entrench occupation",
-      "url": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts."
-    },
-    {
-      "title": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
-      "url": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Chess.com's Spanish commentators accused of racism after using an exaggerated Indian accent while making remarks."
-    },
-    {
-      "title": "NASA’s new telescope captures 300 million stars in an image",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope."
-    },
-    {
-      "title": "Fury vs Joshua: Boxers heat up fight talk before historic Cardiff bout",
-      "url": "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Fury says he does not value 'sausage' Joshua, who is aiming for a knockout victory in the all-British heavyweight fight."
-    },
-    {
-      "title": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
-      "url": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The European Space Agency uncovers 23 new dormant black holes, some 37 times the mass of the sun."
-    },
-    {
-      "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
-      "url": "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Acting US Navy Secretary Hung Cao shared the figures with a Senator after a Senate Armed Services Committee hearing."
-    },
-    {
-      "title": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
-      "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The anti-immigration party can now form the country's first far-right state government since the Second World War."
-    },
-    {
-      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-      "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Trump says a shutdown would force troop withdrawals from Asia, Europe and Africa. Analysts question whether he can."
-    },
-    {
-      "title": "Somali referee Omar Artan to make history in UEFA Conference League match",
-      "url": "https://www.aljazeera.com/sports/2026/12/8/somali-referee-omar-artan-to-make-history-in-uefa-conference-league-match?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Omar Artan, who was denied entry to the US for the World Cup, will officiate in the UEFA Conference League on Thursday."
-    },
-    {
-      "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
-      "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Experts say the move shines a light on Trump's ‘unilateral approach to world politics’."
     }
   ]
 }
