@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-08T13:08:22.320Z",
+  "updatedAt": "2026-12-08T15:08:26.027Z",
   "recentActions": [
+    {
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "code": "20261208",
+      "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "date": "December 08, 2026"
+    },
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261207",
       "code": "20261207",
@@ -54,12 +60,6 @@
       "code": "20261106",
       "title": "Iran-related Designations",
       "date": "November 06, 2026"
-    },
-    {
-      "url": "https://ofac.treasury.gov/recent-actions/20261105",
-      "code": "20261105",
-      "title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
-      "date": "November 05, 2026"
     }
   ],
   "civilPenalties": [
@@ -421,7 +421,7 @@
     "counter-narcotics-trafficking-sanctions": {
       "name": "Counter Narcotics Trafficking Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-narcotics-trafficking-sanctions",
-      "lastUpdated": "Dec 07, 2026",
+      "lastUpdated": "Dec 08, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -481,7 +481,7 @@
     "counter-terrorism-sanctions": {
       "name": "Counter Terrorism Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-terrorism-sanctions",
-      "lastUpdated": "Dec 07, 2026",
+      "lastUpdated": "Dec 08, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -588,14 +588,14 @@
         },
         {
           "number": "4",
-          "title": "Counter Terrorism General License 4",
+          "title": "Transactions with entities under the control of the Palestinian President and certain other entities",
           "date": "April 12, 2006",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/8376/download?inline"
         },
         {
           "number": "5",
-          "title": "Concluding activities with the Palestinian Authority",
+          "title": "Counter Terrorism General License 5",
           "date": "April 12, 2006",
           "expires": "May 12, 2006",
           "url": "https://ofac.treasury.gov/media/8381/download?inline"
@@ -1154,7 +1154,7 @@
     "iran-sanctions": {
       "name": "Iran Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions",
-      "lastUpdated": "Dec 07, 2026",
+      "lastUpdated": "Dec 08, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -1345,8 +1345,7 @@
           "date": "May 20, 2025",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/934291/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "T",
@@ -1728,7 +1727,7 @@
     "russian-harmful-foreign-activities-sanctions": {
       "name": "Russian Harmful Foreign Activities Sanctions",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions",
-      "lastUpdated": "Nov 19, 2026",
+      "lastUpdated": "Dec 08, 2026",
       "status": "active",
       "statusLabel": "Active",
       "statusReason": "",
@@ -1915,39 +1914,35 @@
       "generalLicenses": [
         {
           "number": "1B",
-          "title": "Authorizing Certain Activities Involving Federal State Budgetary Institution Marine Rescue Service",
+          "title": "Russia-related General License 1B",
           "date": "August 20, 2021",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/933721/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "2",
-          "title": "Authorizing Certain Servicing Transactions Involving State Corporation Bank for Development and Foreign Economic Affairs Vnesheconombank",
+          "title": "Russia-related General License 2",
           "date": "February 22, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/918631/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "6D",
-          "title": "Transactions Related to Agricultural Commodities, Medicine, Medical Devices, Replacement Parts and Components, or Software Updates, the Coronavirus Disease 2019 (COVID-19) Pandemic, or Clinical Trials",
+          "title": "Russia-related General License 6D",
           "date": "January 17, 2023",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/932921/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "7A",
-          "title": "Authorizing Overflight Payments, Emergency Landings, and Air Ambulance Services",
+          "title": "Russia-related General License 7A",
           "date": "February 24, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/922841/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "13S",
@@ -1959,147 +1954,131 @@
         },
         {
           "number": "14",
-          "title": "Authorizing Certain Clearing and Settlement Transactions Prohibited by Directive 4 under Executive Order 14024",
+          "title": "Russia-related General License 14",
           "date": "March 2, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/918896/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "18",
-          "title": "Authorizing U.S. Dollar-Denominated Banknote Noncommercial, Personal Remittances Prohibited by Executive Order of March 11, 2022",
+          "title": "Russia-related General License 18",
           "date": "March 11, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/919081/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "19",
-          "title": "Authorizing Transactions Related to Personal Maintenance of U.S. Individuals Located in the Russian Federation Prohibited by Executive Order of March 11, 2022",
+          "title": "Russia-related General License 19",
           "date": "March 11, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/919086/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "20",
-          "title": "Authorizing Third-Country Diplomatic and Consular Funds Transfers",
+          "title": "Russia-related General License 20",
           "date": "March 24, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/920271/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "25G",
-          "title": "Authorizing Transactions Related to Telecommunications and Certain Internet-Based Communications",
+          "title": "Russia-related General License 25G",
           "date": "September 13, 2024",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/933536/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "27",
-          "title": "Certain Transactions in Support of Nongovernmental Organizations’ Activities",
+          "title": "Russia-related General License 27",
           "date": "April 19, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/922211/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "31",
-          "title": "Authorizing Certain Transactions Related to Patents, Trademarks, and Copyrights",
+          "title": "Russia-related General License 31",
           "date": "May 5, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/922851/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "38A",
-          "title": "Authorizing Transactions Related to Pension Payments",
+          "title": "Russia-related General License 38A",
           "date": "June 2, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/925321/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "40C",
-          "title": "Civil Aviation Safety",
+          "title": "Russia-related General License 40C",
           "date": "August 3, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/929386/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "42",
-          "title": "Authorizing Certain Transactions with the Federal Security Service",
+          "title": "Russia-related General License 42",
           "date": "June 28, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/923976/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "44",
-          "title": "Authorizing the Export or Reexport of Certain Accounting Services to U.S. Individuals Located in the Russian Federation",
+          "title": "Russia-related General License 44",
           "date": "July 14, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/924336/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "46",
-          "title": "Authorizing Transactions in Support of an Auction Process to Settle Certain Credit Derivative Transactions Prohibited by Executive Order 14071",
+          "title": "Russia-related General License 46",
           "date": "July 22, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/924546/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "50",
-          "title": "Authorizing the Closing of Individual Accounts at Financial Institutions Blocked Pursuant to Executive Order 14024",
+          "title": "Russia-related General License 50",
           "date": "August 19, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/925326/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "52",
-          "title": "Journalistic Activities and Establishment of News Bureaus",
+          "title": "Russia-related General License 52",
           "date": "September 15, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/926581/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "53A",
-          "title": "Authorizing Transactions for Diplomatic Missions of the Russian Federation Involving Gazprombank Joint Stock Company or Prohibited by Directive 4 under Executive Order 14024",
+          "title": "Russia-related General License 53A",
           "date": "November 10, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/933626/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "54A",
-          "title": "Authorizing Certain Transactions Involving VEON Ltd. or VEON Holdings B.V. Prohibited by Executive Order 14071",
+          "title": "Russia-related General License 54A",
           "date": "November 18, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/930441/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "55F",
@@ -2111,12 +2090,11 @@
         },
         {
           "number": "56A",
-          "title": "Authorizing Certain Services with Respect to the European Union",
+          "title": "Russia-related General License 56A",
           "date": "November 22, 2022",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/931011/download?inline",
-          "datePdf": true,
-          "dateConfident": true
+          "datePdf": true
         },
         {
           "number": "57A",
@@ -3256,6 +3234,30 @@
   ],
   "ajNews": [
     {
+      "title": "UN Security Council demands end to attacks on hospitals in war",
+      "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers."
+    },
+    {
+      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+      "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy."
+    },
+    {
+      "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Former British diplomat Craig Murray has shared a video showing him smoking shisha at Iran’s port of Bandar Abbas."
+    },
+    {
+      "title": "Syrians celebrate anniversary of Assad’s toppling",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime."
+    },
+    {
       "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
       "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
       "date": "December 8, 2026",
@@ -3374,7 +3376,7 @@
       "title": "Far right takes power in German state for first time since World War Two",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
-      "description": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
     },
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -3387,6 +3389,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
     },
     {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
@@ -3731,6 +3739,12 @@
       "description": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?"
     },
     {
+      "title": "'Don't go without', says council in festive food offer",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 8, 2026",
+      "description": "Hot meals and free hampers are among the support on offer in Wolverhampton."
+    },
+    {
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
       "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
@@ -3753,12 +3767,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic."
-    },
-    {
-      "title": "What this remote location reveals about your energy bills",
-      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe."
     },
     {
       "title": "My hometown shows that high streets have to change or die",
@@ -3815,6 +3823,78 @@
       "description": "Help for more water customers as consumers get more powers."
     },
     {
+      "title": "Dramatic rescue of giant bison trapped in Polish swamp",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/dramatic-rescue-of-giant-bison-trapped-in-polish-swamp?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "A herd of giant bison were caught in a deep swamp, their heads sinking below the mud. Then Polish rescuers showed up."
+    },
+    {
+      "title": "Is virtue today about being good or looking good?",
+      "url": "https://www.aljazeera.com/video/doha-debates/2026/12/8/is-virtue-today-about-being-good-or-looking-good?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Is virtue today about being good or looking good?"
+    },
+    {
+      "title": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't"
+    },
+    {
+      "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+      "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions."
+    },
+    {
+      "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget."
+    },
+    {
+      "title": "Mpox outbreak declared in Toronto: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Toronto health officials confirm 113 new cases of the viral infection since September."
+    },
+    {
+      "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+      "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "The New York congresswoman enters the race for the seat Schumer will vacate."
+    },
+    {
+      "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
+      "url": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art."
+    },
+    {
+      "title": "Lebanese gov’t doubles down on Hezbollah case, as protests intensify",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Analysts say Hezbollah's protests have had little impact, but the group may be waiting for a regional agreement."
+    },
+    {
+      "title": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+      "url": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Jessica Lancini, serving 30 years for killing her ex-husband, swapped places with her daughter during a prison visit."
+    },
+    {
+      "title": "Israeli government rushes through settlement changes to entrench occupation",
+      "url": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts."
+    },
+    {
+      "title": "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss",
+      "date": "December 8, 2026",
+      "description": "Chess.com's Spanish commentators accused of racism after using an exaggerated Indian accent while making remarks."
+    },
+    {
       "title": "NASA’s new telescope captures 300 million stars in an image",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
       "date": "December 8, 2026",
@@ -3833,7 +3913,7 @@
       "description": "The European Space Agency uncovers 23 new dormant black holes, some 37 times the mass of the sun."
     },
     {
-      "title": "Hegseth v the facts: US Navy confirms 14 suicides, 124 attempts by sailors",
+      "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
       "url": "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Acting US Navy Secretary Hung Cao shared the figures with a Senator after a Senate Armed Services Committee hearing."
@@ -3861,102 +3941,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
       "date": "December 8, 2026",
       "description": "Experts say the move shines a light on Trump's ‘unilateral approach to world politics’."
-    },
-    {
-      "title": "UN Security Council plans record 11th poll to agree on new UN chief",
-      "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The council has less than a month to decide on a successor to Antonio Guterres, who leaves office at year-end."
-    },
-    {
-      "title": "AfD loses first vote to put far-right party in control of German state",
-      "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly."
-    },
-    {
-      "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Israel’s ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government."
-    },
-    {
-      "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
-      "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions."
-    },
-    {
-      "title": "Could AI unlock your digital secrets? What’s at stake",
-      "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future."
-    },
-    {
-      "title": "Wall Street extends trading hours in appeal to international investors",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week."
-    },
-    {
-      "title": "The Gambia shows why Africa must change more than its presidents",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact."
-    },
-    {
-      "title": "Brazil proposes tax on Big Tech companies",
-      "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings."
-    },
-    {
-      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says."
-    },
-    {
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "More than 60 people were killed when student protests turned violent last week."
-    },
-    {
-      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Bolivian police repelled the raid by around 32 gunmen, in which two security guards were injured."
-    },
-    {
-      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-      "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future."
-    },
-    {
-      "title": "Attacks on water systems are now a common feature of war",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war."
-    },
-    {
-      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
-      "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law."
-    },
-    {
-      "title": "Australian man arrested on suspicion of spying for China",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security."
-    },
-    {
-      "title": "Failed UN leadership is failing UN staff",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
-      "date": "December 8, 2026",
-      "description": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel."
     }
   ]
 }
