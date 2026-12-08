@@ -20,8 +20,10 @@ import SubscribersSection from "./_sections/Subscribers";
 import VisitorsSection from "./_sections/Visitors";
 import SourcesSection from "./_sections/Sources";
 import SystemSection from "./_sections/System";
+import MembersSection from "./_sections/Members";
+import ForumSection from "./_sections/Forum";
 
-export type SectionKey = "overview" | "visitors" | "sources" | "alerts" | "schedule" | "subscribers" | "system";
+export type SectionKey = "overview" | "visitors" | "sources" | "alerts" | "schedule" | "subscribers" | "members" | "forum" | "system";
 
 export interface SectionProps {
   secret: string;
@@ -42,6 +44,8 @@ const ICON: Record<SectionKey, string> = {
   alerts: "M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0",
   schedule: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M12 6v6l4 2",
   subscribers: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M19 8v6M22 11h-6",
+  members: "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8",
+  forum: "M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 9h8M8 13h5",
   system: "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1",
 };
 
@@ -57,6 +61,8 @@ const NAV: { group: string; items: { key: SectionKey; label: string }[] }[] = [
     { key: "subscribers", label: "Subscribers" },
   ] },
   { group: "Site", items: [
+    { key: "members", label: "Members" },
+    { key: "forum", label: "Forum" },
     { key: "system", label: "System" },
   ] },
 ];
@@ -85,6 +91,7 @@ export default function AdminConsole() {
   const [section, setSection] = useState<SectionKey>("overview");
   const [tab, setTabState] = useState("");
   const [pendingSubs, setPendingSubs] = useState(0);
+  const [forumWork, setForumWork] = useState(0);
 
   const signOut = useCallback((message?: string) => {
     storeSecret("");
@@ -128,6 +135,10 @@ export default function AdminConsole() {
     adminFetch<{ subscribers: { status: string }[] }>(secret, "/api/admin/subscribers")
       .then(d => setPendingSubs(d.subscribers.filter(s => s.status === "pending_approval").length))
       .catch(() => {});
+    // Reports, appeals and approvals waiting in the forum (quietly skipped before migration 0004).
+    adminFetch<{ counts: Record<string, number> }>(secret, "/api/admin/forum")
+      .then(d => setForumWork((d.counts.reports ?? 0) + (d.counts.appeals ?? 0) + (d.counts.pending ?? 0)))
+      .catch(() => setForumWork(0));
   }, [secret, section]);
 
   const go = useCallback((key: SectionKey, nextTab = "") => {
@@ -197,6 +208,7 @@ export default function AdminConsole() {
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICON[item.key]} /></svg>
                         {item.label}
                         {item.key === "subscribers" && pendingSubs > 0 && <span className="adm-count" title="Awaiting approval">{pendingSubs}</span>}
+                        {item.key === "forum" && forumWork > 0 && <span className="adm-count" title="Reports, appeals and approvals waiting">{forumWork}</span>}
                       </button>
                     ))}
                   </nav>
@@ -211,6 +223,8 @@ export default function AdminConsole() {
               {section === "alerts" && <AlertsSection {...props} />}
               {section === "schedule" && <ScheduleSection {...props} />}
               {section === "subscribers" && <SubscribersSection {...props} onChanged={setPendingSubs} />}
+              {section === "members" && <MembersSection {...props} />}
+              {section === "forum" && <ForumSection {...props} />}
               {section === "system" && <SystemSection {...props} />}
             </main>
           </div>

@@ -262,6 +262,13 @@ export const ADMIN_CSS = `
 .adm-chips{display:flex;flex-wrap:wrap;gap:6px}
 .adm-chip{font:inherit;font-size:13.5px;font-weight:560;padding:6px 12px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);cursor:pointer}
 .adm-chip[aria-pressed=true]{background:var(--accent-soft);border-color:#c9d8fd;color:var(--accent-ink)}
+.adm-chip[aria-pressed=mixed]{background:var(--surface);border-style:dashed;border-color:#9db6f5;color:var(--accent-ink)}
+.adm-chip--group{font-weight:640;white-space:nowrap}
+.adm-srcgroups{display:grid}
+.adm-srcgroup{display:grid;grid-template-columns:280px 1fr;gap:8px 14px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.adm-srcgroup:first-child{border-top:0;padding-top:0}
+.adm-srcnote{font-size:12px;margin:4px 0 0 4px}
+@media (max-width:700px){.adm-srcgroup{grid-template-columns:1fr}}
 .adm-seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:7px;overflow:hidden}
 .adm-seg button{font:inherit;font-size:13px;font-weight:560;padding:6px 12px;border:0;background:var(--surface);color:var(--ink-2);cursor:pointer;border-left:1px solid var(--line-strong)}
 .adm-seg button:first-child{border-left:0}

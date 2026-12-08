@@ -92,9 +92,9 @@ export class NtfyNotifier implements Notifier {
     const token  = process.env.NTFY_TOKEN;
     const approved = await listApprovedByChannel("ntfy").catch(() => []);
     const dynamic = approved.filter(s => !!s.ntfyTopic).map(s => ({
-      to: s.ntfyTopic as string, sections: s.sections, sourceGroups: s.sourceGroups, minAlertScore: s.minAlertScore,
+      to: s.ntfyTopic as string, sections: s.sections, sourceGroups: s.sourceGroups, programs: s.programs, minAlertScore: s.minAlertScore,
     }));
-    const recipients = mergeRecipients(topic ? [topic] : [], dynamic, options.defaultMinScore);
+    const recipients = mergeRecipients(topic ? [topic] : [], dynamic, options.defaultMinScore, options.ownerPolicy);
 
     let sent = 0;
     const errors: string[] = [];
@@ -143,8 +143,9 @@ export class NtfyNotifier implements Notifier {
         console.error("[ntfy] Failed after retries:", msg);
         errors.push(msg);
       }
-      if (deliveredKeys.length > 0) deliveries.push({ recipient: recipient.to, alertKeys: deliveredKeys });
       }
+      // Once per recipient (it used to be pushed again after every article).
+      if (deliveredKeys.length > 0) deliveries.push({ recipient: recipient.to, alertKeys: deliveredKeys });
     }
 
     return {

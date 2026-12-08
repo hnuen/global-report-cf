@@ -27,6 +27,8 @@ import { TwilioNotifier }              from "./twilio";
 import { WhatsAppNotifier }            from "./whatsapp";
 import { listApprovedByChannel, type SubscriberChannel } from "../lib/subscribers";
 import { alertStateGet, alertStateSet } from "../lib/alert-state.ts";
+import { mergeRecipients, type OwnerAlertPolicy } from "../lib/alert-categories";
+import { articlesForSubscriber } from "../lib/alert-sources";
 
 // Maps a notifier's `id` to the subscriber channel it can serve dynamic,
 // self-registered recipients for (app/subscribe). Channels not in this map
@@ -117,7 +119,7 @@ export class NotifierManager {
    * Main entry point â€” called by /api/monitor
    * Applies cooldown, limits, and failover strategy.
    */
-  async notify(scored: ScoredArticle[], appUrl = "", defaultMinScore = 65, maxPerRun = 5): Promise<AlertRunSummary> {
+  async notify(scored: ScoredArticle[], appUrl = "", defaultMinScore = 65, maxPerRun = 5, ownerPolicy: OwnerAlertPolicy = {}): Promise<AlertRunSummary> {
     const summary: AlertRunSummary = {
       totalAlerts: scored.length,
       sent: 0,
@@ -150,10 +152,11 @@ export class NotifierManager {
       return summary;
     }
 
+    const ownerRecipient = mergeRecipients(["owner"], [], defaultMinScore, ownerPolicy)[0];
     const articlesForChannel = (channel: Notifier) => {
       if (SUBSCRIBER_CHANNEL_BY_NOTIFIER_ID[channel.id]) return toSend;
-      return toSend
-        .filter(article => article.score >= defaultMinScore)
+      // Owner-only channels (Discord, email-SMS) follow the owner's choices.
+      return articlesForSubscriber(toSend, ownerRecipient)
         .filter(article => now - (cooldowns[`static:${buildAlertKey(article.article)}`] ?? 0) >= cooldownMs)
         .slice(0, maxPerRun);
     };
@@ -161,6 +164,7 @@ export class NotifierManager {
     const notifyOptions = {
       defaultMinScore,
       maxAlertsPerRun: maxPerRun,
+      ownerPolicy,
       shouldSend: (notifierId: string, recipient: string, alertKey: string) =>
         now - (cooldowns[`recipient:${notifierId}:${recipient}:${alertKey}`] ?? 0) >= cooldownMs,
     };

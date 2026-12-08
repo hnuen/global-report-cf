@@ -212,7 +212,10 @@ async function runMonitor(topic?: string, force = false, backfillHours?: number)
   // already delivered an item; otherwise a successful ntfy send suppresses a
   // Telegram subscriber who has not received it.
   const notifyResult = deliveryCandidates.length > 0
-    ? await manager.notify(deliveryCandidates, appUrl, alertSettings.threshold, maxAlertsPerRun)
+    ? await manager.notify(deliveryCandidates, appUrl, alertSettings.threshold, maxAlertsPerRun, {
+        programs: alertSettings.ownerPrograms,
+        sourceGroups: alertSettings.ownerSources,
+      })
     : { sent: 0, skipped: 0, channels: [], results: [], totalAlerts: 0, deliveredAlertKeys: [] };
 
   // 5. Start cooldown only for articles a notification channel actually

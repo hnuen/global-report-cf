@@ -50,8 +50,8 @@ export class WhatsAppNotifier implements Notifier {
     const approved = await listApprovedByChannel("whatsapp").catch(() => []);
     const dynamic = approved
       .filter(s => !!s.phone)
-      .map(s => ({ to: s.phone as string, sections: s.sections, sourceGroups: s.sourceGroups, minAlertScore: s.minAlertScore }));
-    const recipients = mergeRecipients(staticNumbers, dynamic, options.defaultMinScore);
+      .map(s => ({ to: s.phone as string, sections: s.sections, sourceGroups: s.sourceGroups, programs: s.programs, minAlertScore: s.minAlertScore }));
+    const recipients = mergeRecipients(staticNumbers, dynamic, options.defaultMinScore, options.ownerPolicy);
 
     if (recipients.length === 0) {
       return {

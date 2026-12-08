@@ -11,7 +11,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { listAllSubscribers, revokeSubscriber, deleteSubscriber, updateSubscriberAlertPolicy } from "@/src/lib/subscribers";
 import { validateCategoryKeys, categoriesToSections } from "@/src/lib/alert-categories";
-import { validateSourceGroups } from "@/src/lib/alert-sources";
+import { compactSourceSelection, sourceUnitsFor, validateSourceGroups } from "@/src/lib/alert-sources";
+import { compactPrograms } from "@/src/lib/alert-programs";
 
 export const dynamic = "force-dynamic";
 
@@ -64,14 +65,16 @@ export async function DELETE(req: NextRequest) {
 }
 
 /**
- * PATCH — admin overrides which alert categories a subscriber is authorised for.
- * Body: { id, categories: string[] }. At least one valid category required.
+ * PATCH — admin sets a subscriber's alert policy.
+ * Body: { id, categories, sourceGroups?, programs?, minAlertScore }.
+ * At least one valid category required. Empty sourceGroups = government
+ * sources; empty or complete programs = every program.
  */
 export async function PATCH(req: NextRequest) {
   if (!isAuthorised(req)) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  const body = await req.json().catch(() => ({})) as { id?: string; categories?: string[]; sourceGroups?: string[]; minAlertScore?: number };
+  const body = await req.json().catch(() => ({})) as { id?: string; categories?: string[]; sourceGroups?: string[]; programs?: string[]; minAlertScore?: number };
   if (!body.id) {
     return NextResponse.json({ error: "Missing id" }, { status: 400 });
   }
@@ -80,12 +83,14 @@ export async function PATCH(req: NextRequest) {
     return NextResponse.json({ error: "Select at least one category" }, { status: 400 });
   }
   const sections = categoriesToSections(categories);
-  const sourceGroups = validateSourceGroups(body.sourceGroups);
+  const chosenSources = validateSourceGroups(body.sourceGroups);
+  const sourceGroups = chosenSources.length ? compactSourceSelection(sourceUnitsFor(chosenSources, [])) : [];
+  const programs = compactPrograms(body.programs) ?? [];
   const minAlertScore = Number(body.minAlertScore);
   if (!Number.isInteger(minAlertScore) || minAlertScore < 0 || minAlertScore > 100) {
     return NextResponse.json({ error: "Minimum alert score must be a whole number from 0 to 100" }, { status: 400 });
   }
-  const sub = await updateSubscriberAlertPolicy(body.id, { sections, sourceGroups, minAlertScore });
+  const sub = await updateSubscriberAlertPolicy(body.id, { sections, sourceGroups, programs, minAlertScore });
   if (!sub) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }

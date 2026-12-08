@@ -10,6 +10,7 @@ import { createPhoneSubscriber, createTelegramSubscriber, createNtfySubscriber, 
 import { sendApprovalEmail, isApprovalEmailConfigured } from "@/src/lib/approval-email";
 import { checkRateLimit, getClientIp } from "@/src/lib/rate-limit";
 import { validateCategoryKeys, categoriesToSections } from "@/src/lib/alert-categories";
+import { compactPrograms } from "@/src/lib/alert-programs";
 
 export const dynamic = "force-dynamic";
 
@@ -26,6 +27,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json().catch(() => ({})) as {
       channel?: string; phone?: string; name?: string; email?: string; website?: string;
       categories?: string[];
+      programs?: string[];
     };
 
     // Honeypot — same pattern as /api/contact: real users never see/fill
@@ -64,6 +66,8 @@ export async function POST(request: NextRequest) {
       );
     }
     const sections = categoriesToSections(categories);
+    // Programs narrow the Sanctions & Penalties category only; all/none = every program.
+    const programs = categories.includes("sanctions") ? compactPrograms(body.programs) ?? undefined : undefined;
 
     if (!["telegram", "whatsapp", "sms", "ntfy"].includes(channel)) {
       return NextResponse.json({ error: "channel must be telegram, whatsapp, sms, or ntfy" }, { status: 400 });
@@ -77,7 +81,7 @@ export async function POST(request: NextRequest) {
           { status: 503 }
         );
       }
-      const sub = await createTelegramSubscriber(name, email, sections);
+      const sub = await createTelegramSubscriber(name, email, sections, programs);
       const telegramDeepLink = `https://t.me/${botUsername}?start=${sub.telegramLinkCode}`;
       return NextResponse.json({
         ok: true,
@@ -89,7 +93,7 @@ export async function POST(request: NextRequest) {
 
     // ntfy — topic is generated server-side and emailed after approval
     if (channel === "ntfy") {
-      const sub = await createNtfySubscriber(name, email, sections);
+      const sub = await createNtfySubscriber(name, email, sections, programs);
       if (!isApprovalEmailConfigured()) {
         return NextResponse.json({
           ok: true, status: sub.status,
@@ -113,7 +117,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const sub = await createPhoneSubscriber(channel as "whatsapp" | "sms", phone, name, email, sections);
+    const sub = await createPhoneSubscriber(channel as "whatsapp" | "sms", phone, name, email, sections, programs);
 
     if (!isApprovalEmailConfigured()) {
       // Subscriber is still saved as pending_approval — just nobody got

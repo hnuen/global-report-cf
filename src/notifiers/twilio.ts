@@ -42,10 +42,10 @@ export class TwilioNotifier implements Notifier {
     const approved = await listApprovedByChannel("sms").catch(() => []);
     const dynamic = approved
       .filter(s => !!s.phone)
-      .map(s => ({ to: s.phone as string, sections: s.sections, sourceGroups: s.sourceGroups, minAlertScore: s.minAlertScore }));
+      .map(s => ({ to: s.phone as string, sections: s.sections, sourceGroups: s.sourceGroups, programs: s.programs, minAlertScore: s.minAlertScore }));
     // Each recipient carries the sections they subscribed to (env-var numbers
     // get everything). Below, each is sent only articles in their categories.
-    const recipients = mergeRecipients(staticNumbers, dynamic, options.defaultMinScore);
+    const recipients = mergeRecipients(staticNumbers, dynamic, options.defaultMinScore, options.ownerPolicy);
 
     // No point calling Twilio if there's nobody to text — surface that
     // explicitly instead of the ambiguous "No messages delivered".
