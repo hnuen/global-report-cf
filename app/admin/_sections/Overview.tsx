@@ -108,7 +108,7 @@ export default function Overview({ secret, onError, go, tab, setTab }: SectionPr
 
       <Metrics items={[
         { label: "Reading now", value: fmtInt(report?.online), hint: "live visitors" },
-        { label: "Visits today", value: fmtInt(today?.visits), hint: `${fmtInt(today?.uniques)} unique (UTC day)` },
+        { label: "Visits today", value: fmtInt(today?.visits), hint: `${fmtInt(today?.uniques)} unique (New York day)` },
         { label: "Stories live", value: fmtInt(news?.articles?.length), hint: news ? `updated ${timeAgo(news.lastUpdatedIso)}` : undefined,
           tone: ageMin !== null && ageMin > 5 * 60 ? "warn" : undefined },
         { label: "Subscribers", value: fmtInt(approved), hint: pending ? `${pending} awaiting approval` : "none waiting", tone: pending ? "warn" : undefined },
