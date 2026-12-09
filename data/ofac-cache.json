@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:08:19.660Z",
+  "updatedAt": "2026-12-09T21:08:28.027Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261209",
@@ -3221,6 +3221,12 @@
   "unNotices": [],
   "bbcNews": [
     {
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+    },
+    {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3263,7 +3269,14 @@
       "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
     }
   ],
-  "ajNews": [],
+  "ajNews": [
+    {
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline."
+    }
+  ],
   "occNews": [
     {
       "title": "OCC Announces Enforcement Actions for November 2026",
@@ -3389,7 +3402,7 @@
       "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
       "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage."
+      "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
     },
     {
       "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
@@ -3398,16 +3411,16 @@
       "description": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
-    },
-    {
       "title": "Elephant grave offers rare glimpse into life of early humans",
       "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
     },
     {
       "title": "TikTok first company to be fined under Australia's social media ban",
@@ -3500,12 +3513,6 @@
       "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
     },
     {
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
-    },
-    {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
       "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3560,28 +3567,40 @@
       "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+    },
+    {
       "title": "Businesses told to patch systems over vulnerability in Microsoft software",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
     },
     {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "Other personal information including names and dates of birth have been compromised in the incident."
+      "description": "Other personal information including names and dates of birth was compromised in the incident."
     },
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+      "description": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
     },
     {
       "title": "A resurgence for the soap that grows on trees",
       "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -3696,12 +3715,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
-    },
-    {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
     },
     {
       "title": "Why people see totally different social media comments",
@@ -3824,6 +3837,12 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+    },
+    {
       "title": "How could you get a £10 Christmas bonus?",
       "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3836,10 +3855,40 @@
       "description": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
     },
     {
-      "title": "What does Bezos investment mean for Liverpool?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool."
+      "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+      "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro's abduction via Polymarket."
+    },
+    {
+      "title": "Nipah virus outbreak kills five people in southern India",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering."
+    },
+    {
+      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today."
+    },
+    {
+      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'."
+    },
+    {
+      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry."
+    },
+    {
+      "title": "US Federal Reserve raises interest rates in final meeting of the year",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "The decision comes amid growing rhetorical pressure from the White House to cut rates."
     },
     {
       "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
@@ -3948,48 +3997,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
       "date": "December 9, 2026",
       "description": "Denmark midfielder Christian Eriksen announces his retirement from professional football."
-    },
-    {
-      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts."
-    },
-    {
-      "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer."
-    },
-    {
-      "title": "Massive fire torches 21 warehouses in Indonesia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Indonesian firefighters deployed a robot to battle a massive blaze as warehouse walls threatened to collapse."
-    },
-    {
-      "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Singapore-based Megaspeed refutes claims linking Shao to its operations, reserving its rights for legal action against him."
-    },
-    {
-      "title": "Filipina tennis star draws crowds on return home",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/filipina-tennis-star-draws-crowds-on-return-home?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "World No. 15 player Alexandra Eala drew one of the biggest crowds in tennis history on her return to the Philippines."
-    },
-    {
-      "title": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Former world champions Fury and Joshua meet in a blockbuster heavyweight bout in Cardiff, Wales. Here's what to know."
-    },
-    {
-      "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Israel’s parliament has passed a bill that reverses a key measure introduced by Prime Minister Benjamin Netanyahu."
     }
   ]
 }
