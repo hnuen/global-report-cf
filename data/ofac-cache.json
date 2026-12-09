@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:08:19.825Z",
+  "updatedAt": "2026-12-09T19:08:19.660Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261209",
@@ -3263,26 +3263,7 @@
       "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
     }
   ],
-  "ajNews": [
-    {
-      "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-      "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Security minister warns states 'increasingly willing' to wield cyberattacks outside conflict."
-    },
-    {
-      "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Iran’s Revolutionary Guards spokesperson says Tehran will maintain control of the Strait of Hormuz ‘forever’."
-    },
-    {
-      "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Iran shuts offices for the day as soaring flu infections and winter fuel disruptions test the strained economy."
-    }
-  ],
+  "ajNews": [],
   "occNews": [
     {
       "title": "OCC Announces Enforcement Actions for November 2026",
@@ -3292,6 +3273,20 @@
     }
   ],
   "economicsNews": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "December 9, 2026",
+      "description": "Federal Reserve issues FOMC statement",
+      "category": "Monetary Policy"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "date": "December 9, 2026",
+      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "category": "Monetary Policy"
+    },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -3318,13 +3313,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "date": "October 28, 2026",
       "description": "Federal Reserve issues FOMC statement",
-      "category": "Monetary Policy"
-    },
-    {
-      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-      "date": "October 13, 2026",
-      "description": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
       "category": "Monetary Policy"
     }
   ],
@@ -3396,6 +3384,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+    },
+    {
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage."
     },
     {
       "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
@@ -3512,12 +3506,6 @@
       "description": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
     },
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-    },
-    {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
       "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3572,10 +3560,28 @@
       "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+    },
+    {
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "Other personal information including names and dates of birth have been compromised in the incident."
+    },
+    {
       "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+    },
+    {
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -3594,12 +3600,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas."
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
     },
     {
       "title": "Ferrari boss says controversial EV was launched in wrong colour",
@@ -3702,24 +3702,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 7, 2026",
       "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
-    },
-    {
-      "title": "Are you already spending too much? Here's how to stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
-    },
-    {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-    },
-    {
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
     },
     {
       "title": "Why people see totally different social media comments",
@@ -3860,6 +3842,84 @@
       "description": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool."
     },
     {
+      "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown."
+    },
+    {
+      "title": "Why has the far-right won power in Germany?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "AfD to govern eastern state after voters reject centrist parties."
+    },
+    {
+      "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide."
+    },
+    {
+      "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country."
+    },
+    {
+      "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Activist Amani Al-Khatahtbeh is suing Elon Musk’s xAI and X Corp after Grok generated deepfakes of her without hijab."
+    },
+    {
+      "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+      "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape."
+    },
+    {
+      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area."
+    },
+    {
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis."
+    },
+    {
+      "title": "Child among three killed in Israeli attacks on Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged."
+    },
+    {
+      "title": "Civilians wounded in strikes on eastern DRC",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday."
+    },
+    {
+      "title": "The 1980s in the Arab World: Politics, Economy and Society",
+      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "A pivotal decade in the Arab world: war, new Islamic movements and social change."
+    },
+    {
+      "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines."
+    },
+    {
+      "title": "UN rights chief renews call for tighter AI regulation",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+      "date": "December 9, 2026",
+      "description": "The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence."
+    },
+    {
       "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
       "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
       "date": "December 9, 2026",
@@ -3930,66 +3990,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
       "date": "December 9, 2026",
       "description": "Israel’s parliament has passed a bill that reverses a key measure introduced by Prime Minister Benjamin Netanyahu."
-    },
-    {
-      "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
-      "url": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Olimpio Guajajara leads Indigenous fighters against illegal loggers in Brazil's Amazon. Al Jazeera follows them."
-    },
-    {
-      "title": "Denmark’s Eriksen, who collapsed on the pitch twice, retires from football",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Christian Eriksen quits months after collapsing for the second time in five years, saying it is 'time to move on'."
-    },
-    {
-      "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Analysts warn that protectionism alone cannot restore Europe's competitiveness."
-    },
-    {
-      "title": "Hezbollah supporters block roads in latest protest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon’s government continues."
-    },
-    {
-      "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "New Delhi and Dhaka are locked in a new confrontation, this time about alleged drone incursion in Bangladesh."
-    },
-    {
-      "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
-      "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Toxic air costs over a fifth of GDP and stunts children’s lung growth, warn Bosnia’s Human Rights Ombudsman and UNDP."
-    },
-    {
-      "title": "Man City were denied late penalty against Arsenal: Premier League panel",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Premier League panel rules by 5-0 vote that the referee made a clear and obvious error after Gyokeres handled the ball."
-    },
-    {
-      "title": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
-      "url": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Amal's leader Nabih Berri has a 'foot in two camps' between the Lebanese government and Hezbollah alliance."
-    },
-    {
-      "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-      "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "A timeline of events leading up to present-day protests across Lebanon."
-    },
-    {
-      "title": "Cummins booed as Australia score 294-6 in first Test against New Zealand",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/cummins-booed-as-australia-score-294-6-in-first-test-against-new-zealand?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Pat Cummins was booed as Jack Clayton scored an unbeaten century in the first Test against New Zealand at Perth."
     }
   ]
 }
