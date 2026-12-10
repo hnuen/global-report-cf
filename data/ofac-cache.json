@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:08:28.745Z",
+  "updatedAt": "2026-12-10T17:08:36.104Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261210",
@@ -1300,7 +1300,8 @@
           "date": "August 24, 2026",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/7961/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": false
         },
         {
           "number": "G",
@@ -1308,7 +1309,8 @@
           "date": "August 24, 2026",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/7966/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": false
         },
         {
           "number": "J-1",
@@ -1316,7 +1318,8 @@
           "date": "July 29, 2016",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/7971/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "L",
@@ -1324,15 +1327,17 @@
           "date": "October 8, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48626/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "8A",
-          "title": "Iran General License 8A",
+          "title": "Authorizing Certain Humanitarian Trade Transactions Involving the Central Bank of Iran or the National Iranian Oil Company",
           "date": "February 27, 2020",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/48841/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "Q",
@@ -1340,7 +1345,8 @@
           "date": "May 20, 2025",
           "expires": "",
           "url": "https://ofac.treasury.gov/media/934291/download?inline",
-          "datePdf": true
+          "datePdf": true,
+          "dateConfident": true
         },
         {
           "number": "T",
@@ -3210,6 +3216,12 @@
   ],
   "bbcNews": [
     {
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
+    },
+    {
       "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
       "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 10, 2026",
@@ -3248,6 +3260,30 @@
   ],
   "ajNews": [
     {
+      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+      "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages."
+    },
+    {
+      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes."
+    },
+    {
+      "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "A Russian air attack on a shopping centre in the northern Ukrainian city of Chernihiv has killed at least one person."
+    },
+    {
+      "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Qatar expects a $5.4bn budget deficit in 2027 due to conflicts in the Middle East and the Strait of Hormuz blockade."
+    },
+    {
       "title": "What’s behind growing US-Ukraine tensions?",
       "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
       "date": "December 10, 2026",
@@ -3258,24 +3294,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
       "date": "December 10, 2026",
       "description": "Minister of finance says the past year has been the hardest period for public finances in decades."
-    },
-    {
-      "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift."
-    },
-    {
-      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees."
-    },
-    {
-      "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Kush Patel reportedly met with the head of FSB in the first visit by an FBI director to Russia since 2013."
     }
   ],
   "occNews": [
@@ -3514,12 +3532,6 @@
       "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
     },
     {
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
-    },
-    {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
       "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3542,6 +3554,12 @@
       "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 8, 2026",
       "description": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
+    },
+    {
+      "title": "How much crime is there on the New York City subway?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system."
     },
     {
       "title": "Why this super El Niño is raising new questions about our changing climate",
@@ -3568,10 +3586,10 @@
       "description": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo."
     },
     {
-      "title": "Militarised and fractured: 20 years of Mexico's drug war",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 10, 2026",
-      "description": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue."
+      "description": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
     },
     {
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
@@ -3586,19 +3604,13 @@
       "description": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation."
     },
     {
-      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
-    },
-    {
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 10, 2026",
       "description": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
     },
     {
-      "title": "Fake £21 foundation left a burning rash minutes after applying it. Here's how to avoid fakes",
+      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
       "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 10, 2026",
       "description": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes."
@@ -3850,6 +3862,12 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
+      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim."
+    },
+    {
       "title": "What Jensen Huang's $1 Nvidia salary actually means",
       "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 10, 2026",
@@ -3868,13 +3886,43 @@
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
     },
     {
-      "title": "Trump given NBA championship ring",
-      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
+      "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure."
     },
     {
-      "title": "EU delays budget talks to January as Spain unable to negotiate",
+      "title": "Trump says US will extend trade truce with China",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Key China-US trade agreement was set to expire January 10."
+    },
+    {
+      "title": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Former UN human rights chief and International Criminal Court judge Navi Pillay receives the 2026 Nobel Peace Prize."
+    },
+    {
+      "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+      "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban."
+    },
+    {
+      "title": "How Assad weaponised sport",
+      "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Two years since Assad’s fall: how the regime weaponised sport over more than half a century of rule."
+    },
+    {
+      "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates."
+    },
+    {
+      "title": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
       "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
       "date": "December 10, 2026",
       "description": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18."
@@ -3913,7 +3961,7 @@
       "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
       "date": "December 10, 2026",
-      "description": "Hezbollah supporters take to streets of capital in what they labelled an 'existential' fight against the government."
+      "description": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities."
     },
     {
       "title": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
@@ -3950,48 +3998,6 @@
       "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss",
       "date": "December 10, 2026",
       "description": "US President Donald Trump could remain the first and only recipient of the prize as FIFA mulls its future."
-    },
-    {
-      "title": "Lebanon must shape political settlements, not wait for them",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/lebanon-must-shape-political-settlements-not-wait-for-them?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "A four-point initiative can help Lebanon reclaim political agency, secure national consensus and protect sovereignty."
-    },
-    {
-      "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history."
-    },
-    {
-      "title": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Ex-general Gadi Eisenkot seeks vote of confidence to form a minority government, more than six weeks after elections."
-    },
-    {
-      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment."
-    },
-    {
-      "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-      "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians."
-    },
-    {
-      "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Meet the rival hawks, returning Haredi ministers and controversial picks in Gadi Eisenkot’s potential Israeli cabinet."
-    },
-    {
-      "title": "Lebanon postpones cabinet meeting after Hezbollah protests block access",
-      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-      "date": "December 10, 2026",
-      "description": "Protesters block roads and surround Beirut's Grand Serail on the 10th day of unrest over a Hezbollah-linked case."
     }
   ]
 }
