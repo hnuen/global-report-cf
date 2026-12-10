@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:08:20.829Z",
+  "updatedAt": "2026-12-10T13:08:16.018Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261209",
@@ -3218,19 +3218,26 @@
       "description": "The Commission welcomes the Council's adoption of the 20th Russia sanctions package, that puts further pressure on Russia to engage in negotiations and do so on terms acceptable for Ukraine."
     }
   ],
-  "unNotices": [],
+  "unNotices": [
+    {
+      "title": "Stressing Need for Israeli Accountability in Middle East, Civil Society Highlights Importance of Palestinian Rights, Two-State Solution in Region",
+      "url": "https://press.un.org/en/2026/gapal1499.doc.htm",
+      "date": "December 9, 2026",
+      "description": "Civil society activists today urged Member States to use legal tools already at hand — from global court rulings to Security Council resolutions and sanctions — to advance the rights of the Palestinian people and move towards a two-State solution."
+    }
+  ],
   "bbcNews": [
+    {
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours."
+    },
     {
       "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
       "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
-    },
-    {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
     },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -3239,22 +3246,10 @@
       "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
     },
     {
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030."
-    },
-    {
-      "title": "North Koreans told to use app to donate for warships",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
-    },
-    {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
     },
     {
       "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
@@ -3265,16 +3260,52 @@
     {
       "title": "UK government drops JCB from event after claims it sold diggers to Russia",
       "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
+      "date": "December 10, 2026",
       "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
     }
   ],
   "ajNews": [
     {
-      "title": "US House passes stopgap funding bill as government shutdown looms",
-      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline."
+      "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift."
+    },
+    {
+      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees."
+    },
+    {
+      "title": "US confirms FBI’s Patel made unannounced trip to Russia",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Kush Patel reportedly met with the head of FSB in the first visit by an FBI director to Russia since 2013."
+    },
+    {
+      "title": "EU states agree deal to fast-track military movement across Europe",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "The move to speed up military responses comes amid growing concern over Russian threats to the European continent."
+    },
+    {
+      "title": "Russia strikes another mall in Ukraine",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Russia strikes another mall in Ukraine"
+    },
+    {
+      "title": "North Korea spends second day launching ballistic missiles",
+      "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Pyongyang continues weapons testing for second straight day with launches towards the East Sea/Sea of Japan."
+    },
+    {
+      "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state."
     }
   ],
   "occNews": [
@@ -3331,6 +3362,12 @@
   ],
   "bisNews": [
     {
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "date": "December 10, 2026",
+      "description": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a result of these changes, items designated EAR99 (i.e., not listed on the Commerce Control List) will not require a license for export or reexport to Syria (unless they are controlled for another reason, such as a restricted end user or end use); arms embargo-related restrictions will be removed; and a greater number of license exceptions or portions of license exceptions will now be available for Syria. This final rule builds on the September 2, 2025 final rule, \"Relaxing Export Controls for Syria,\" that made changes to the Syria export control measures under the EAR, following Executive Order (E.O.) 14312 of June 30, 2025, in which the President waived certain restrictions on Syria. It also follows several related actions taken by the Department of State, including issuing a waiver of certain arms-related statutory restrictions on August 24, 2026, rescinding Syria's designation as a state sponsor of terrorism on August 24, 2026, and removing Syria from the list of countries subject to a policy of denial for the export of defense articles and defense services effective October 1, 2026."
+    },
+    {
       "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
       "date": "December 7, 2026",
@@ -3383,20 +3420,74 @@
       "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19020/pjsc-aeroflot-1-arbat-st-119019-moscow-russia-order-renewing-temporary-denial-of-export-privileges",
       "date": "September 17, 2026",
       "description": ""
-    },
-    {
-      "title": "UTair Aviation JSC, Khanty-Mansiysk Airport, Tyumen Region, Russia 628012; Order Renewing Temporary Denial of Export Privileges",
-      "url": "https://www.federalregister.gov/documents/2026/09/17/2026-19019/utair-aviation-jsc-khanty-mansiysk-airport-tyumen-region-russia-628012-order-renewing-temporary",
-      "date": "September 17, 2026",
-      "description": ""
     }
   ],
   "regionsNews": [
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+    },
+    {
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
+    },
+    {
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
+    },
+    {
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital."
+    },
+    {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The airport is now warning passengers to be on alert for scam calls or emails."
+    },
+    {
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+    },
+    {
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations."
+    },
+    {
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
+    },
+    {
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
+    },
+    {
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Ecuador's government launched a long-running security operation against gangs after murder rates soared."
     },
     {
       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -3405,22 +3496,28 @@
       "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
     },
     {
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\"."
     },
     {
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state."
     },
     {
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa"
+    },
+    {
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
+      "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been."
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -3429,10 +3526,10 @@
       "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
       "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+      "date": "December 10, 2026",
+      "description": "More children reported using eight out of ten platforms than they did before the ban came into effect."
     },
     {
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -3453,70 +3550,16 @@
       "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
-    },
-    {
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring."
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
-      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
     },
     {
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru."
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-    },
-    {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Officials are examining historic records and consulting traditional leaders to identify the remains."
-    },
-    {
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80."
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "The court found the Kenyan government in breach of public participation and data protection rules."
-    },
-    {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
-    },
-    {
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
     },
     {
       "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
@@ -3543,34 +3586,70 @@
       "description": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
     },
     {
-      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them."
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?"
     },
     {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions."
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up."
     },
     {
-      "title": "Israel is on the verge of a new government. What next?",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government."
     },
     {
-      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-      "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer."
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo."
     },
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue."
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations."
+    },
+    {
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation."
+    },
+    {
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
+    },
+    {
+      "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes."
+    },
+    {
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
     },
     {
       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -3585,6 +3664,24 @@
       "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
     },
     {
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+    },
+    {
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate."
+    },
+    {
       "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3597,28 +3694,10 @@
       "description": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
     },
     {
-      "title": "A resurgence for the soap that grows on trees",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
-    },
-    {
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
-    },
-    {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
-    },
-    {
-      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate."
     },
     {
       "title": "Are you one of the millions who will get a £10 Christmas bonus?",
@@ -3687,40 +3766,10 @@
       "description": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
     },
     {
-      "title": "Social media to be banned for under-16s from May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
-    },
-    {
-      "title": "More than 10,000 homes built on flood-risk land this year",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds."
-    },
-    {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "A combination of the two companies would have marked one of the largest mergers in history."
-    },
-    {
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 8, 2026",
-      "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
-    },
-    {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict."
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 7, 2026",
-      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 9, 2026",
+      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
     },
     {
       "title": "Why people see totally different social media comments",
@@ -3783,6 +3832,12 @@
       "description": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?"
     },
     {
+      "title": "Can you trim your Christmas food bill?",
+      "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune."
+    },
+    {
       "title": "Third of adults struggle financially, survey says",
       "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
@@ -3795,7 +3850,7 @@
       "description": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs."
     },
     {
-      "title": "How could you get a £10 Christmas bonus?",
+      "title": "Are you eligible for a £10 Christmas bonus?",
       "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
@@ -3805,12 +3860,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "With oil prices high, resident and businesses are having to find new ways to save money."
-    },
-    {
-      "title": "Could climate change push up sugar prices?",
-      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "Slough sugar factory warns climate change could drive up prices."
     },
     {
       "title": "My hometown shows that high streets have to change or die",
@@ -3843,13 +3892,19 @@
       "description": "Many younger people do not believe the state pension will exist when they are older"
     },
     {
+      "title": "What Jensen Huang's $1 Nvidia salary actually means",
+      "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 10, 2026",
+      "description": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028."
+    },
+    {
       "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
       "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
     },
     {
-      "title": "How could you get a £10 Christmas bonus?",
+      "title": "Are you eligible for a £10 Christmas bonus?",
       "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
@@ -3861,148 +3916,112 @@
       "description": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
     },
     {
-      "title": "France’s last two captive orcas are stuck at an abandoned marine park",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Wikie and Keijo, France's last captive orcas, remain in an abandoned marine park with ageing pools."
+      "title": "South Korea parliament votes to impeach Supreme Court chief justice",
+      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history."
     },
     {
-      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal"
+      "title": "Israel live: Eisenkot faces Knesset vote to form new government",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Ex-general Gadi Eisenkot seeks vote of confidence to form a minority government, more than six weeks after elections."
     },
     {
-      "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-      "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro's abduction via Polymarket."
+      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment."
     },
     {
-      "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering."
+      "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians."
     },
     {
-      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today."
+      "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Meet the rival hawks, returning Haredi ministers and controversial picks in Gadi Eisenkot’s potential Israeli cabinet."
     },
     {
-      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'."
+      "title": "Hezbollah calls day of protest against Lebanon’s government",
+      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "The demonstrations are timed to coincide with a cabinet meeting that Hezbollah ministers are boycotting."
     },
     {
-      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry."
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives."
     },
     {
-      "title": "US Federal Reserve raises interest rates in final meeting of the year",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "The decision comes amid growing rhetorical pressure from the White House to cut rates."
+      "title": "UK social media ban: child protection or surveillance?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "UK social media ban: child protection or surveillance?"
     },
     {
-      "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown."
+      "title": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Singers behind viral hit ‘Alfaaz’ talk to Al Jazeera about its popularity across India and Pakistan."
     },
     {
-      "title": "Why has the far-right won power in Germany?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "AfD to govern eastern state after voters reject centrist parties."
+      "title": "What you need to know about the Women’s World Cup draw in Brazil",
+      "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Which teams can be drawn together? When is the draw? Who are the favourites to win the World Cup? Al Jazeera explains."
     },
     {
-      "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide."
+      "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Eisenkot's coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office."
     },
     {
-      "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country."
+      "title": "Global temperatures exceed 2 degrees for first time on record",
+      "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Experts warn this marks a 'stark preview' of where the climate is heading, after warmest November on record."
     },
     {
-      "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Activist Amani Al-Khatahtbeh is suing Elon Musk’s xAI and X Corp after Grok generated deepfakes of her without hijab."
+      "title": "Women footballers want better tournament pay, conditions: FIFPRO",
+      "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments."
     },
     {
-      "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
-      "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape."
+      "title": "Eisenkot’s minority government set for confidence vote",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "Eisenkot’s minority government set for confidence vote"
     },
     {
-      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area."
+      "title": "Storms claim more victims as they batter Gaza’s displaced population",
+      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "At least 15 people have died as a result of the winds and rain lashing the enclave."
     },
     {
-      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis."
+      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power."
     },
     {
-      "title": "Child among three killed in Israeli attacks on Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged."
+      "title": "When Israeli raids in occupied West Bank homes kill",
+      "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes."
     },
     {
-      "title": "Civilians wounded in strikes on eastern DRC",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday."
-    },
-    {
-      "title": "The 1980s in the Arab World: Politics, Economy and Society",
-      "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "A pivotal decade in the Arab world: war, new Islamic movements and social change."
-    },
-    {
-      "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines."
-    },
-    {
-      "title": "UN rights chief renews call for tighter AI regulation",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence."
-    },
-    {
-      "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
-      "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory."
-    },
-    {
-      "title": "Qatar sculpture sets Guinness World Record with 21,689 participants",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "Qatar sculpture sets Guinness World Record with 21,689 participants"
-    },
-    {
-      "title": "Does the world still need OPEC?",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-      "date": "December 9, 2026",
-      "description": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets."
+      "title": "Cyberattacks against Australia’s retailers expand",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
+      "date": "December 10, 2026",
+      "description": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks."
     }
   ]
 }
