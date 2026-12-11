@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:08:19.071Z",
+  "updatedAt": "2026-12-11T22:08:22.721Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261210",
@@ -3216,7 +3216,7 @@
   ],
   "bbcNews": [
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
       "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
@@ -3232,15 +3232,21 @@
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
       "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-    },
-    {
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
     }
   ],
   "ajNews": [
+    {
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+      "date": "December 11, 2026",
+      "description": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays."
+    },
+    {
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "date": "December 11, 2026",
+      "description": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people."
+    },
     {
       "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
       "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
@@ -3494,6 +3500,18 @@
       "description": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
     },
     {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 11, 2026",
+      "description": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information."
+    },
+    {
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 11, 2026",
+      "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+    },
+    {
       "title": "UK economy stalls in October but overall growth robust",
       "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
@@ -3506,12 +3524,6 @@
       "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing."
     },
     {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 11, 2026",
-      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-    },
-    {
       "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
       "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
@@ -3522,6 +3534,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
       "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 11, 2026",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
     },
     {
       "title": "NHS contract with Palantir to cost three times original estimate",
@@ -3636,12 +3654,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 9, 2026",
       "description": "Other personal information including names and dates of birth was compromised in the incident."
-    },
-    {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 9, 2026",
-      "description": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
     },
     {
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
@@ -3806,6 +3818,18 @@
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
     },
     {
+      "title": "Police swarm scene of Milwaukee mosque shooting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
+      "date": "December 11, 2026",
+      "description": "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin."
+    },
+    {
+      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+      "date": "December 11, 2026",
+      "description": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister."
+    },
+    {
       "title": "Why India’s Modi visit to Canada is dividing the diaspora",
       "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
       "date": "December 11, 2026",
@@ -3821,7 +3845,7 @@
       "title": "Police responding to shooting at Milwaukee Islamic centre in US",
       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
       "date": "December 11, 2026",
-      "description": "This is a breaking news story."
+      "description": "The Associated Press reports two dead in attack at Islamic Dawah Center in Wisconsin."
     },
     {
       "title": "Can Gadi Eisenkot deliver political change in Israel?",
@@ -3918,30 +3942,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss",
       "date": "December 11, 2026",
       "description": "Pope Leo XIV met George and Amal Clooney, Susan Sarandon, Herbie Hancock, and other stars ahead of a Vatican concert."
-    },
-    {
-      "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-      "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
-      "date": "December 11, 2026",
-      "description": "The ruling reinforces free-speech protections for retired US military personnel who criticise government policy."
-    },
-    {
-      "title": "UK watchdog opens probe into BDO audits of Manchester City",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
-      "date": "December 11, 2026",
-      "description": "BDO LLP's ‌audits of Man ​City and four individual accountants investigated by UK's ⁠Financial Reporting Council."
-    },
-    {
-      "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
-      "date": "December 11, 2026",
-      "description": "British media reports alleged police were called to London venue where Cole Palmer and Morgan Rogers were in attendance."
-    },
-    {
-      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-      "date": "December 11, 2026",
-      "description": "Rights group says Ethiopian army's shelling of Alamata and Maichew killed and wounded at least 62 civilians."
     }
   ]
 }
