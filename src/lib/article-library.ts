@@ -1,3 +1,4 @@
+import { articleTime, canonicalUrl } from "./top-stories.ts";
 /**
  * Article Library
  *
@@ -143,7 +144,7 @@ export async function saveArticlesToLibrary(newArticles: Article[]): Promise<voi
   // Accept real-brief OR government-source articles (gov sources are always authoritative)
   const GOV_SOURCES = ["OFAC","FinCEN","BIS","OCC","Federal Reserve","OFSI","EU Council","EU Commission","U.S. Treasury","Federal Register","UN Security"];
   const candidates = newArticles.filter(a =>
-    hasRealBrief(a) || GOV_SOURCES.some(s => (a.source ?? "").includes(s))
+    a.publishedAt || hasRealBrief(a) || GOV_SOURCES.some(s => (a.source ?? "").includes(s))
   );
   if (candidates.length === 0) return;
 
@@ -178,14 +179,14 @@ export async function saveArticlesToLibrary(newArticles: Article[]): Promise<voi
     const newForSec = candidatesBySection.get(sec) ?? [];
     const existing  = existingBySec.get(sec) ?? [];
     const map = new Map<string, Article>();
-    for (const a of existing) map.set(headlineKey(a.headline), a);
+    for (const a of existing) map.set(canonicalUrl(a.sourceUrl) || headlineKey(a.headline), a);
     for (const a of newForSec) {
-      const k = headlineKey(a.headline);
+      const k = canonicalUrl(a.sourceUrl) || headlineKey(a.headline);
       const prev = map.get(k);
-      if (!prev || (a.body[0] || "").length > (prev.body[0] || "").length) map.set(k, a);
+      if (!prev || (!a.aiGenerated && (prev.aiGenerated || a.publishedAt)) || (!prev.publishedAt && !a.aiGenerated && (a.body[0] || "").length > (prev.body[0] || "").length)) map.set(k, a);
     }
     const merged = [...map.values()]
-      .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+      .sort((a, b) => articleTime(b) - articleTime(a))
       .slice(0, HOT_ARTICLES_PER_SECTION);
     toSave.push({ key: hotSectionKey(sec), value: JSON.stringify(merged) });
     console.log(`[article-library] Section "${sec}": ${merged.length} articles to save`);

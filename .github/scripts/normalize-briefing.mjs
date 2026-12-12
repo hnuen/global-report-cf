@@ -38,8 +38,9 @@ export function normalizeBriefingPayload(input) {
       source: cleanString(raw.source, 300),
       sourceUrl: parsedUrl.href,
     };
+    if (typeof raw.publishedAt === "string" && Number.isFinite(Date.parse(raw.publishedAt))) article.publishedAt = new Date(raw.publishedAt).toISOString();
     if (typeof raw.aiGenerated === "boolean") article.aiGenerated = raw.aiGenerated;
-    if (raw.discoveryMethod === "direct" || raw.discoveryMethod === "ai") article.discoveryMethod = raw.discoveryMethod;
+    if (raw.discoveryMethod === "direct" || raw.discoveryMethod === "ai" || raw.discoveryMethod === "aggregator") article.discoveryMethod = raw.discoveryMethod;
     articles.push(article);
   }
   const lastUpdated = cleanString(source.lastUpdated, 300, new Date().toISOString()) || new Date().toISOString();

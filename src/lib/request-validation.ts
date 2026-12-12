@@ -18,7 +18,7 @@ export function validateBriefingPayload(value: unknown): (Briefing & { merge?: b
   if (body.lastUpdatedIso !== undefined && (typeof body.lastUpdatedIso !== "string" || body.lastUpdatedIso.length > 40 || Number.isNaN(Date.parse(body.lastUpdatedIso)))) return null;
   if (body.merge !== undefined && typeof body.merge !== "boolean") return null;
   if (!Array.isArray(body.articles) || body.articles.length < 1 || body.articles.length > 1500) return null;
-  const articleKeys = new Set(["id", "section", "category", "region", "impact", "date", "headline", "body", "source", "sourceUrl", "aiGenerated", "discoveryMethod"]);
+  const articleKeys = new Set(["id", "section", "category", "region", "impact", "date", "headline", "body", "source", "sourceUrl", "publishedAt", "aiGenerated", "discoveryMethod"]);
   for (const raw of body.articles) {
     if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
     const article = raw as Record<string, unknown>;
@@ -34,8 +34,9 @@ export function validateBriefingPayload(value: unknown): (Briefing & { merge?: b
     if (article.sourceUrl !== "#") {
       try { if (new URL(article.sourceUrl).protocol !== "https:") return null; } catch { return null; }
     }
+    if (article.publishedAt !== undefined && (typeof article.publishedAt !== "string" || article.publishedAt.length > 40 || !Number.isFinite(Date.parse(article.publishedAt)))) return null;
     if (article.aiGenerated !== undefined && typeof article.aiGenerated !== "boolean") return null;
-    if (article.discoveryMethod !== undefined && article.discoveryMethod !== "direct" && article.discoveryMethod !== "ai") return null;
+    if (article.discoveryMethod !== undefined && article.discoveryMethod !== "direct" && article.discoveryMethod !== "ai" && article.discoveryMethod !== "aggregator") return null;
     if (!hasUsableArticleText(article as Pick<Article, "headline" | "body">)) return null;
   }
   if (!body.sidebar || typeof body.sidebar !== "object" || Array.isArray(body.sidebar)) return null;

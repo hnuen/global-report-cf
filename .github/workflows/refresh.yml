@@ -68,6 +68,7 @@ jobs:
         # GITHUB_TOKEN commits scraped OFAC data to data/ofac-cache.json so the CF app
         # can read it via raw.githubusercontent.com (ofac.treasury.gov blocks CF IPs).
         env:
+          NEWS_API_KEY: ${{ secrets.NEWS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           APP_URL: ${{ secrets.APP_URL }}
           SAVE_BRIEFING_SECRET: ${{ secrets.CRON_SECRET }}

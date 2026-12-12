@@ -347,7 +347,7 @@ test("the Gemini refresh avoids duplicate Cloudflare source work and bounds fina
   const script = readFileSync(new URL("../.github/scripts/refresh-briefing.mjs", import.meta.url), "utf8");
 
   assert.equal(workflow.includes("Fetch official sources"), false);
-  assert.ok(script.includes("regionsNews.slice(0, 20)"));
+  assert.ok(script.includes("publicArticles(publicNews.items)"));
   assert.ok(script.includes("const delays = [0, 5000, 15000, 30000]"));
 });
 

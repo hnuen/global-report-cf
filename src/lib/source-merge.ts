@@ -21,7 +21,7 @@ function articleIdentity(article: Article): string {
 /** Direct records are canonical; AI discoveries may only fill gaps. */
 export function mergeDirectWithAiSupplement(directBriefing: Briefing, aiBriefing: Briefing): Briefing {
   const direct = directBriefing.articles.map(article => ({
-    ...article, aiGenerated: false, discoveryMethod: "direct" as const,
+    ...article, aiGenerated: !!article.aiGenerated || article.discoveryMethod === "ai", discoveryMethod: article.discoveryMethod ?? (article.aiGenerated ? "ai" as const : "direct" as const),
   }));
   const seen = new Set(direct.map(articleIdentity));
   let nextId = direct.reduce((max, article) => Math.max(max, article.id), 0) + 1;
