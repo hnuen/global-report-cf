@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:08:21.668Z",
+  "updatedAt": "2026-12-12T17:08:13.888Z",
   "recentActions": [
     {
       "url": "https://ofac.treasury.gov/recent-actions/20261210",
@@ -3228,12 +3228,6 @@
       "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
     },
     {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
-    },
-    {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
@@ -3241,6 +3235,12 @@
     }
   ],
   "ajNews": [
+    {
+      "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Malaysia has sent 1,450 Myanmar nationals back to a country where they risk persecution and forced military conscription"
+    },
     {
       "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
       "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
@@ -3362,10 +3362,10 @@
       "description": "A number of people are dead and hundreds injured, local officials say."
     },
     {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 12, 2026",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      "description": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said."
     },
     {
       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -3374,10 +3374,10 @@
       "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
     },
     {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 12, 2026",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
     },
     {
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
@@ -3390,6 +3390,18 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 12, 2026",
       "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 12, 2026",
+      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "December 12, 2026",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -3434,34 +3446,10 @@
       "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
     },
     {
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
-    },
-    {
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss",
       "date": "December 11, 2026",
       "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-    },
-    {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 11, 2026",
-      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
-    },
-    {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
-    },
-    {
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "December 10, 2026",
-      "description": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport."
     },
     {
       "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
@@ -3854,6 +3842,66 @@
       "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
     },
     {
+      "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence."
+    },
+    {
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'."
+    },
+    {
+      "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates."
+    },
+    {
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch."
+    },
+    {
+      "title": "Serbia factory blast: What we know about the disaster and its implications",
+      "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility."
+    },
+    {
+      "title": "US lawmakers give Trump greater control over copyright office",
+      "url": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "A provision added to a funding bill could allow the US president to reshape copyright policy in favour of AI companies."
+    },
+    {
+      "title": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt"
+    },
+    {
+      "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Rising tensions between Hezbollah and the Lebanese government have sparked protests across Lebanon."
+    },
+    {
+      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed."
+    },
+    {
+      "title": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
+      "date": "December 12, 2026",
+      "description": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’"
+    },
+    {
       "title": "BBC funding row: Can traditional TV survive the streaming era?",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/bbc-funding-row-can-traditional-tv-survive-the-streaming-era?traffic_source=rss",
       "date": "December 12, 2026",
@@ -3896,10 +3944,10 @@
       "description": "Protesters rally against incumbent government, demanding jobs and an end to the targeting of government critics."
     },
     {
-      "title": "Belgian prime minister to resubmit resignation to king",
+      "title": "Belgian government collapses as king accepts prime minister’s resignation",
       "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
       "date": "December 12, 2026",
-      "description": "King Philippe faces a renewed political crisis after another collapse in government austerity talks and budget deadlock."
+      "description": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock."
     },
     {
       "title": "The daily struggle of Sudanese families to access safe drinking water",
@@ -3918,72 +3966,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
       "date": "December 12, 2026",
       "description": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger."
-    },
-    {
-      "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-      "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court."
-    },
-    {
-      "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt."
-    },
-    {
-      "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
-      "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy."
-    },
-    {
-      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin."
-    },
-    {
-      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups."
-    },
-    {
-      "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power."
-    },
-    {
-      "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Haitians flee Carrefour, criticise gov’t anti-gang efforts"
-    },
-    {
-      "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-      "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "One family’s ordeal raises fears of political repression under military rule."
-    },
-    {
-      "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-      "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day."
-    },
-    {
-      "title": "India: When comedy is no laughing matter",
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/12/india-when-comedy-is-no-laughing-matter?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "101 East explores India’s thriving comedy scene, where humour is sometimes no laughing matter."
-    },
-    {
-      "title": "Large blasts in explosives factory near Belgrade",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-      "date": "December 12, 2026",
-      "description": "A series of powerful explosions at a Prva Iskra explosives factory lit up an industrial area near Belgrade, Serbia"
     }
   ]
 }
