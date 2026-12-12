@@ -1,3 +1,4 @@
+import { articleTime, canonicalUrl } from "@/src/lib/top-stories";
 // v5 - merge 6-month article library into response so history survives full refreshes
 import { NextResponse } from "next/server";
 import { loadBriefing }  from "@/src/lib/orchestrator";
@@ -9,25 +10,7 @@ import { hasSecret } from "@/src/lib/request-auth";
 export const revalidate = 0;
 export const dynamic = "force-dynamic";
 
-function parseDate(d: string): number {
-  if (!d) return 0;
-  try {
-    const M: Record<string,number> = {january:0,february:1,march:2,april:3,may:4,june:5,
-      july:6,august:7,september:8,october:9,november:10,december:11};
-    const mdy = d.match(/^(\w+)\s+(\d{1,2}),?\s+(\d{4})$/i);
-    if (mdy && M[mdy[1].toLowerCase()] !== undefined)
-      return new Date(+mdy[3], M[mdy[1].toLowerCase()], +mdy[2]).getTime();
-    const my = d.match(/^(\w+)\s+(\d{4})$/i);
-    if (my && M[my[1].toLowerCase()] !== undefined)
-      return new Date(+my[2], M[my[1].toLowerCase()], 1).getTime();
-    const t = new Date(d).getTime();
-    return isNaN(t) ? 0 : t;
-  } catch { return 0; }
-}
-
-const PUBLIC_CACHE = {
-  "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=900",
-};
+const PUBLIC_CACHE = { "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=900" };
 const NO_CACHE = { "Cache-Control": "no-store, no-cache, must-revalidate", "Pragma": "no-cache" };
 const PUBLIC_HISTORY_PER_SECTION = 100;
 
@@ -58,11 +41,11 @@ export async function GET(request: Request) {
       if (library.length > 0 && data.articles?.length) {
         const seen = new Set<string>();
         for (const a of data.articles) {
-          if (a.sourceUrl) seen.add(a.sourceUrl);
-          if (a.headline)  seen.add(a.headline.slice(0, 80).toLowerCase());
+          if (a.sourceUrl) seen.add(canonicalUrl(a.sourceUrl) || a.sourceUrl);
+          else if (a.headline)  seen.add(a.headline.slice(0, 80).toLowerCase());
         }
         const extra = library.filter((a: any) =>
-          !(a.sourceUrl && seen.has(a.sourceUrl)) &&
+          a.sourceUrl ? !seen.has(canonicalUrl(a.sourceUrl) || a.sourceUrl) :
           !(a.headline  && seen.has((a.headline as string).slice(0, 80).toLowerCase()))
         );
         if (extra.length > 0) data.articles = [...data.articles, ...extra];
@@ -73,7 +56,7 @@ export async function GET(request: Request) {
     if (data.articles) {
       data.articles = [...data.articles]
         .filter(isDisplayableNewsArticle)
-        .sort((a, b) => parseDate(b.date) - parseDate(a.date))
+        .sort((a, b) => articleTime(b) - articleTime(a))
         .map((a, i) => ({ ...a, id: i + 1 }));
     }
     return NextResponse.json(data, { headers: archiveRequested || forceFresh ? NO_CACHE : PUBLIC_CACHE });

@@ -508,7 +508,7 @@ export function scoreArticle(article: Article, settings?: AlertScoringSettings):
     }
   }
 
-  const shouldAlert = hasUsableText && hasArticleHeadline && sectionOk && score >= threshold && recentEnough && !isNoNewsFiller && !isRegulatoryNonEvent && !isAiGenerated && hasTrustedSource && hasDirectLink && mediaGateOk;
+  const shouldAlert = article.discoveryMethod !== "aggregator" && hasUsableText && hasArticleHeadline && sectionOk && score >= threshold && recentEnough && !isNoNewsFiller && !isRegulatoryNonEvent && !isAiGenerated && hasTrustedSource && hasDirectLink && mediaGateOk;
 
   return { article, score, reasons, shouldAlert };
 }

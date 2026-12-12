@@ -1,10 +1,12 @@
 "use client";
 // v6 cache bust CF
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import ForumNavLink from "./components/ForumNavLink";
 import { SANCTIONS_PROGRAMS } from "@/src/lib/sanctions-programs-library";
 import { isDisplayableNewsArticle, repairMojibake } from "@/src/lib/text-quality";
 import { WORLD_REGION_TABS, matchesWorldRegion } from "@/src/lib/region-filters";
+import { selectTopStories } from "@/src/lib/top-stories";
+import type { Article } from "@/src/lib/types";
 
 
 export const css = `
@@ -77,6 +79,36 @@ body{background:#ffffff;overflow-x:hidden}
 .topic-input:focus{border-color:#374151}
 .topic-input::placeholder{color:#9ca3af}
 .layout{max-width:1140px;margin:0 auto;padding:20px 20px 56px;display:grid;grid-template-columns:1fr 252px;gap:28px}
+.layout.front-page{display:block;max-width:940px}
+.top-stories{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.top-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.top-head h2{font:700 1.3rem/1.2 'Playfair Display',serif}
+.top-window,.top-meta,.top-related{font:400 .7rem/1.5 var(--mono);color:#586170}
+.top-window{letter-spacing:.06em;text-transform:uppercase}
+.top-story{border-bottom:1px solid var(--rule);padding:18px 0}
+.top-story:first-of-type{border-color:var(--ink);padding:24px 0}
+.top-meta,.top-related{display:flex;flex-wrap:wrap;gap:5px 12px;align-items:center}
+.top-meta .stag{font-size:.6rem;letter-spacing:.08em}
+.top-meta time{margin-left:auto}
+.top-stories a{text-decoration:none;color:inherit}
+.top-stories a:hover,.top-stories a:focus-visible{text-decoration:underline;text-underline-offset:.15em}
+.top-headline{font:700 1.23rem/1.3 'Playfair Display',serif;margin:6px 0 0;text-wrap:pretty}
+.top-story:first-of-type .top-headline{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2}
+.top-summary{font-size:.92rem;line-height:1.55;color:#374151;margin-top:6px}
+.top-summary p+p{margin-top:8px}
+.top-related{margin-top:9px}
+.top-related a,.top-summary button{color:#184dbe}
+.top-summary button{background:none;border:none;font:500 .8rem 'IBM Plex Sans',sans-serif;cursor:pointer}
+.top-summary button:hover{text-decoration:underline}
+@media(max-width:767px){
+  .top-stories{padding:15px 14px 32px}
+  .top-head h2{font-size:1.12rem}
+  .top-window,.top-meta,.top-related{font-size:.65rem}
+  .top-meta{gap:4px 8px}
+  .top-story,.top-story:first-of-type{padding:15px 0}
+  .top-headline{font-size:1.07rem}
+  .top-summary{font-size:.86rem}
+}
 .sec-banner{display:flex;align-items:center;gap:8px;margin-bottom:13px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
 .sec-stripe{width:4px;height:20px;border-radius:2px;flex-shrink:0}
 .stripe-sanctions{background:var(--c-san)}.stripe-economics{background:var(--c-eco)}
@@ -244,11 +276,6 @@ body{background:#ffffff;overflow-x:hidden}
 
 `;
 
-interface Article {
-  id: number; section: string; category: string; region: string;
-  impact: string; date: string; headline: string; body: string[];
-  source: string; sourceUrl: string;
-}
 interface Briefing {
   lastUpdated: string; lastUpdatedIso?: string; articles: Article[];
   sidebar: Record<string, { watchlist: {entity:string;type:string;note:string;url?:string}[]; keyFigures: {label:string;value:string}[] }>;
@@ -588,6 +615,79 @@ const filterArticlesBySearch = (articles:Article[], sec:string, q:string, dateFr
     if (!q.trim()) return true;
     return [a.headline,...a.body,a.category,a.region,a.source].join(" ").toLowerCase().includes(q.toLowerCase().trim());
   });
+
+function TopStory({ story }: { story: ReturnType<typeof selectTopStories>[number] }) {
+  const [open, setOpen] = useState(false);
+  const headline = decodeEntities(story.headline).replace(/^•\s*/, "").trim();
+  const paragraphs = story.body.map(p => decodeEntities(p).trim()).filter(p => p && p !== headline);
+  const lead = paragraphs[0] ?? "";
+  const preview = lead.length > 245 ? lead.slice(0, 235).replace(/\s+\S*$/, "") + "…" : lead;
+  const published = story.publishedAt ? new Date(story.publishedAt) : null;
+  const when = published && !isNaN(published.getTime())
+    ? published.toLocaleString(undefined, {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})
+    : formatDisplayDate(story.date);
+
+  return (
+    <article className="top-story">
+      <div className="top-meta">
+        <span className={`stag stag-${story.section}`}>{LABELS[story.section]}</span>
+        <a href={story.sourceUrl} target="_blank" rel="noopener noreferrer">{decodeEntities(story.source)}</a>
+        <time>{when}</time>
+      </div>
+      <h3 className="top-headline">
+        <a href={story.sourceUrl} target="_blank" rel="noopener noreferrer">{headline}</a>
+      </h3>
+      {lead && (
+        <div className="top-summary">
+          {open ? paragraphs.map((p, i) => <p key={i}>{p}</p>) : <p>{preview}</p>}
+          {(preview !== lead || paragraphs.length > 1) && (
+            <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>
+              {open ? "Show less" : "Continue reading"}
+            </button>
+          )}
+        </div>
+      )}
+      {story.relatedSources.length > 0 && (
+        <div className="top-related">
+          <span>Also covered by</span>
+          {story.relatedSources.map(other => (
+            <a key={other.sourceUrl} href={other.sourceUrl} target="_blank" rel="noopener noreferrer">
+              {decodeEntities(other.source)}
+            </a>
+          ))}
+        </div>
+      )}
+    </article>
+  );
+}
+
+function TopStories({ articles }: { articles: Article[] }) {
+  // A story can age out even when the last successful refresh has not changed.
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const tick = () => { if (!document.hidden) setNow(Date.now()); };
+    const timer = window.setInterval(tick, 60_000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, []);
+  const candidates = useMemo(() => articles.filter(isDisplayableNewsArticle).map(normalizeArticleForDisplay), [articles]);
+  const stories = useMemo(() => selectTopStories(candidates, now), [candidates, now]);
+  return (
+    <section className="top-stories" aria-labelledby="top-title">
+      <header className="top-head">
+        <h2 id="top-title">Top stories</h2>
+        <span className="top-window">Past 72 hours</span>
+      </header>
+      {stories.length === 0 && (
+        <p className="empty-s">No recent stories to show. Choose a section above to browse earlier coverage.</p>
+      )}
+      {stories.map(story => <TopStory key={story.sourceUrl} story={story} />)}
+    </section>
+  );
+}
 
 export default function GlobalMonitor() {
   const [data, setData]           = useState<Briefing|null>(null);
@@ -956,10 +1056,12 @@ export default function GlobalMonitor() {
 
   if (!data) return (<><style>{css}</style><div className="page-loading">{error||"Loading briefing…"}</div></>);
 
-  const allFiltered = data?.articles ? filterArticles(data.articles, section, region) : [];
+  // The front page is a ranked view. Searches still cover the complete loaded history.
+  const showTop = section === "all" && !sanOn;
   const sanResults  = (sanOn && data?.articles) ? filterArticlesBySearch(data.articles, section, sanQ, dateFrom, dateTo) : null;
-  const groups      = section==="all" ? ["sanctions","economics","regions","occ","penalties","bis"] : [section];
-  const sidebarSecs = section==="all" ? ["sanctions","economics","regions","occ","penalties","bis"] : [section];
+  const allFiltered = sanResults ?? (!showTop && data.articles ? filterArticles(data.articles, section, region) : []);
+  const groups      = section === "all" || sanOn ? [] : [section];
+  const sidebarSecs = section === "all" ? [] : [section];
 
   const getSourceDisplay = (source: string, sourceUrl: string) => {
     const name = (source||"")
@@ -1239,7 +1341,8 @@ export default function GlobalMonitor() {
         </div>
       )}
       {/* Articles */}
-      {section !== "penalties" && (<>
+      {showTop && <TopStories articles={data.articles} />}
+      {!showTop && section !== "penalties" && (<>
         {mArticles.length === 0 && <div className="m-empty">No stories match your filter.</div>}
         {mArticles.map((a,i)=>{
           const sd = getSourceDisplay(a.source, a.sourceUrl);
@@ -1354,7 +1457,9 @@ export default function GlobalMonitor() {
         <div className="ctrl-main">
           <div style={{display:"flex",alignItems:"center",gap:5,flexShrink:0,flexWrap:"wrap"}}>
             {refreshing ? <><span className="spin-dot"/><span className="upd-text">{refreshQueued?"Queued…":"Refreshing…"}</span></>
-              : <><span className="live-dot"/><span className="upd-text">{formatLastUpdated(data.lastUpdated.replace(/\s*\[Gemini\/Actions\]\s*/gi, " ").replace(/\s*·\s*\d+\s*stories/i, ""), data.lastUpdatedIso)} · {allFiltered.length} stories</span></>}
+              : <><span className="live-dot"/><span className="upd-text">{showTop
+                ? `Last checked ${formatLastUpdated(data.lastUpdated.split(" — ")[0], data.lastUpdatedIso)}`
+                : `${formatLastUpdated(data.lastUpdated.replace(/\s*\[Gemini\/Actions\]\s*/gi, " ").replace(/\s*·\s*\d+\s*stories/i, ""), data.lastUpdatedIso)} · ${allFiltered.length} stories`}</span></>}
 
             {error && <span className="err-msg">{error}</span>}
           </div>
@@ -1437,8 +1542,9 @@ export default function GlobalMonitor() {
           </div>
         </div>
       )}
-      <div className="layout">
+      <div className={section === "all" ? "layout front-page" : "layout"}>
         <main>
+          {showTop && <TopStories articles={data.articles} />}
       {section==="sanctions" && ofacProgram && (()=>{
         const prog=SANCTIONS_PROGRAMS.find(p=>p.id===ofacProgram);
         if(!prog) return null;
@@ -1720,7 +1826,6 @@ export default function GlobalMonitor() {
           )}
           {groups.map(g=>{
             if (g==="penalties") return null; // penalties section uses dedicated table UI below — not article cards
-            if (g==="sanctions"&&sanOn) return null;
             if (g==="sanctions"&&ofacProgram&&section==="sanctions") return null;
             const arts = allFiltered.filter(a=>a.section===g);
             if (!arts.length) return null;
@@ -1870,16 +1975,15 @@ export default function GlobalMonitor() {
               )}
             </div>
           )}
-          {section!=="penalties" && !allFiltered.length&&!sanOn&&<div className="empty-s">No stories match the current filters.</div>}
+          {!showTop && section!=="penalties" && !allFiltered.length&&!sanOn&&<div className="empty-s">No stories match the current filters.</div>}
 
         </main>
-        <aside>
-          {sidebarSecs.map((s,si)=>{
+        {sidebarSecs.length > 0 && <aside>
+          {sidebarSecs.map(s=>{
             const kf = ((data.sidebar?.[s]?.keyFigures ?? []).length > 0 ? data.sidebar[s].keyFigures : STATIC_SIDEBAR[s]?.keyFigures) ?? [];
             const wl = ((data.sidebar?.[s]?.watchlist ?? []).length > 0 ? data.sidebar[s].watchlist : STATIC_SIDEBAR[s]?.watchlist) ?? [];
             return (
               <div key={s}>
-                {section==="all" && <div className="sec-div" style={{marginTop:si?14:0}}>{LABELS[s]}</div>}
                 {kf.length > 0 && (
                   <div className="sb-section"><div className="sb-head">Key Figures</div>
                     {kf.map((f,i)=>(
@@ -1908,7 +2012,7 @@ export default function GlobalMonitor() {
               </div>
             );
           })}
-        </aside>
+        </aside>}
       </div>
     </div></>
   );

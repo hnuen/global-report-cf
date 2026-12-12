@@ -1,3 +1,4 @@
+import { collectPublicNews, publicArticles } from "./public-news.mjs";
 import { classifyOfacProgramStatus, reconcileRemovedOfacPrograms } from "./ofac-program-status.mjs";
 
 /**
@@ -12,7 +13,7 @@ import { classifyOfacProgramStatus, reconcileRemovedOfacPrograms } from "./ofac-
  * 3. POSTs the merged briefing JSON to /api/save-briefing on the CF app.
  *
  * Required env vars (GitHub secrets):
- *   GEMINI_API_KEY      — same key used in CF env vars
+ *   GEMINI_API_KEY and NEWS_API_KEY are optional
  *   APP_URL             — e.g. https://global-report-cf.pages.dev
  *   SAVE_BRIEFING_SECRET — shared secret, must match CF env var
  */
@@ -26,7 +27,6 @@ const SAVE_SECRET    = process.env.SAVE_BRIEFING_SECRET || "";
 const GITHUB_TOKEN   = process.env.GITHUB_TOKEN || "";
 const GITHUB_REPO    = process.env.GITHUB_REPOSITORY || ""; // auto-set by Actions: "owner/repo"
 
-if (!GEMINI_API_KEY) { console.error("Missing GEMINI_API_KEY"); process.exit(1); }
 if (!APP_URL)        { console.error("Missing APP_URL");        process.exit(1); }
 
 // ── Scrape OFAC pages directly (GitHub Actions IPs not blocked by ofac.treasury.gov) ─
@@ -395,40 +395,6 @@ function parseUnSanctions(xml) {
   return parseRssItems(xml).filter(e => UN_SANCTIONS_KEYWORDS.test(e.title) || UN_SANCTIONS_KEYWORDS.test(e.description));
 }
 
-// ── BBC News — direct scrape, no Gemini ─────────────────────────────────────
-// feeds.bbci.co.uk publishes official RSS for World and Business news. Not
-// sanctions-specific, so filtered the same way as the EU feed.
-function parseBbcSanctions(xml) {
-  return filterSanctionsRelevant(parseRssItems(xml));
-}
-
-// ── Al Jazeera — direct scrape, no Gemini ───────────────────────────────────
-// aljazeera.com publishes an official all-news RSS feed. Not sanctions-
-// specific, so filtered the same way as the EU/BBC feeds.
-//
-// NOTE: CNN and AP were evaluated and excluded from direct scraping. CNN's
-// legacy rss.cnn.com feeds are abandoned (serving cached items from
-// 2017/2023, not live data) and AP discontinued official RSS entirely with
-// no replacement. Both are still covered via Gemini's Google Search
-// grounding when Gemini runs (see SYSTEM_PROMPT below).
-function parseAlJazeeraSanctions(xml) {
-  return filterSanctionsRelevant(parseRssItems(xml));
-}
-
-// ── Regions (general world/regional news) — direct scrape, no Gemini ──────
-// Reuses the same BBC World/Business and Al Jazeera RSS feeds above, but
-// keeps the COMPLEMENT of the sanctions filter — general world/regional
-// news items that do NOT match SANCTIONS_KEYWORDS. Previously this content
-// was simply discarded by filterSanctionsRelevant; now it's surfaced in the
-// "regions" section so non-government world news (AP/BBC/Al Jazeera/Reuters
-// coverage of world events generally, not just sanctions-relevant items)
-// actually shows up there. Added 2026-06-19 — renaming "Religion" to
-// "Regions" alone didn't produce new content because the old section only
-// ever got historical backfill articles; this gives it a live source.
-function parseRegionsNews(xml) {
-  return parseRssItems(xml).filter(e => !SANCTIONS_KEYWORDS.test(e.title) && !SANCTIONS_KEYWORDS.test(e.description));
-}
-
 // ── OCC (Comptroller of the Currency) news — direct scrape, no Gemini ──────
 // occ.gov publishes an official RSS feed of ALL news releases (testimony,
 // CRA evaluations, personnel announcements, final rules, enforcement
@@ -690,6 +656,7 @@ function parseCivilPenalties(html) {
 
 // Load existing cache FIRST — used for change detection on all three sources
 const existingCache = await loadExistingCache();
+const mediaPromise = collectPublicNews({previous:existingCache?.publicNews});
 const cachedPrograms = existingCache?.programs ?? {};
 
 console.log("[refresh-briefing] Fetching OFAC recent-actions listing...");
@@ -930,31 +897,9 @@ const unNotices = parseUnSanctions(unXml);
 console.log(`[refresh-briefing] UN sanctions-relevant press releases parsed: ${unNotices.length} entries`);
 unNotices.slice(0, 5).forEach(e => console.log(`  ${e.date} — ${e.title} (${e.url})`));
 
-console.log("[refresh-briefing] Fetching BBC News World + Business feeds...");
-const [bbcWorldXml, bbcBusinessXml] = await Promise.all([
-  fetchOfac("https://feeds.bbci.co.uk/news/world/rss.xml"),
-  fetchOfac("https://feeds.bbci.co.uk/news/business/rss.xml"),
-]);
-const bbcNews = [...parseBbcSanctions(bbcWorldXml), ...parseBbcSanctions(bbcBusinessXml)];
-console.log(`[refresh-briefing] BBC sanctions-relevant news parsed: ${bbcNews.length} entries`);
-bbcNews.slice(0, 5).forEach(e => console.log(`  ${e.date} — ${e.title} (${e.url})`));
-
-console.log("[refresh-briefing] Fetching Al Jazeera news feed...");
-const ajXml = await fetchOfac("https://www.aljazeera.com/xml/rss/all.xml");
-const ajNews = parseAlJazeeraSanctions(ajXml);
-console.log(`[refresh-briefing] Al Jazeera sanctions-relevant news parsed: ${ajNews.length} entries`);
-ajNews.slice(0, 5).forEach(e => console.log(`  ${e.date} — ${e.title} (${e.url})`));
-
-// Regions: complement of the sanctions filter on the same BBC/AJ feeds —
-// general world/regional news that isn't sanctions-relevant, for the
-// "regions" section instead of being discarded.
-const regionsNews = [
-  ...parseRegionsNews(bbcWorldXml),
-  ...parseRegionsNews(bbcBusinessXml),
-  ...parseRegionsNews(ajXml),
-];
-console.log(`[refresh-briefing] Regions (general world news) parsed: ${regionsNews.length} entries`);
-regionsNews.slice(0, 5).forEach(e => console.log(`  ${e.date} — ${e.title} (${e.url})`));
+const publicNews = await mediaPromise;
+console.table(Object.values(publicNews.health));
+const mediaArticles = publicArticles(publicNews.items);
 
 console.log("[refresh-briefing] Fetching OCC news releases feed...");
 const occXml = await fetchOfac("https://www.occ.gov/rss/occ_news.xml");
@@ -1022,10 +967,10 @@ const noNewPenalties = civilPenalties.length > 0 && cachedPenalties.length > 0
   && civilPenalties[0].name === cachedPenalties[0].name;
 const noNewPrograms  = changedPrograms.length === 0;
 
-if (noNewActions && noNewPenalties && noNewPrograms) {
-  console.log("[refresh-briefing] ✅ No new OFAC data — skipping Gemini to preserve RPD quota");
+if (!GEMINI_API_KEY || (noNewActions && noNewPenalties && noNewPrograms)) {
+  console.log("[refresh-briefing] Using structured sources without Gemini");
   // Re-commit cache to refresh updatedAt (app reads this to know last scrape time)
-  await commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+  await commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
   await syncPrograms(programs, recentActions);
 
   // Still touch the saved briefing's lastUpdated so the app shows a fresh
@@ -1035,7 +980,7 @@ if (noNewActions && noNewPenalties && noNewPrograms) {
   // OFSI/EU/UN/BBC/Al Jazeera/OCC/Fed/BIS entries are included unconditionally
   // so they show up in their sections on every run, regardless of the OFAC
   // early-exit outcome — this is what fixes OCC/economics/bis staleness.
-  const touch = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+  const touch = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
   if (touch.articles.length > 0) {
     await saveBriefingWithRetry(touch, true);
   }
@@ -1046,7 +991,7 @@ console.log(`[refresh-briefing] New data detected — actions:${!noNewActions} p
 // ── Commit scraped OFAC data to repo as a cache file ──────────────────────
 // The app (CF Workers) can't reach ofac.treasury.gov directly (IP blocked).
 // Committing to the repo lets the app read fresh OFAC data via raw.githubusercontent.com.
-async function commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices = [], europaNews = [], unNotices = [], bbcNews = [], ajNews = [], occNews = [], economicsNews = [], bisNews = [], regionsNews = []) {
+async function commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices = [], europaNews = [], unNotices = [], occNews = [], economicsNews = [], bisNews = []) {
   if (!GITHUB_TOKEN || !GITHUB_REPO) {
     console.warn("[ofac-cache] Missing GITHUB_TOKEN or GITHUB_REPOSITORY — skipping cache commit");
     return;
@@ -1060,12 +1005,10 @@ async function commitOfacCache(recentActions, civilPenalties, programs, ofsiNoti
     ofsiNotices,
     europaNews,
     unNotices,
-    bbcNews,
-    ajNews,
+    publicNews,
     occNews,
     economicsNews,
     bisNews,
-    regionsNews,
   }, null, 2);
   const encoded = Buffer.from(content).toString("base64");
 
@@ -1090,14 +1033,14 @@ async function commitOfacCache(recentActions, civilPenalties, programs, ofsiNoti
   const res = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(body) });
   if (res.ok) {
     const progCount = Object.keys(programs).length;
-    console.log(`[ofac-cache] ✅ Committed: ${recentActions.length} recent-actions, ${civilPenalties.length} penalties, ${progCount} programs, ${ofsiNotices.length} OFSI notices, ${europaNews.length} EU items, ${unNotices.length} UN items, ${bbcNews.length} BBC items, ${ajNews.length} Al Jazeera items, ${occNews.length} OCC items, ${economicsNews.length} Fed items, ${bisNews.length} BIS items, ${regionsNews.length} Regions items to ${path}`);
+    console.log(`[ofac-cache] ✅ Committed: ${recentActions.length} recent-actions, ${civilPenalties.length} penalties, ${progCount} programs, ${ofsiNotices.length} OFSI notices, ${europaNews.length} EU items, ${unNotices.length} UN items, ${publicNews.items.length} media items, ${occNews.length} OCC items, ${economicsNews.length} Fed items, ${bisNews.length} BIS items to ${path}`);
   } else {
     const err = await res.text();
     console.warn(`[ofac-cache] Commit failed (${res.status}): ${err.slice(0, 200)}`);
   }
 }
 
-await commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+await commitOfacCache(recentActions, civilPenalties, programs, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
 await syncPrograms(programs, recentActions);
 
 // ── Sync newly-scraped GL/EO/advisory data into the curated programs library ─
@@ -1126,7 +1069,7 @@ async function syncPrograms(programs, recentActions) {
 }
 
 // ── Build fallback briefing from scraped data (when Gemini fails) ──────────
-function buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices = [], europaNews = [], unNotices = [], bbcNews = [], ajNews = [], occNews = [], economicsNews = [], bisNews = [], regionsNews = []) {
+function buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices = [], europaNews = [], unNotices = [], occNews = [], economicsNews = [], bisNews = []) {
   const nowStr = new Date().toLocaleString("en-US", {
     month: "long", day: "numeric", year: "numeric",
     hour: "2-digit", minute: "2-digit", timeZoneName: "short",
@@ -1227,42 +1170,6 @@ function buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices = [], 
         entry.description || `The United Nations published: "${entry.title}". Full details are available on press.un.org.`,
       ],
       source: "United Nations — Press Releases",
-      sourceUrl: entry.url,
-    });
-  }
-
-  // BBC News sanctions-relevant coverage → sanctions articles
-  for (const entry of bbcNews.slice(0, 6)) {
-    articles.push({
-      id: id++,
-      section: "sanctions",
-      category: "News",
-      region: "International",
-      impact: "medium",
-      date: entry.date || "",
-      headline: entry.title,
-      body: [
-        entry.description || `BBC News reported: "${entry.title}".`,
-      ],
-      source: "BBC News",
-      sourceUrl: entry.url,
-    });
-  }
-
-  // Al Jazeera sanctions-relevant coverage → sanctions articles
-  for (const entry of ajNews.slice(0, 6)) {
-    articles.push({
-      id: id++,
-      section: "sanctions",
-      category: "News",
-      region: "International",
-      impact: "medium",
-      date: entry.date || "",
-      headline: entry.title,
-      body: [
-        entry.description || `Al Jazeera reported: "${entry.title}".`,
-      ],
-      source: "Al Jazeera",
       sourceUrl: entry.url,
     });
   }
@@ -1395,27 +1302,7 @@ function buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices = [], 
     });
   }
 
-  // General world/regional news (non-sanctions-relevant BBC/Al Jazeera
-  // coverage) → regions articles. Added 2026-06-19 so the Regions tab
-  // (renamed from Religion) shows real non-government news instead of
-  // only old historical backfill articles.
-  for (const entry of regionsNews.slice(0, 8)) {
-    articles.push({
-      id: id++,
-      section: "regions",
-      category: "World News",
-      region: "International",
-      impact: "medium",
-      date: entry.date || "",
-      headline: entry.title,
-      body: [
-        entry.description || `${entry.title}`,
-      ],
-      source: entry.url?.includes("bbc.co") ? "BBC News" : "Al Jazeera",
-      sourceUrl: entry.url,
-    });
-  }
-
+  articles.push(...mediaArticles);
   const emptySection = { watchlist: [], keyFigures: [] };
   return {
     lastUpdated: `${nowStr} — Official government sources [Structured/Actions]`,
@@ -1615,7 +1502,7 @@ for (const model of GEMINI_MODELS) {
 
 if (!geminiRes?.ok) {
   console.warn("[refresh-briefing] All Gemini models failed — saving structured fallback articles");
-  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
   if (fallback.articles.length === 0) {
     console.error("[refresh-briefing] No OFAC data fetched either — nothing to save");
     process.exit(1);
@@ -1648,7 +1535,7 @@ if (s === -1 || e === -1) {
   console.error(`[refresh-briefing] finishReason was: ${geminiData.candidates?.[0]?.finishReason ?? "n/a"}`);
   console.error("Raw text (first 500 chars):", rawText.slice(0, 500));
   console.error("Raw text (last 500 chars):", rawText.slice(-500));
-  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
   if (fallback.articles.length > 0) {
     await saveBriefingWithRetry(fallback, true);
     process.exit(0);
@@ -1741,8 +1628,8 @@ try {
     ...(dhsNews ?? []), ...(europaNews ?? []), ...(unNotices ?? []),
     ...(whiteHouseNews ?? []), ...(congressNews ?? []), ...(usaGovNews ?? []),
     ...(stateNews ?? []), ...(warNews ?? []),
-    ...(bbcNews ?? []), ...(ajNews ?? []), ...(occNews ?? []),
-    ...(economicsNews ?? []), ...(bisNews ?? []), ...(regionsNews ?? []),
+    ...(occNews ?? []),
+    ...(economicsNews ?? []), ...(bisNews ?? []),
     ...(politicalItems ?? []),
   ];
   const verifiedUrls = new Set(directSourceEntries.map((entry) => normUrl(entry.url)).filter(Boolean));
@@ -1803,7 +1690,7 @@ try {
 } catch (parseErr) {
   console.error("[refresh-briefing] JSON parse failed — falling back to structured articles:", parseErr);
   console.error("Raw text slice:", clean.slice(s, s + 500));
-  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, bbcNews, ajNews, occNews, economicsNews, bisNews, regionsNews);
+  const fallback = buildFallbackBriefing(recentActions, civilPenalties, ofsiNotices, europaNews, unNotices, occNews, economicsNews, bisNews);
   if (fallback.articles.length > 0) {
     await saveBriefingWithRetry(fallback, true);
     process.exit(0);
@@ -1942,34 +1829,6 @@ const unInjected = injectExtra(unNotices, entry => ({
   sourceUrl: entry.url,
 }));
 
-const bbcInjected = injectExtra(bbcNews, entry => ({
-  section: "sanctions",
-  category: "News",
-  region: "International",
-  impact: "medium",
-  date: entry.date || "",
-  headline: entry.title,
-  body: [
-    entry.description || `BBC News reported: "${entry.title}".`,
-  ],
-  source: "BBC News",
-  sourceUrl: entry.url,
-}));
-
-const ajInjected = injectExtra(ajNews, entry => ({
-  section: "sanctions",
-  category: "News",
-  region: "International",
-  impact: "medium",
-  date: entry.date || "",
-  headline: entry.title,
-  body: [
-    entry.description || `Al Jazeera reported: "${entry.title}".`,
-  ],
-  source: "Al Jazeera",
-  sourceUrl: entry.url,
-}));
-
 const occInjected = injectExtra(occNews, entry => ({
   section: "occ",
   category: "OCC",
@@ -2009,26 +1868,6 @@ const bisInjected = injectExtra(bisNews, entry => ({
     entry.description || `The Bureau of Industry and Security (BIS) published: "${entry.title}". Full details are available on federalregister.gov.`,
   ],
   source: "Federal Register — BIS",
-  sourceUrl: entry.url,
-}));
-
-// General world/regional news (non-sanctions BBC/Al Jazeera coverage) →
-// regions articles. Added 2026-06-19 so Gemini-success runs also inject
-// real non-government news into Regions, not just the fallback path.
-// The half-hour direct refresh retains the wider history. Bounding this batch
-// prevents 200+ article payloads from exhausting Cloudflare Worker CPU during
-// /api/save-briefing (error 1102 / HTTP 503).
-const regionsInjected = injectExtra(regionsNews.slice(0, 20), entry => ({
-  section: "regions",
-  category: "World News",
-  region: "International",
-  impact: "medium",
-  date: entry.date || "",
-  headline: entry.title,
-  body: [
-    entry.description || `${entry.title}`,
-  ],
-  source: entry.url?.includes("bbc.co") ? "BBC News" : "Al Jazeera",
   sourceUrl: entry.url,
 }));
 
@@ -2096,12 +1935,12 @@ const politicalInjected = injectExtra(politicalItems, entry => ({
   sourceUrl: entry.url,
 }));
 
-const extraInjected = [...ofsiInjected, ...dhsInjected, ...whiteHouseInjected, ...congressInjected, ...usaGovInjected, ...stateInjected, ...warInjected, ...europaInjected, ...unInjected, ...bbcInjected, ...ajInjected, ...occInjected, ...economicsInjected, ...bisInjected, ...regionsInjected, ...treasuryInjected, ...politicalInjected];
+const extraInjected = [...ofsiInjected, ...dhsInjected, ...whiteHouseInjected, ...congressInjected, ...usaGovInjected, ...stateInjected, ...warInjected, ...europaInjected, ...unInjected, ...occInjected, ...economicsInjected, ...bisInjected, ...treasuryInjected, ...politicalInjected];
 if (extraInjected.length > 0) {
   const baseId2 = (briefing.articles?.length ?? 0) + 1;
   extraInjected.forEach((a, i) => { a.id = baseId2 + i; });
   briefing.articles = [...(briefing.articles ?? []), ...extraInjected];
-  console.log(`[refresh-briefing] Injected ${ofsiInjected.length} OFSI + ${dhsInjected.length} DHS + ${whiteHouseInjected.length} White House + ${congressInjected.length} Congress + ${usaGovInjected.length} USA.gov + ${stateInjected.length} State + ${warInjected.length} War + ${europaInjected.length} EU + ${unInjected.length} UN + ${bbcInjected.length} BBC + ${ajInjected.length} Al Jazeera + ${occInjected.length} OCC + ${economicsInjected.length} Fed + ${bisInjected.length} BIS + ${regionsInjected.length} Regions + ${treasuryInjected.length} Treasury + ${politicalInjected.length} Political entries — total articles: ${briefing.articles.length}`);
+  console.log(`[refresh-briefing] Injected ${ofsiInjected.length} OFSI + ${dhsInjected.length} DHS + ${whiteHouseInjected.length} White House + ${congressInjected.length} Congress + ${usaGovInjected.length} USA.gov + ${stateInjected.length} State + ${warInjected.length} War + ${europaInjected.length} EU + ${unInjected.length} UN + ${occInjected.length} OCC + ${economicsInjected.length} Fed + ${bisInjected.length} BIS + ${treasuryInjected.length} Treasury + ${politicalInjected.length} Political entries — total articles: ${briefing.articles.length}`);
 }
 
 // ── POST to /api/save-briefing (retry once on failure) ─────────────────────
@@ -2290,5 +2129,7 @@ if (Array.isArray(briefing.articles)) {
   console.log(`[refresh-briefing] ${briefing.articles.length} articles remain, all with trusted official/media links`);
 }
 
-await saveBriefingWithRetry(briefing);
+const collectedUrls = new Set(mediaArticles.map(a => a.sourceUrl));
+briefing.articles = [...mediaArticles, ...briefing.articles.filter(a => !collectedUrls.has(a.sourceUrl))];
+await saveBriefingWithRetry(briefing, true);
 

@@ -1,3 +1,4 @@
+import { articleTime } from "@/src/lib/top-stories";
 // Receives a pre-built briefing JSON (from GitHub Actions / Gemini) and saves to Redis.
 // CF Workers can't run Gemini (30s wall-clock limit < Gemini's 30-90s response time),
 // so the heavy LLM work runs in GitHub Actions and POSTs the result here.
@@ -72,7 +73,7 @@ export async function POST(request: NextRequest) {
           const carriedOver = existing.articles.filter(
             (a: any) => a.section === section && !newUrls.has(a.sourceUrl)
           );
-          mergedTouched.push(...[...incoming, ...carriedOver].slice(0, SECTION_CAP));
+          mergedTouched.push(...[...incoming, ...carriedOver].sort((a,b) => articleTime(b) - articleTime(a)).slice(0, SECTION_CAP));
         }
 
         const mergedArticles = [...mergedTouched, ...untouchedArticles]
@@ -93,8 +94,8 @@ export async function POST(request: NextRequest) {
     }
 
     await storage.save(toSave, { requirePersistent: true });
-    // Accumulate into the 6-month article library (fire-and-forget — non-fatal)
-    await saveArticlesToLibrary(toSave.articles);
+    // Accumulate into the 6-month article library before the live cap discards any rows
+    await saveArticlesToLibrary(briefing.articles);
     const health = storage.getHealth();
     console.log(`[save-briefing] Saved ${toSave.articles.length} articles, lastUpdated: ${toSave.lastUpdated}`);
     return NextResponse.json({ ok: true, articleCount: toSave.articles.length, lastUpdated: toSave.lastUpdated, health });

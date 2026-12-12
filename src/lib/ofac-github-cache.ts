@@ -101,6 +101,7 @@ export interface OfacCache {
   // sparsely, so an empty array here reflects "no matching item this run,"
   // not a bug.
   unNotices?: NewsCacheItem[];
+  publicNews?: { items: NewsCacheItem[]; health: Record<string, unknown> };
   bbcNews?: NewsCacheItem[];
   ajNews?: NewsCacheItem[];
   occNews?: NewsCacheItem[];
@@ -406,7 +407,7 @@ export function bisNewsToArticles(items: NewsCacheItem[], startId = 10000): Arti
 
 /** Convert general world/regional news cache (non-sanctions BBC/Al Jazeera) → Article[] for the regions section */
 export function regionsNewsToArticles(items: NewsCacheItem[], startId = 10100): Article[] {
-  return items.slice(0, 10).map((entry, i) => ({
+  return [...items].sort((a,b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 10).map((entry, i) => ({
     id: startId + i,
     section: "regions" as const,
     category: "World News",
@@ -417,7 +418,7 @@ export function regionsNewsToArticles(items: NewsCacheItem[], startId = 10100): 
     body: [
       entry.description || entry.title,
     ],
-    source: entry.url?.includes("bbc.co") ? "BBC News" : "Al Jazeera",
+    source: entry.url?.includes("bbc.co") ? "BBC News" : entry.url?.includes("aljazeera.com") ? "Al Jazeera" : "World News",
     sourceUrl: entry.url,
   }));
 }

@@ -1,3 +1,5 @@
+import { publicArticles } from "../../.github/scripts/public-news.mjs";
+import { articleTime, canonicalUrl } from "./top-stories.ts";
 import { buildLLMManager }     from "./briefing-fetcher";
 import { buildStorageManager } from "./storage-manager";
 import { getTracker }          from "./usage-tracker";
@@ -26,7 +28,7 @@ function capHotBriefingArticles(articles: Article[]): Article[] {
   }
   return [...bySection.values()].flatMap(list =>
     list
-      .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+      .sort((a, b) => articleTime(b) - articleTime(a))
       .slice(0, HOT_ARTICLES_PER_SECTION)
   );
 }
@@ -77,7 +79,7 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
 
   // Even 1 successful source is enough Ã¢â‚¬â€ fall through to historical/library backfill
   // if most sources timed out. Only hard-fail if absolutely nothing came back.
-  if (officialSources.length === 0) {
+  if (successCount === 0 && !officialSources.some(source => "notModified" in source || source.checkpoint)) {
     throw new Error("No official sources fetched successfully");
   }
 
@@ -166,7 +168,9 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
         .length > 0
         ? regionsNewsToArticles(ofacCache.regionsNews!).filter(a => !existingUrls.has(a.sourceUrl!))
         : [];
+      const media = publicArticles(ofacCache.publicNews?.items ?? []).map((a, i) => ({...a, id: 12000+i} as Article)).filter(a => !existingUrls.has(a.sourceUrl));
       const injected = [
+        ...media,
         ...cachedActionArticles, ...cachedPenaltyArticles, ...programArticles,
         ...ofsiArticles, ...europaArticles, ...unArticles, ...bbcArticles,
         ...ajArticles, ...occArticles, ...economicsArticles, ...bisArticles, ...regionsArticles,
@@ -189,11 +193,11 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
     const MAX_PER_SECTION = 50;
 
     const liveHeadlines = new Set(
-      briefing.articles.map(a => a.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim())
+      briefing.articles.map(a => (canonicalUrl(a.sourceUrl) || a.headline.toLowerCase().trim()))
     );
     const libraryBySection = new Map<string, typeof libraryArticles>();
     for (const a of libraryArticles) {
-      const key = a.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim();
+      const key = (canonicalUrl(a.sourceUrl) || a.headline.toLowerCase().trim());
       if (liveHeadlines.has(key)) continue; // already in live briefing
       // Apply 6-month retention filter
       const t = Date.parse(a.date || "");
@@ -209,7 +213,7 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
       if (slots <= 0) continue;
       // Sort library articles newest-first before slicing
       const libForSec = (libraryBySection.get(sec) ?? [])
-        .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+        .sort((a, b) => articleTime(b) - articleTime(a))
         .slice(0, slots);
       if (libForSec.length > 0) {
         briefing.articles = [...briefing.articles, ...libForSec];
@@ -290,7 +294,7 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
     const aPriority = getPriority(a.source);
     const bPriority = getPriority(b.source);
     if (bPriority !== aPriority) return bPriority - aPriority;
-    return (b.date || "").localeCompare(a.date || "");
+    return articleTime(b) - articleTime(a);
   });
 
   // Ã¢â€â‚¬Ã¢â€â‚¬ Apply enriched briefs from previous runs (library Ã¢â€ â€™ live articles) Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬Ã¢â€â‚¬
@@ -298,12 +302,12 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
   if (libraryArticles.length > 0) {
     const libraryBriefMap = new Map<string, string>();
     for (const la of libraryArticles) {
-      const key = la.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim();
+      const key = canonicalUrl(la.sourceUrl) || la.headline.toLowerCase().trim();
       if ((la.body[0] || "").length > 50) libraryBriefMap.set(key, la.body[0]);
     }
     let appliedCount = 0;
     briefing.articles = briefing.articles.map(a => {
-      const key = a.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim();
+      const key = (canonicalUrl(a.sourceUrl) || a.headline.toLowerCase().trim());
       const lib = libraryBriefMap.get(key);
       if (!lib) return a;
       const cur = (a.body[0] || "").toLowerCase();
@@ -401,12 +405,12 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
       if (existing?.articles?.length) {
         const currentKeys = new Set(
           briefing.articles.map(a =>
-            a.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim()
+            (canonicalUrl(a.sourceUrl) || a.headline.toLowerCase().trim())
           )
         );
         const fromExisting = existing.articles.filter(a =>
           hasUsableArticleText(a) &&
-          !currentKeys.has(a.headline.slice(0, 80).toLowerCase().replace(/\s+/g, " ").trim())
+          !currentKeys.has((canonicalUrl(a.sourceUrl) || a.headline.toLowerCase().trim()))
         );
         if (fromExisting.length > 0) {
           briefing.articles = [...briefing.articles, ...fromExisting];
@@ -414,7 +418,7 @@ export async function refreshBriefing(topic?: string, opts?: { skipLLM?: boolean
           briefing.articles = briefing.articles.sort((a, b) => {
             const pa = getPriority(a.source), pb = getPriority(b.source);
             if (pb !== pa) return pb - pa;
-            return (b.date || "").localeCompare(a.date || "");
+            return articleTime(b) - articleTime(a);
           });
           console.log(`[orchestrator] Group ${opts.group} additive merge: +${fromExisting.length} from existing Ã¢â€ â€™ ${briefing.articles.length} total`);
         }

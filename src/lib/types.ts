@@ -10,6 +10,7 @@ export interface Article {
   region: string;
   impact: Impact;
   date: string;
+  publishedAt?: string;
   headline: string;
   body: string[];        // array of paragraphs
   source: string;
@@ -18,7 +19,7 @@ export interface Article {
   // These are display-only and must never trigger push/Telegram alerts because
   // the LLM can hallucinate plausible-looking URLs that are 404s on real sites.
   aiGenerated?: boolean;
-  discoveryMethod?: "direct" | "ai";
+  discoveryMethod?: "direct" | "ai" | "aggregator";
 }
 
 export interface WatchItem  { entity: string; type: string; note: string; }
