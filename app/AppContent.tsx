@@ -402,7 +402,7 @@ const STATIC_SIDEBAR: Record<string, { watchlist: {entity:string;type:string;not
     ]
   },
 };
-export const LABELS: Record<string,string> = {all:"All",sanctions:"Sanctions",economics:"Economics",regions:"Regions",occ:"OCC",penalties:"Penalties",bis:"BIS / Export"};
+export const LABELS: Record<string,string> = {all:"Top Stories",sanctions:"Sanctions",economics:"Economics",regions:"Regions",occ:"OCC",penalties:"Penalties",bis:"BIS / Export"};
 const REGIONS: Record<string,string[]> = {
   all:["All"], sanctions:["All","Iran","DPRK","Russia","Cuba","Venezuela","EU / Europe","UK","China / HK","MEA","India / Pakistan","SEA","Global"],
   economics:["All","United States","Europe","Global"], regions:[...WORLD_REGION_TABS],
@@ -678,7 +678,7 @@ function TopStories({ articles }: { articles: Article[] }) {
   return (
     <section className="top-stories" aria-labelledby="top-title">
       <header className="top-head">
-        <h2 id="top-title">Top stories</h2>
+        <h2 id="top-title">Top Stories</h2>
         <span className="top-window">Past 72 hours</span>
       </header>
       {stories.length === 0 && (
